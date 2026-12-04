@@ -18,6 +18,10 @@
                 {
                     "name": "github.com/orhan17/laravel-phone-go",
                     "url": "https://github.com/orhan17/laravel-phone-go"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-phone",
+                    "url": "https://github.com/bowerbird-si/laravel-go-phone"
                 }
             ]
         },
