@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/bowerbird-si/laravel-go-qrcode",
             "url": "https://github.com/bowerbird-si/laravel-go-qrcode",
-            "notes": "Community port (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers.",
+            "notes": "Bowerbird community port v0.1.0 (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers. The tagged parity matrix records 23 covered and 27 diverged abilities across 74 PHP fixtures.",
             "alternatives": [
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
@@ -29,7 +29,7 @@
             "status": "ported",
             "name": "laravel-qrcode",
             "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "notes": "Equivalent package, not a direct port. The Bowerbird alternative has a v0.1.0 alpha with 13 covered, 19 diverged and 18 planned abilities across 83 PHP fixtures.",
             "alternatives": [
                 {
                     "name": "linkxtr-qrcode",
