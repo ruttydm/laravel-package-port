@@ -12,16 +12,10 @@
             "notes": "Resend is a built-in mailer; set `MAIL_MAILER=resend`."
         },
         "rust": {
-            "status": "built-in",
-            "name": "laravel-rust",
-            "url": "https://github.com/laravel/rust-framework",
-            "notes": "Resend is a built-in mail transport; set `MAIL_MAILER=resend`.",
-            "alternatives": [
-                {
-                    "name": "laravel-rust-resend",
-                    "url": "https://github.com/kitze/laravel-rust-resend"
-                }
-            ]
+            "status": "ported",
+            "name": "laravel-rust-resend",
+            "url": "https://github.com/kitze/laravel-rust-resend",
+            "notes": "Adds a Resend API client (send, batch, scheduled, get, cancel, audience contacts) and signed webhooks with typed email events. Sending mail uses the framework's built-in transport (`MAIL_MAILER=resend`). Doesn't yet cover domains, broadcasts, API keys, segments, or contact, domain and inbox webhook events."
         }
     }
 }
