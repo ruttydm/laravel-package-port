@@ -19,6 +19,10 @@
                 {
                     "name": "laravel-rust-fortify",
                     "url": "https://github.com/reusserdesign/laravel-rust-fortify"
+                },
+                {
+                    "name": "laravel-rust-authentication",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-authentication"
                 }
             ]
         }
