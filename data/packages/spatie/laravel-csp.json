@@ -35,6 +35,10 @@
         {
           "name": "laravel-rust-security-headers",
           "url": "https://github.com/jeffersongoncalves/laravel-rust-security-headers"
+        },
+        {
+          "name": "laravel-rust-security-headers",
+          "url": "https://github.com/bastianhenneberg/laravel-rust-security-headers"
         }
       ]
     }
