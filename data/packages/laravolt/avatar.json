@@ -15,7 +15,13 @@
             "status": "ported",
             "name": "laravel-initials-avatar",
             "url": "https://github.com/ozkanozcan/laravel-initials-avatar-rust",
-            "notes": "PNG, SVG and Gravatar output with the same config keys and themes."
+            "notes": "PNG, SVG and Gravatar output with the same config keys and themes.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-avatar",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-avatar"
+                }
+            ]
         }
     }
 }
