@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Redis and SQS queues are built in, but there is no dashboard or worker supervisor."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-horizon",
+            "url": "https://github.com/reusserdesign/laravel-go-horizon",
+            "notes": "Serves Horizon's own dashboard with the same API, Redis keys and horizon:* commands; workers run as goroutines in one process."
         },
         "rust": {
             "status": "ported",
