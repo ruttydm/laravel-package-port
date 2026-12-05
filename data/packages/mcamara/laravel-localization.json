@@ -46,6 +46,10 @@
                 {
                     "name": "laravel-rust-localization",
                     "url": "https://github.com/bastianhenneberg/laravel-rust-localization"
+                },
+                {
+                    "name": "laravel-rust-lang",
+                    "url": "https://github.com/veltix/laravel-rust-lang"
                 }
             ]
         }
