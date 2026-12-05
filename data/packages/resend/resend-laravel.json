@@ -6,10 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "Resend is a built-in mailer; set `MAIL_MAILER=resend`."
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Laravel for Go's built-in `resend` mailer (`MAIL_MAILER=resend`) only sends mail; there's no Resend API client or webhook handling. `github.com/resend/resend-go` is Resend's general-purpose Go SDK, not a Laravel package.",
+            "alternatives": [
+                {
+                    "name": "github.com/resend/resend-go/v4",
+                    "url": "https://github.com/resend/resend-go"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
