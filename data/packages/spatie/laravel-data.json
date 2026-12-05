@@ -6,10 +6,8 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "Handlers bind and validate request bodies into typed structs (`r.Validate`), and structs serialize to JSON and Inertia props. TypeScript generation isn't included."
+            "status": "needs-port",
+            "notes": "No port yet. Laravel for Go binds and validates request bodies into typed structs (`r.Validate`) and serializes structs to JSON and Inertia props, but has no data objects with casts, transformers, lazy properties, partial includes, collections or TypeScript generation."
         },
         "rust": {
             "status": "needs-port",

@@ -6,10 +6,8 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "Google, GitHub and Microsoft are built in, and `app.SocialProvider` registers any other OAuth 2.0 provider from its URLs. There is no catalog of ready-made providers."
+            "status": "needs-port",
+            "notes": "No port yet. Laravel for Go's social login has Google, GitHub and Microsoft built in, and `app.SocialProvider` registers any other OAuth 2.0 provider from its URLs, but there is no catalog of ready-made providers, OAuth 1.0a or Sign in with Apple."
         },
         "rust": {
             "status": "needs-port",

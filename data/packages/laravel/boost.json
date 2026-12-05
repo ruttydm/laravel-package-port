@@ -6,10 +6,8 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "built-in",
-            "name": "laravel-go",
-            "url": "https://github.com/laravel/go-framework",
-            "notes": "New apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version. The framework has no MCP tools yet; laravel-go-boost is a community port of Boost's MCP tools (beta).",
+            "status": "needs-port",
+            "notes": "No full port yet. New Laravel for Go apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version, but the framework has no MCP server, which is Boost's core. laravel-go-boost is a community port of Boost's MCP tools (beta).",
             "alternatives": [
                 {
                     "name": "laravel-go-boost",
@@ -18,10 +16,8 @@
             ]
         },
         "rust": {
-            "status": "built-in",
-            "name": "laravel-rust",
-            "url": "https://github.com/laravel/rust-framework",
-            "notes": "New apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version. The framework has no MCP tools yet; laravel-rust-boost is a community MCP server with docs search and compiler diagnostics; bento adds a compile-tested traps skill and an MCP server that looks up the framework version your project pins.",
+            "status": "needs-port",
+            "notes": "No full port yet. New Laravel for Rust apps ship AGENTS.md, CLAUDE.md, seven agent skills, and docs matched to your installed version, but the framework has no MCP server, which is Boost's core. laravel-rust-boost is a community MCP server with docs search and compiler diagnostics; bento adds a compile-tested traps skill and an MCP server that looks up the framework version your project pins.",
             "alternatives": [
                 {
                     "name": "laravel-rust-boost",

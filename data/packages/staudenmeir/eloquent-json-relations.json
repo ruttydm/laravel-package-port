@@ -6,8 +6,8 @@
     "first_party": false,
     "ports": {
         "rust": {
-            "status": "built-in",
-            "notes": "laravel-rust and serde cover JSON columns and querying or editing relations through JSON keys. laravel-json-relations adds what is missing: eager loading JSON relations for a list of models and `has` / `whereHas` filters on them.",
+            "status": "needs-port",
+            "notes": "No direct port yet. Laravel for Rust has no relationships through JSON keys; you can store keys in a `Json<T>` column and write the queries by hand. laravel-json-relations-rs adds eager loading and `has` / `whereHas` filters for those hand-written relations, but not declared relations, JSON pivot columns, morph relations or `hasManyThroughJson`.",
             "alternatives": [
                 {
                     "name": "laravel-json-relations-rs",
