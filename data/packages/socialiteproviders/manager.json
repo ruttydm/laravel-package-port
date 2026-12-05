@@ -13,7 +13,7 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No direct port yet. laravel-socialite-providers adds 13 common providers (Facebook, LinkedIn, Discord, GitLab, Slack, Azure and more) to Laravel for Rust's social login, but not the other ~270 providers, OAuth 1.0a or Sign in with Apple.",
+            "notes": "No direct port yet. laravel-socialite-providers adds 13 common providers (Facebook, LinkedIn, Discord, GitLab, Slack, Azure and more) to Laravel for Rust's social login, but not the other ~270 providers, OAuth 1.0a or Sign in with Apple. laravel-openid-connect adds any OpenID Connect issuer as a provider.",
             "alternatives": [
                 {
                     "name": "laravel-socialite-providers",
@@ -26,6 +26,10 @@
                 {
                     "name": "overtrue-laravel-socialite",
                     "url": "https://github.com/overtrue/laravel-rust-socialite"
+                },
+                {
+                    "name": "laravel-openid-connect",
+                    "url": "https://github.com/adrum/openid-connect-rust"
                 }
             ]
         }
