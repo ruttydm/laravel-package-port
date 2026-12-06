@@ -19,6 +19,10 @@
                 {
                     "name": "monitor-for-laravel-rust",
                     "url": "https://github.com/swissrust/monitor-for-laravel-rust"
+                },
+                {
+                    "name": "laravel-rust-monitor",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-monitor"
                 }
             ]
         }

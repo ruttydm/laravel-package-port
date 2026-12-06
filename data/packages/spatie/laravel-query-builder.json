@@ -21,6 +21,10 @@
                 {
                     "name": "laravel-query-builder",
                     "url": "https://github.com/rivervo/laravel-query-builder"
+                },
+                {
+                    "name": "laravel-rust-query-builder",
+                    "url": "https://github.com/cesarzambranod/laravel-rust-query-builder"
                 }
             ]
         }
