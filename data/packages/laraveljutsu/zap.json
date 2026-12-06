@@ -1,0 +1,17 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laraveljutsu/zap",
+    "description": "A flexible, performant, and developer-friendly schedule management system for Laravel",
+    "repository": "https://github.com/ludoguenet/laravel-zap",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. No general-purpose library covers availability, appointments, blocked times and bookable slots for models. `github.com/teambition/rrule-go` only expands recurrence rules and hasn't been updated in over a year."
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. No general-purpose library covers availability, appointments, blocked times and bookable slots for models. The `rrule` crate only expands recurrence rules and hasn't been updated in over a year."
+        }
+    }
+}
