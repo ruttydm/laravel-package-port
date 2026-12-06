@@ -10,14 +10,26 @@
             "name": "spatie-laravel-og-image",
             "url": "https://github.com/spatie/laravel-og-image-rust",
             "official": true,
-            "notes": "Official Spatie Rust port."
+            "notes": "Official Spatie Rust port.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-og-image",
+                    "url": "https://github.com/kitze/laravel-rust-og-image"
+                }
+            ]
         },
         "go": {
             "status": "ported",
             "name": "github.com/spatie/laravel-og-image-go",
             "url": "https://github.com/spatie/laravel-og-image-go",
             "official": true,
-            "notes": "Official Spatie Go port."
+            "notes": "Official Spatie Go port.",
+            "alternatives": [
+                {
+                    "name": "laravel-go-og-image",
+                    "url": "https://github.com/kitze/laravel-go-og-image"
+                }
+            ]
         }
     }
 }

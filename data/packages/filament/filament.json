@@ -76,6 +76,10 @@
                 {
                     "name": "xitekit-rs",
                     "url": "https://github.com/xitedev/xitekit-rs"
+                },
+                {
+                    "name": "laravel-admin",
+                    "url": "https://github.com/Majkie/laravel-admin"
                 }
             ]
         }
