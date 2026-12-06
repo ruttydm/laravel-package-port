@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-mailcoach-mailer",
+    "description": "The driver for sending transactional mails using Mailcoach in Laravel",
+    "repository": "https://github.com/spatie/laravel-mailcoach-mailer",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-mailcoach-mailer",
+            "url": "https://github.com/spatie/laravel-mailcoach-mailer-rust",
+            "official": true,
+            "notes": "Official Spatie Rust port."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/spatie/laravel-mailcoach-mailer-go",
+            "url": "https://github.com/spatie/laravel-mailcoach-mailer-go",
+            "official": true,
+            "notes": "Official Spatie Go port."
+        }
+    }
+}

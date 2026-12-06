@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "netipar/szamlazzhu",
+    "description": "Modern Laravel package for the szamlazz.hu invoicing API",
+    "repository": "https://github.com/NETipar/szamlazzhu",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "netipar-szamlazzhu",
+            "url": "https://github.com/NETipar/szamlazzhu-rust",
+            "official": true,
+            "notes": "Official Rust port of the Szamlazz.hu invoicing API integration."
+        }
+    }
+}

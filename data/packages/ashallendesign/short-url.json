@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "ashallendesign/short-url",
+    "description": "A Laravel package for creating shortened URLs for your web apps.",
+    "repository": "https://github.com/ash-jc-allen/short-url",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "lara-short-url",
+            "url": "https://github.com/lara-rust/short-url",
+            "notes": "Community port compatible with the PHP package's tables and behavior (beta)."
+        }
+    }
+}

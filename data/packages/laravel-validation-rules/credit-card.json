@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-validation-rules/credit-card",
+    "description": "Validate credit card number, expiration date, cvc",
+    "repository": "https://github.com/laravel-validation-rules/credit-card",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-credit-card",
+            "url": "https://github.com/bowerbird-si/laravel-rust-credit-card",
+            "notes": "Direct port: card number, expiration date and CVC validation rules."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/bowerbird-si/laravel-go-credit-card",
+            "url": "https://github.com/bowerbird-si/laravel-go-credit-card",
+            "notes": "Direct port: card number, expiration date and CVC validation."
+        }
+    }
+}

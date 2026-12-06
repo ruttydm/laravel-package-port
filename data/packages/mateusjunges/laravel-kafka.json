@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mateusjunges/laravel-kafka",
+    "description": "A kafka driver for laravel",
+    "repository": "https://github.com/mateusjunges/laravel-kafka",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-kafka",
+            "url": "https://github.com/mateusjunges/laravel-kafka-rs",
+            "official": true,
+            "notes": "Official Rust port with the fluent producer and consumer API."
+        }
+    }
+}

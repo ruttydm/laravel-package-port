@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "lettermint/lettermint-laravel",
+    "description": "Official Lettermint driver for Laravel",
+    "repository": "https://github.com/lettermint/lettermint-laravel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "lettermint-laravel",
+            "url": "https://github.com/lettermint/lettermint-laravel-rust",
+            "official": true,
+            "notes": "Official Lettermint mail driver and webhooks for Laravel for Rust."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/lettermint/lettermint-laravel-go",
+            "url": "https://github.com/lettermint/lettermint-laravel-go",
+            "official": true,
+            "notes": "Official Lettermint mail driver and webhooks for Laravel for Go."
+        }
+    }
+}

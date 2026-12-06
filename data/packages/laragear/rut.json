@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laragear/rut",
+    "description": "Tools to parse, validate and generate Chilean RUT in Laravel.",
+    "repository": "https://github.com/Laragear/Rut",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laracrust-rut",
+            "url": "https://github.com/Laracrust/Rut",
+            "notes": "Direct port: parse, format, validate and generate Chilean RUTs."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/laragopher/rut",
+            "url": "https://github.com/Laragopher/rut",
+            "notes": "Direct port: parse, format, validate and generate Chilean RUTs, with model and query helpers."
+        }
+    }
+}

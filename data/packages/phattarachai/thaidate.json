@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "phattarachai/thaidate",
+    "description": "A Laravel, PHP package for thaidate() function",
+    "repository": "https://github.com/phattarachai/thaidate",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "thaidate-laravel-rust",
+            "url": "https://github.com/phattarachai/thaidate-rust",
+            "official": true,
+            "notes": "Official Rust port: Buddhist-era years, Thai month and day names, Thai fiscal year."
+        }
+    }
+}

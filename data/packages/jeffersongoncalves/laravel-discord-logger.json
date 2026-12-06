@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "jeffersongoncalves/laravel-discord-logger",
+    "description": "Send Laravel logs to Discord with deduplication, configurable error grouping, rate limiting, async delivery and a graceful no-op when the webhook URL is missing.",
+    "repository": "https://github.com/jeffersongoncalves/laravel-discord-logger",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-discord-logger",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-discord-logger",
+            "official": true,
+            "notes": "Official Rust port; runtime context, stacktrace attachment and fallback channel not ported yet."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/jeffersongoncalves/laravel-go-discord-logger",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-discord-logger",
+            "official": true,
+            "notes": "Official Go port."
+        }
+    }
+}

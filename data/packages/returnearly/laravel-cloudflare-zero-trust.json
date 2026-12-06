@@ -11,6 +11,13 @@
             "url": "https://github.com/returnearly/laravel-rust-cloudflare-zero-trust",
             "official": true,
             "notes": "Official Rust port. Verifies Cloudflare Access JWTs and exposes Laravel for Rust middleware, principals, and identity enrichment."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/returnearly/laravel-go-cloudflare-zero-trust",
+            "url": "https://github.com/returnearly/laravel-go-cloudflare-zero-trust",
+            "official": true,
+            "notes": "Official Go port with 1:1 behavioral, security and test parity with the PHP package."
         }
     }
 }

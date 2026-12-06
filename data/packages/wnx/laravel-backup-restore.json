@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "wnx/laravel-backup-restore",
+    "description": "A package to restore database backups made with spatie/laravel-backup.",
+    "repository": "https://github.com/stefanzweifel/laravel-backup-restore",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "wnx-laravel-backup-restore",
+            "url": "https://github.com/stefanzweifel/laravel-backup-restore-rust",
+            "official": true,
+            "notes": "Official Rust port; deprecated Databases classes are not ported."
+        }
+    }
+}

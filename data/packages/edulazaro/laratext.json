@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "edulazaro/laratext",
+    "description": "Laravel localization package",
+    "repository": "https://github.com/edulazaro/laratext",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laratext",
+            "url": "https://github.com/edulazaro/laratext-rust",
+            "official": true,
+            "notes": "Official Rust port: translation keys with source text and auto-translation."
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "tonysm/globalid-laravel",
+    "description": "Identify app models with a URI. Inspired by the globalid gem.",
+    "repository": "https://github.com/tonysm/globalid-laravel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "globalid-laravel",
+            "url": "https://github.com/tonysm/globalid-laravel-rust",
+            "official": true,
+            "notes": "Official Rust port: global IDs and signed global IDs for models."
+        }
+    }
+}

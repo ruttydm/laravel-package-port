@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-missing-page-redirector",
+    "description": "Redirect missing pages in your Laravel application",
+    "repository": "https://github.com/spatie/laravel-missing-page-redirector",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-missing-page-redirector",
+            "url": "https://github.com/spatie/laravel-missing-page-redirector-rust",
+            "official": true,
+            "notes": "Official Spatie Rust port."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/spatie/laravel-missing-page-redirector-go",
+            "url": "https://github.com/spatie/laravel-missing-page-redirector-go",
+            "official": true,
+            "notes": "Official Spatie Go port."
+        }
+    }
+}

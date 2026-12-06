@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "jeffersongoncalves/laravel-scanner-guard",
+    "description": "Detect and ban vulnerability-scanner traffic on Laravel apps, with optional ASN-level blocking via laravel-visitor-fingerprint",
+    "repository": "https://github.com/jeffersongoncalves/laravel-scanner-guard",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-scanner-guard",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard",
+            "official": true,
+            "notes": "Official Rust port of the core; HTTP/cache drivers and central-app endpoints not ported yet."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard",
+            "official": true,
+            "notes": "Official Go port of the core; HTTP/cache drivers and central-app endpoints not ported yet."
+        }
+    }
+}

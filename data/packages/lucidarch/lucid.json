@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "lucidarch/lucid",
+    "description": "An architecture for scalable software.",
+    "repository": "https://github.com/lucidarch/lucid",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-lucid-rust",
+            "url": "https://github.com/vov4ik08/laravel-lucid-rust",
+            "notes": "Lucid features, operations and jobs, with queue integration and CLI scaffolding."
+        }
+    }
+}

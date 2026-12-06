@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "erag/laravel-pwa",
+    "description": "A simple and easy-to-use PWA (Progressive Web App) package for Laravel applications.",
+    "repository": "https://github.com/eramitgupta/laravel-pwa",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-pwa",
+            "url": "https://github.com/eramitgupta/laravel-rust-pwa",
+            "official": true,
+            "notes": "Official Rust version: manifest, service worker, offline page and install prompt."
+        }
+    }
+}

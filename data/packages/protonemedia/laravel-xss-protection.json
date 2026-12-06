@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "protonemedia/laravel-xss-protection",
+    "description": "Laravel XSS protection, middleware and sanitization",
+    "repository": "https://github.com/protonemedia/laravel-xss-protection",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-xss-protection",
+            "url": "https://github.com/protonemedia/laravel-rust-xss-protection",
+            "official": true,
+            "notes": "Official Rust crate (beta): XSS-cleaning input middleware."
+        }
+    }
+}

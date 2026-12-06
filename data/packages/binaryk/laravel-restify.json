@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "binaryk/laravel-restify",
+    "description": "Laravel REST API helpers",
+    "repository": "https://github.com/BinarCode/laravel-restify",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-restify",
+            "url": "https://github.com/BinarCode/laravel-restify-rust",
+            "official": true,
+            "notes": "Official Rust port: JSON:API endpoints, OpenAPI document and MCP tools from repository definitions."
+        }
+    }
+}

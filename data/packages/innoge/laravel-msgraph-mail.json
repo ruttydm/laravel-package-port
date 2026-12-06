@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "innoge/laravel-msgraph-mail",
+    "description": "Laravel Mail driver for Microsoft Office 365 using the MSGraph API",
+    "repository": "https://github.com/InnoGE/laravel-msgraph-mail",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "innoge-laravel-msgraph-mail",
+            "url": "https://github.com/InnoGE/laravel-msgraph-mail-rust",
+            "official": true,
+            "notes": "Official Rust port: sends mail through the Microsoft Graph API."
+        }
+    }
+}

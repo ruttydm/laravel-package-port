@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "bentonow/bento-laravel-sdk",
+    "description": "Laravel SDK for Bento",
+    "repository": "https://github.com/bentonow/bento-laravel-sdk",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "bento-laravel",
+            "url": "https://github.com/bentonow/bento-laravel-rust-sdk",
+            "official": true,
+            "notes": "Official Rust SDK: transactional mail, events and subscribers."
+        }
+    }
+}

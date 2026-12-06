@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "mischasigtermans/laravel-toon",
+    "description": "Laravel TOON: send data to LLMs and MCP clients in about half the tokens of JSON. Passes the TOON v4.1 spec test suite.",
+    "repository": "https://github.com/mischasigtermans/laravel-toon",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-toon-rust",
+            "url": "https://github.com/mischasigtermans/laravel-toon-rust",
+            "official": true,
+            "notes": "Official Rust port; passes the TOON v4.1 spec fixtures."
+        }
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "staudenmeir/laravel-cte",
+    "description": "Laravel queries with common table expressions",
+    "repository": "https://github.com/staudenmeir/laravel-cte",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cte-rs",
+            "url": "https://github.com/jfatr/laravel-cte-rs",
+            "notes": "Direct port: WITH and WITH RECURSIVE for laravel-rust queries."
+        }
+    }
+}

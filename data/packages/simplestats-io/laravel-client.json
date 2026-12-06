@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "simplestats-io/laravel-client",
+    "description": "Laravel analytics, server-side: follows the full funnel from visit to registration to payment, attributed to the channel that drove it. Revenue, MRR, churn and ROAS/CAC per channel. GDPR compliant, ad-blocker proof.",
+    "repository": "https://github.com/simplestats-io/laravel-client",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "simplestats-laravel-rust-client",
+            "url": "https://github.com/simplestats-io/laravel-rust-client",
+            "official": true,
+            "notes": "Official Rust client: server-side tracking of visitors, registrations and payments."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/simplestats-io/laravel-go-client",
+            "url": "https://github.com/simplestats-io/laravel-go-client",
+            "official": true,
+            "notes": "Official Go client: server-side tracking of visitors, registrations and payments."
+        }
+    }
+}

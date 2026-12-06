@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "overtrue/laravel-pinyin",
+    "description": "Chinese to Pinyin translator.",
+    "repository": "https://github.com/overtrue/laravel-pinyin",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "overtrue-laravel-pinyin",
+            "url": "https://github.com/overtrue/laravel-rust-pinyin",
+            "official": true,
+            "notes": "Official Rust port aligned with overtrue/pinyin 6.x, with a service provider."
+        }
+    }
+}

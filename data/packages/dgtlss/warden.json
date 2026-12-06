@@ -1,0 +1,16 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "dgtlss/warden",
+    "description": "A deterministic Laravel security gate for CI and deployment pipelines",
+    "repository": "https://github.com/dgtlss/warden",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "warden-rust",
+            "url": "https://github.com/dgtlss/warden-rust",
+            "official": true,
+            "notes": "Official Rust port: dependency audit and security gate for Laravel Rust apps and Cargo projects."
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-mailcoach-sdk",
+    "description": "An SDK to easily work with the Mailcoach API in Laravel apps",
+    "repository": "https://github.com/spatie/laravel-mailcoach-sdk",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "spatie-laravel-mailcoach-sdk",
+            "url": "https://github.com/spatie/laravel-mailcoach-sdk-rust",
+            "official": true,
+            "notes": "Official Spatie Rust port."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/spatie/laravel-mailcoach-sdk-go",
+            "url": "https://github.com/spatie/laravel-mailcoach-sdk-go",
+            "official": true,
+            "notes": "Official Spatie Go port."
+        }
+    }
+}
