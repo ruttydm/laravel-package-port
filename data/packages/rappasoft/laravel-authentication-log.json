@@ -1,0 +1,45 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "rappasoft/laravel-authentication-log",
+    "description": "Log user authentication details and send new device notifications.",
+    "repository": "https://github.com/rappasoft/laravel-authentication-log",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No direct port yet. Spatie's laravel-suspicious-login-go records every login and failed login with IP, user agent, device fingerprint and location, and emails users about new devices when a login looks suspicious, but it doesn't log logouts or offer trusted devices, webhooks or exports. `github.com/oschwald/geoip2-golang/v2` and `github.com/ua-parser/uap-go` are general-purpose libraries for the location and user-agent parts.",
+            "alternatives": [
+                {
+                    "name": "github.com/spatie/laravel-suspicious-login-go",
+                    "url": "https://github.com/spatie/laravel-suspicious-login-go"
+                },
+                {
+                    "name": "github.com/oschwald/geoip2-golang/v2",
+                    "url": "https://github.com/oschwald/geoip2-golang"
+                },
+                {
+                    "name": "github.com/ua-parser/uap-go",
+                    "url": "https://github.com/ua-parser/uap-go"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. Spatie's laravel-suspicious-login-rust records every login and failed login with IP, user agent, device fingerprint and location, and emails users about new devices when a login looks suspicious, but it doesn't log logouts or offer trusted devices, webhooks or exports. `maxminddb` and `ua-parser` are general-purpose libraries for the location and user-agent parts.",
+            "alternatives": [
+                {
+                    "name": "spatie-laravel-suspicious-login",
+                    "url": "https://github.com/spatie/laravel-suspicious-login-rust"
+                },
+                {
+                    "name": "maxminddb",
+                    "url": "https://github.com/oschwald/maxminddb-rust"
+                },
+                {
+                    "name": "ua-parser",
+                    "url": "https://github.com/ua-parser/uap-rust"
+                }
+            ]
+        }
+    }
+}
