@@ -1,0 +1,24 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "robertogallea/laravel-codicefiscale",
+    "description": "Codice fiscale validation for php/laravel",
+    "repository": "https://github.com/robertogallea/laravel-codicefiscale",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-codicefiscale-rs",
+            "url": "https://github.com/robertogallea/laravel-codicefiscale-rs",
+            "official": false,
+            "notes": "-"
+        },
+        "go": {
+            "status": "ported",
+            "name": "laravel-codicefiscale-go",
+            "url": "https://github.com/robertogallea/laravel-codicefiscale-go",
+            "official": false,
+            "notes": "-"
+        }
+    }
+}
+
