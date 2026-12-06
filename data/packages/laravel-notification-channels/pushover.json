@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-notification-channels/pushover",
+    "description": "Pushover notifications for Laravel.",
+    "repository": "https://github.com/laravel-notification-channels/pushover",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. No maintained general-purpose library: `github.com/gregdel/pushover`, the most used Go client, hasn't had a release since September 2025. A custom notification channel can call Pushover's API."
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `pushover-rs` is a general-purpose library, not a Laravel package. A Pushover API client with priorities, sounds, devices, emergency retries and attachments; the notification channel is left to the app.",
+            "alternatives": [
+                {
+                    "name": "pushover-rs",
+                    "url": "https://github.com/Emka877/pushover-rs"
+                }
+            ]
+        }
+    }
+}
