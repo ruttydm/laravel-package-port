@@ -8,7 +8,13 @@
         "go": {
             "status": "ported",
             "name": "laravel-impersonate-go",
-            "url": "https://github.com/orhan17/laravel-impersonate-go"
+            "url": "https://github.com/orhan17/laravel-impersonate-go",
+            "alternatives": [
+                {
+                    "name": "laravel-go-admin",
+                    "url": "https://github.com/kitze/laravel-go-admin"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

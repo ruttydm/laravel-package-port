@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/orhan17/laravel-sanctum-go",
             "url": "https://github.com/orhan17/laravel-sanctum-go",
-            "notes": "Personal access tokens with abilities, expiration and pruning, using Laravel Sanctum's table and token format, and the session auth Laravel for Go already has for SPAs, also on API routes. Early release (v0.x)."
+            "notes": "Personal access tokens with abilities, expiration and pruning, using Laravel Sanctum's table and token format, and the session auth Laravel for Go already has for SPAs, also on API routes. Early release (v0.x).",
+            "alternatives": [
+                {
+                    "name": "laravel-go-apikeys",
+                    "url": "https://github.com/kitze/laravel-go-apikeys"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

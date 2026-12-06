@@ -17,6 +17,10 @@
                 {
                     "name": "github.com/tmc/langchaingo",
                     "url": "https://github.com/tmc/langchaingo"
+                },
+                {
+                    "name": "laravel-go-ai-gateway",
+                    "url": "https://github.com/kitze/laravel-go-ai-gateway"
                 }
             ]
         },

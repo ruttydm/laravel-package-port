@@ -18,6 +18,10 @@
                 {
                     "name": "laravel-rust-auto-audit",
                     "url": "https://github.com/mudhairless/laravel-rust-auto-audit"
+                },
+                {
+                    "name": "laravel-rust-audit",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-audit"
                 }
             ]
         }

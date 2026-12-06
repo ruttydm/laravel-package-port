@@ -22,6 +22,10 @@
                 {
                     "name": "github.com/mark3labs/mcp-go",
                     "url": "https://github.com/mark3labs/mcp-go"
+                },
+                {
+                    "name": "laravel-go-mcp-oauth",
+                    "url": "https://github.com/kitze/laravel-go-mcp-oauth"
                 }
             ]
         },

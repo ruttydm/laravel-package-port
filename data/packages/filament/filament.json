@@ -31,6 +31,10 @@
                 {
                     "name": "Larakit",
                     "url": "https://github.com/larakitdev/larakit-go"
+                },
+                {
+                    "name": "Pulsar",
+                    "url": "https://github.com/PulsarLaravel/Pulsar/tree/main/pulsar-go"
                 }
             ]
         },
@@ -64,6 +68,10 @@
                 {
                     "name": "Larakit",
                     "url": "https://github.com/larakitdev/larakit-rust"
+                },
+                {
+                    "name": "Pulsar",
+                    "url": "https://github.com/PulsarLaravel/Pulsar/tree/main/pulsar-rust"
                 }
             ]
         }

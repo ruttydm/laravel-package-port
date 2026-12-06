@@ -18,6 +18,10 @@
                 {
                     "name": "laravel-go-openapi",
                     "url": "https://github.com/webville-dev/laravel-go-openapi"
+                },
+                {
+                    "name": "laravel-go-openapi",
+                    "url": "https://github.com/kitze/laravel-go-openapi"
                 }
             ]
         },
