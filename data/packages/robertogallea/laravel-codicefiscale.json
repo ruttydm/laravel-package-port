@@ -9,16 +9,15 @@
             "status": "ported",
             "name": "laravel-codicefiscale-rs",
             "url": "https://github.com/robertogallea/laravel-codicefiscale-rs",
-            "official": false,
-            "notes": "-"
+            "official": true,
+            "notes": "Parsing, generation, validation and omocodia handling, with matching behavior to PHP 3.3.0. A framework-agnostic core plus a Laravel for Rust adapter with validation rules, model columns and the update-places command."
         },
         "go": {
             "status": "ported",
             "name": "laravel-codicefiscale-go",
             "url": "https://github.com/robertogallea/laravel-codicefiscale-go",
-            "official": false,
-            "notes": "-"
+            "official": true,
+            "notes": "Parsing, generation, validation and omocodia handling, with matching behavior to PHP 3.3.0. A framework-agnostic core plus a Laravel for Go adapter with validation and matching rules and the update-places command."
         }
     }
 }
-
