@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laramint/laravel-brain",
+    "description": "Visualize your Laravel request lifecycle as an interactive graph",
+    "repository": "https://github.com/laramint/laravel-brain",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-brain",
+            "url": "https://github.com/jyoungblood/laravel-brain-rust",
+            "notes": "Fork of v2.7.1 that keeps the original graph viewer and replaces PHP discovery with a Rust source analyzer. Runs as a CLI with MCP tools, with optional Laravel for Rust integration to serve the viewer in-app. Early release (v0.1)."
+        }
+    }
+}
