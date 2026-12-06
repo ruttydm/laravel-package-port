@@ -1,0 +1,17 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "cybercog/laravel-ban",
+    "description": "Laravel Ban simplify blocking and banning Eloquent models.",
+    "repository": "https://github.com/cybercog/laravel-ban",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Laravel for Go has no bans; its authentication docs show how to keep suspended users out with a custom user query. No general-purpose library covers banning models."
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Laravel for Rust has no bans; its authentication docs suggest checking account status in a middleware or at login. No general-purpose library covers banning models."
+        }
+    }
+}
