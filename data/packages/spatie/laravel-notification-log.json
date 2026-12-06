@@ -1,0 +1,17 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-notification-log",
+    "description": "Log notifications sent by your Laravel app",
+    "repository": "https://github.com/spatie/laravel-notification-log",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. No general-purpose library covers logging sent notifications. Notifications fire no sent event, so the app has to record each send itself."
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. No general-purpose library covers logging sent notifications. Notifications fire no sent event, so the app has to record each send itself."
+        }
+    }
+}
