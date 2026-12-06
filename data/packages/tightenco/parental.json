@@ -4,5 +4,12 @@
     "description": "A simple eloquent trait that allows relationships to be accessed through child models.",
     "repository": "https://github.com/tighten/parental",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-parental-go",
+            "url": "https://github.com/orhan17/laravel-parental-go",
+            "notes": "Single table inheritance with child types, scoped child queries and relationships, Become and LoadChildren. Early v0.x release."
+        }
+    }
 }

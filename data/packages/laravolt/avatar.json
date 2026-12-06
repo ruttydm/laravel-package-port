@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/avatar",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/avatar",
-            "notes": "Initials avatars as PNG, SVG and base64 with themes, shapes, borders, ascii and uppercase options, Gravatar URLs, saving, cache and template functions."
+            "notes": "Initials avatars as PNG, SVG and base64 with themes, shapes, borders, ascii and uppercase options, Gravatar URLs, saving, cache and template functions.",
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-avatar",
+                    "url": "https://github.com/bowerbird-si/laravel-go-avatar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

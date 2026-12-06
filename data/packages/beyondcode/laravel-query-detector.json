@@ -4,5 +4,12 @@
     "description": "Laravel N+1 Query Detector",
     "repository": "https://github.com/beyondcode/laravel-query-detector",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-query-detector-go",
+            "url": "https://github.com/orhan17/laravel-query-detector-go",
+            "notes": "Per-request N+1 detection with threshold, ignored tables, and log, alert, console, JSON, header and event outputs. Early v0.x release."
+        }
+    }
 }

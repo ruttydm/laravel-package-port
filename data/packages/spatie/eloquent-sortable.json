@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-sortable-go",
+            "url": "https://github.com/orhan17/laravel-sortable-go",
+            "notes": "Order column on create, setNewOrder, moves, swaps, groups and ordered scopes. Early v0.x release."
         },
         "rust": {
             "status": "ported",

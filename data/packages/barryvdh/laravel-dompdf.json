@@ -26,6 +26,10 @@
                 {
                     "name": "typst-laravel",
                     "url": "https://github.com/doganarif/typst-laravel"
+                },
+                {
+                    "name": "laravel-rust-pdf",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-pdf"
                 }
             ]
         }
