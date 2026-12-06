@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "aaronfrancis/fast-paginate",
+    "description": "Fast paginate for Laravel",
+    "repository": "https://github.com/aarondfrancis/fast-paginate",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-fast-paginate-rs",
+            "url": "https://github.com/jfatr/laravel-fast-paginate-rs"
+        }
+    }
+}
