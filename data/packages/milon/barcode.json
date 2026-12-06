@@ -25,7 +25,13 @@
             "status": "ported",
             "name": "laravel-barcode",
             "url": "https://github.com/ozkanozcan/laravel-barcode-rust",
-            "notes": "Every milon type, 1D and 2D (QR code, PDF417, Data Matrix), as SVG, PNG, base64 PNG and HTML, with view functions. No JPEG output or QR logo."
+            "notes": "Every milon type, 1D and 2D (QR code, PDF417, Data Matrix), as SVG, PNG, base64 PNG and HTML, with view functions. No JPEG output or QR logo.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-barcode",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-barcode"
+                }
+            ]
         }
     }
 }

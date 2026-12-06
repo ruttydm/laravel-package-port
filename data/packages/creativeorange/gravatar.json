@@ -6,10 +6,10 @@
     "first_party": false,
     "ports": {
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-rust-gravatar",
             "url": "https://github.com/bowerbird-si/laravel-rust-gravatar",
-            "notes": "Gravatar URLs, configuration groups, existence checks and a MiniJinja template helper, tested against fixtures from the PHP package. Marked pre-release, with no tagged or crates.io release yet."
+            "notes": "Gravatar URLs, configuration groups, existence checks and a MiniJinja template helper, tested against fixtures from the PHP package. Released as 0.1.0 on crates.io."
         }
     }
 }
