@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-json-api/laravel",
+    "description": "JSON:API for Laravel applications.",
+    "repository": "https://github.com/laravel-json-api/laravel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-json-api is inspired by this package rather than ported from it: schemas, resource and relationship routes, compound documents, sparse fieldsets, filters, sorts, page pagination and validated writes.",
+            "alternatives": [
+                {
+                    "name": "laravel-json-api-rs",
+                    "url": "https://github.com/jfatr/laravel-json-api-rs"
+                }
+            ]
+        }
+    }
+}
