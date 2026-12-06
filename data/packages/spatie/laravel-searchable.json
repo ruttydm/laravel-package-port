@@ -1,0 +1,33 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-searchable",
+    "description": "Pragmatically search through models and other sources",
+    "repository": "https://github.com/spatie/laravel-searchable",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Built-in search covers one model at a time. `crosssearch` from ozsuite-go searches several models in one query, but it returns models rather than title and URL results, and has no custom search aspects. No general-purpose library covers grouped search across models.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/crosssearch",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/crosssearch"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Built-in search covers one model at a time. `laravel-cross-model-search` searches several models in one query but has no title and URL results or custom search aspects. `larasearch` keeps a global index with titles and URLs. No general-purpose library covers grouped search across models.",
+            "alternatives": [
+                {
+                    "name": "laravel-cross-model-search",
+                    "url": "https://github.com/protonemedia/laravel-rust-cross-model-search"
+                },
+                {
+                    "name": "larasearch",
+                    "url": "https://github.com/edulazaro/larasearch-rust"
+                }
+            ]
+        }
+    }
+}
