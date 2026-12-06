@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "franzose/closure-table",
+    "description": "Adjacency List’ed Closure Table database design pattern implementation for Laravel",
+    "repository": "https://github.com/franzose/ClosureTable",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-closure-table-rs",
+            "url": "https://github.com/jfatr/laravel-closure-table-rs"
+        }
+    }
+}
