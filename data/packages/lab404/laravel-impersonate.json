@@ -19,7 +19,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-impersonate",
-            "url": "https://github.com/rivervo/laravel-impersonate"
+            "url": "https://github.com/rivervo/laravel-impersonate",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-admin",
+                    "url": "https://github.com/kitze/laravel-rust-admin"
+                }
+            ]
         }
     }
 }

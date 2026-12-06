@@ -29,6 +29,10 @@
                 {
                     "name": "laravel-rust-api-tokens",
                     "url": "https://github.com/bastianhenneberg/laravel-rust-api-tokens"
+                },
+                {
+                    "name": "laravel-rust-apikeys",
+                    "url": "https://github.com/kitze/laravel-rust-apikeys"
                 }
             ]
         }
