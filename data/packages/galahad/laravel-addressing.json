@@ -1,0 +1,14 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "galahad/laravel-addressing",
+    "description": "Laravel package providing addressing functionality",
+    "repository": "https://github.com/glhd/laravel-addressing",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-addressing-rs",
+            "url": "https://github.com/jfatr/laravel-addressing-rs"
+        }
+    }
+}
