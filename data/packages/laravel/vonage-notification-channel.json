@@ -7,7 +7,13 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "Built-in SMS only supports Telnyx, and Vonage's Go SDK is archived."
+            "notes": "No direct port yet. swissecho sends SMS through Vonage among other gateways, routed per country, but it ports a different package rather than the Vonage channel. Built-in SMS only supports Telnyx, and Vonage's Go SDK is archived.",
+            "alternatives": [
+                {
+                    "name": "github.com/tekkenking/swissecho-go",
+                    "url": "https://github.com/tekkenking/swissecho-go"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
