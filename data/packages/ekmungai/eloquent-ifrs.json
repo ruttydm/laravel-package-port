@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "ekmungai/eloquent-ifrs",
+    "description": "Eloquent Double Entry Accounting with focus on IFRS Compliant Reporting",
+    "repository": "https://github.com/ekmungai/eloquent-ifrs",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/saidey/laravel-go-ifrs",
+            "url": "https://github.com/saidey/laravel-go-ifrs",
+            "notes": "Early independent Go port with a working double-entry ledger; IFRS financial statements and full feature parity are still planned."
+        }
+    }
+}
