@@ -22,6 +22,7 @@ class PortStatusController extends Controller
             'languages' => $this->catalog->languages(),
             'packages' => $this->catalog->packages(),
             'summaries' => $this->catalog->summaries(),
+            'topPackageCount' => $this->catalog->topPackages()->count(),
             'statuses' => PortStatus::cases(),
             'statsGeneratedAt' => $this->catalog->statsGeneratedAt(),
             'repositoryUrl' => $repository,
@@ -37,9 +38,13 @@ class PortStatusController extends Controller
 
         return response()->json([
             'generated_at' => $this->catalog->statsGeneratedAt()?->toIso8601String(),
+            'top_package_count' => $this->catalog->topPackageCount,
             'languages' => $languages->map->toArray()->all(),
             'packages' => $this->catalog->packages()
-                ->map(fn (Package $package): array => $package->toArray($languages))
+                ->map(fn (Package $package, int $index): array => [
+                    ...$package->toArray($languages),
+                    'top' => $index < $this->catalog->topPackageCount,
+                ])
                 ->all(),
         ]);
     }

@@ -6,14 +6,14 @@ Thanks for helping track the Laravel ecosystem beyond PHP! All of the data on th
 
 Matt Stauffer maintains this list with help from [Amp](https://ampcode.com), an AI coding agent, so don't be surprised to see automated replies:
 
-- **Hourly port check.** Every hour, Amp searches GitHub for new Laravel for Rust and Laravel for Go repositories, matches them to the packages we track, and commits the ones that qualify straight to `main`. If your port shows up on the site before your pull request is merged, that's why, and your PR may be closed as a duplicate.
+- **Hourly port check.** Every hour, Amp searches GitHub for new Laravel for Rust and Laravel for Go repositories, matches them to the packages on the list (adding the PHP package when it qualifies and isn't listed yet), and commits the ones that qualify straight to `main`. If your port shows up on the site before your pull request is merged, that's why, and your PR may be closed as a duplicate.
 - **Pull request review.** Amp also reviews pull requests against the rules in this file, then merges them, closes them with a reason, applies a corrected version, or flags them for Matt. Its comments are posted from Matt's GitHub account and say they're automated.
 
 Both follow the same rules as everyone else, all described below:
 
 - A port must be a real, usable Laravel for Rust or Laravel for Go library, not an app, demo or general-purpose library.
 - The original author's port is always the main entry. Otherwise the main entry is the most complete direct port, covering roughly 75% or more of the package. Everything else goes under `alternatives`, and entries are promoted or demoted as ports improve.
-- New packages need at least 250,000 monthly Packagist downloads, and tracked packages stay while they keep 100,000.
+- New packages need at least 1,000 monthly Packagist downloads. Coverage numbers only count the top 200 by monthly downloads.
 
 Matt reads every thread. If a decision looks wrong, reply on the pull request and a human will take a look.
 
@@ -105,17 +105,17 @@ Be picky about the main entry. It should be the original author's port, or a por
 
 ## Adding a package
 
-The site tracks the most-used Laravel packages, ranked by **monthly** Packagist downloads. Total downloads favor packages that peaked years ago, so we don't use them.
+The site aims to be the place to look up any Laravel package's ports, so you're welcome to add yours even if it's small. Packages are ranked by **monthly** Packagist downloads (total downloads favor packages that peaked years ago). The coverage percentages at the top of the site only count the **top 200** by that ranking, so adding smaller packages never changes what those numbers measure. Everything else is listed and searchable below them.
 
 A new package must:
 
-- have at least **250,000 monthly downloads** on Packagist,
+- have at least **1,000 monthly downloads** on Packagist,
 - be built for Laravel: not a general-purpose PHP library, not a framework internal such as `illuminate/*`, and not a package that mostly arrives as another package's dependency,
 - not be a plugin or add-on of a package we already track (for example a single Socialite provider), or a renamed copy of one,
 - not be a product built on Laravel, such as a CMS,
 - be maintained: not abandoned on Packagist, with a release in the last two years.
 
-A tracked package stays on the list as long as it keeps at least **100,000 monthly downloads**, so normal swings in download counts don't make packages drop off and come back.
+Packages aren't removed when their downloads drop. They just move down the list, and in or out of the top 200, as download counts change.
 
 To add one, create `data/packages/{vendor}/{package}.json`. The file path must match the Composer package name. Copy an existing file as a starting point and fill in:
 

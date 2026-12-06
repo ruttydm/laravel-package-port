@@ -86,6 +86,17 @@ test('summaries count each status per language', function () {
         ->and($go['percent'])->toBe(0);
 });
 
+test('summaries only count the top packages by monthly downloads', function () {
+    $catalog = new PortCatalog(base_path('tests/Fixtures/catalog'), topPackageCount: 1);
+    [$rust, $go] = $catalog->summaries()->all();
+
+    expect($catalog->packages())->toHaveCount(2)
+        ->and($catalog->topPackages()->pluck('name')->all())->toBe(['acme/popular'])
+        ->and($rust['total'])->toBe(1)
+        ->and($rust['counts'])->toMatchArray(['ported' => 1, 'built-in' => 0])
+        ->and($go['counts'])->toMatchArray(['in-progress' => 1, 'needs-port' => 0]);
+});
+
 test('it rejects invalid package files with a helpful message', function (string $path, array $package, string $message) {
     expect(fn () => catalogWithPackage($path, $package)->validate())
         ->toThrow(InvalidCatalogData::class, $message);

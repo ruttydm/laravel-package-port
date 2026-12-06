@@ -16,6 +16,18 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Coverage Scope
+    |--------------------------------------------------------------------------
+    |
+    | Coverage percentages only count this many of the most-downloaded
+    | packages, so they stay comparable as anyone adds smaller packages.
+    |
+    */
+
+    'top_package_count' => 200,
+
+    /*
+    |--------------------------------------------------------------------------
     | Source Repository
     |--------------------------------------------------------------------------
     |

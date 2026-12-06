@@ -22,7 +22,13 @@ class PortCatalog
     /** @var Collection<int, Package>|null */
     protected ?Collection $packages = null;
 
-    public function __construct(public readonly string $dataPath) {}
+    /**
+     * @param  int  $topPackageCount  How many of the most-downloaded packages the coverage summaries count.
+     */
+    public function __construct(
+        public readonly string $dataPath,
+        public readonly int $topPackageCount = 200,
+    ) {}
 
     /**
      * @return Collection<int, Language>
@@ -69,6 +75,16 @@ class PortCatalog
             ->values();
     }
 
+    /**
+     * The most-downloaded packages. Coverage only counts these, so it stays comparable as smaller packages are added.
+     *
+     * @return Collection<int, Package>
+     */
+    public function topPackages(): Collection
+    {
+        return $this->packages()->take($this->topPackageCount);
+    }
+
     public function statsGeneratedAt(): ?CarbonImmutable
     {
         $generatedAt = $this->stats()['generated_at'] ?? null;
@@ -77,13 +93,13 @@ class PortCatalog
     }
 
     /**
-     * Port progress for each language.
+     * Port progress for each language, across the top packages.
      *
      * @return Collection<int, array{language: Language, counts: array<string, int>, covered: int, total: int, percent: int}>
      */
     public function summaries(): Collection
     {
-        $packages = $this->packages();
+        $packages = $this->topPackages();
 
         return $this->languages()->map(function (Language $language) use ($packages): array {
             $counts = collect(PortStatus::cases())

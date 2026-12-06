@@ -1,6 +1,6 @@
 # Laravel Package Port Status
 
-Laravel now has versions beyond PHP. This site tracks the most popular Laravel PHP packages and whether each has been ported to the other languages Laravel runs in (currently **Rust** and **Go**), so you can see what's ready and what's still waiting on someone to build it.
+Laravel now has versions beyond PHP. This site lists Laravel PHP packages and whether each has been ported to the other languages Laravel runs in (currently **Rust** and **Go**), so you can look up any package and see what's ready and what's still waiting on someone to build it. Coverage percentages are measured across the top 200 packages by monthly downloads; any Laravel package with at least 1,000 monthly downloads can be added.
 
 ## How it works
 

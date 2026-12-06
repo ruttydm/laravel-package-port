@@ -4,7 +4,7 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Which of the most popular Laravel PHP packages have been ported to the {{ $languages->pluck('name')->join(', ', ' and ') }} versions of Laravel, and which still need a port.">
+        <meta name="description" content="Search Laravel PHP packages to see which have been ported to the {{ $languages->pluck('name')->join(', ', ' and ') }} versions of Laravel, and which still need a port.">
 
         <title>Laravel Package Port Status</title>
 
@@ -18,8 +18,8 @@
                 <div class="flex flex-col gap-5 lg:col-span-9 lg:gap-7">
                     <h1 class="text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[104px] lg:leading-[.88]">Laravel Package Port Status</h1>
                     <p class="max-w-[620px] text-[17px]/[23px] lg:text-xl/[26px]">
-                        Laravel now runs on {{ $languages->pluck('name')->join(', ', ' and ') }}. This tracks the {{ $packages->count() }} most-used Laravel PHP packages and where each one stands.
-                        Maintain one of them? See where it's at, and add your port when it ships.
+                        Laravel now runs on {{ $languages->pluck('name')->join(', ', ' and ') }}. Search {{ $packages->count() }} Laravel PHP packages to see which have a port and where to find it.
+                        Maintain a package? Add your port when it ships, or add your package if it isn't here yet.
                     </p>
                 </div>
 
@@ -41,7 +41,7 @@
                         <tr class="grid grid-cols-2 lg:table-row">
                             <th scope="col" class="col-span-2 py-5 align-top font-normal lg:pr-6 lg:pb-7">
                                 <h2 id="coverage-heading" class="text-[28px]/[30px] font-bold tracking-tight lg:text-[32px]/[34px]">Coverage</h2>
-                                <p class="mt-2 text-sm/[19px] lg:mt-4 lg:max-w-80 lg:text-[15px]/5">One status per package, per language. Ported, built in and not applicable all count as covered.</p>
+                                <p class="mt-2 text-sm/[19px] lg:mt-4 lg:max-w-80 lg:text-[15px]/5">Measured across the <strong class="font-bold">top {{ $topPackageCount }}</strong> packages by monthly downloads, so the numbers stay comparable as more packages are added. Ported, built in and not applicable all count as covered.</p>
                             </th>
                             @foreach ($summaries as $summary)
                                 <th scope="col" @class([
@@ -58,7 +58,7 @@
 
                                     <p class="mt-5 -ml-[3px] flex flex-col text-[76px] leading-[.85] font-bold tracking-[-.06em] tabular-nums lg:mt-8 lg:mb-5 lg:-ml-[5px] lg:text-[120px] lg:leading-[.82]">
                                         {{ $summary['percent'] }}%
-                                        <span class="mt-3 ml-[3px] text-[13px]/5 font-medium tracking-normal lg:mt-5 lg:ml-1.5 lg:text-[15px]/5">{{ $summary['covered'] }} of {{ $summary['total'] }} covered</span>
+                                        <span class="mt-3 ml-[3px] text-[13px]/5 font-medium tracking-normal lg:mt-5 lg:ml-1.5 lg:text-[15px]/5">{{ $summary['covered'] }} of the top {{ $summary['total'] }} covered</span>
                                     </p>
 
                                     <div class="mt-3.5 flex h-4 lg:mt-0 lg:h-6 {{ App\Enums\PortStatus::NeedsPort->barClasses() }}">
@@ -103,8 +103,15 @@
                 </table>
             </section>
 
-            <section aria-label="Packages">
-                <div class="flex flex-col gap-3.5 border-t-12 border-black pt-4 pb-4 lg:flex-row lg:items-center lg:gap-3 lg:py-5 dark:border-white" data-filters>
+            <section aria-labelledby="packages-heading">
+                <div class="border-t-12 border-black pt-5 lg:flex lg:items-baseline lg:gap-6 lg:pt-6 dark:border-white">
+                    <h2 id="packages-heading" class="text-[28px]/[30px] font-bold tracking-tight lg:shrink-0 lg:text-[32px]/[34px]">All packages</h2>
+                    <p class="mt-2 max-w-[640px] text-sm/[19px] lg:mt-0 lg:text-[15px]/5">
+                        Every package on the list, popular or not. The top {{ $topPackageCount }} by monthly downloads make up the coverage numbers above; the rest are here so you can still find them and their ports.
+                    </p>
+                </div>
+
+                <div class="flex flex-col gap-3.5 pt-4 pb-4 lg:flex-row lg:items-center lg:gap-3 lg:py-5" data-filters>
                     <label class="flex-1">
                         <span class="sr-only">Search packages</span>
                         <input type="search" data-filter="search" placeholder="Search packages…" class="h-12 w-full bg-white px-3.5 text-base font-medium text-black ring-2 ring-black ring-inset placeholder:text-zinc-500 focus:ring-red-500 focus:outline-none lg:h-11 lg:px-3 lg:text-[15px] dark:bg-zinc-950 dark:text-white dark:ring-white dark:placeholder:text-zinc-400">
@@ -132,8 +139,13 @@
                             <option value="name">Name (A–Z)</option>
                         </x-select>
 
-                        <x-select label="Maintainer" data-filter="party">
+                        <x-select label="Scope" data-filter="scope">
                             <option value="">All packages</option>
+                            <option value="top">Top {{ $topPackageCount }} only</option>
+                        </x-select>
+
+                        <x-select label="Maintainer" data-filter="party">
+                            <option value="">Any maintainer</option>
                             <option value="first">First-party only</option>
                             <option value="third">Third-party only</option>
                         </x-select>
@@ -169,6 +181,7 @@
                                     data-name="{{ $package->name }}"
                                     data-search="{{ Str::lower($package->name.' '.$package->description) }}"
                                     data-first-party="{{ $package->firstParty ? '1' : '0' }}"
+                                    data-top="{{ $loop->iteration <= $topPackageCount ? '1' : '0' }}"
                                     data-monthly="{{ $package->monthlyDownloads }}"
                                     data-total="{{ $package->totalDownloads }}"
                                     data-stars="{{ $package->stars }}"
@@ -229,6 +242,16 @@
                                         </div>
                                     </td>
                                 </tr>
+
+                                {{-- The script moves this between the last top package and the first other one, and hides it unless sorted by downloads. --}}
+                                @if ($loop->iteration === $topPackageCount && ! $loop->last)
+                                    <tr class="border-t-3 border-black max-lg:block dark:border-white" data-top-divider>
+                                        <td colspan="{{ $languages->count() + 4 }}" class="py-4 text-[13px]/[18px] max-lg:block lg:py-5 lg:text-sm">
+                                            <strong class="font-bold">End of the top {{ $topPackageCount }}.</strong>
+                                            Packages below don't count toward coverage, but they're listed so you can find them and their ports.
+                                        </td>
+                                    </tr>
+                                @endif
                             @endforeach
                         </tbody>
                     </table>
@@ -252,6 +275,9 @@
         "url": "https://github.com/you/my-port"
     }
 }</pre>
+                    <p>
+                        Don't see a package? Add it. Anything built for Laravel with at least 1,000 monthly downloads on Packagist is welcome, top {{ $topPackageCount }} or not.
+                    </p>
                     <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="self-start font-bold underline underline-offset-4 hover:text-red-600 dark:hover:text-red-400">Read the contributing guide →</a>
                 </div>
             </footer>

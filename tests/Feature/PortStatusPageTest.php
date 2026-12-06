@@ -31,8 +31,25 @@ test('the status page shows progress per language', function () {
     $this->get(route('ports.index'))
         ->assertOk()
         ->assertSee('100%')
-        ->assertSee('2 of 2 covered')
-        ->assertSee('0 of 2 covered');
+        ->assertSee('2 of the top 2 covered')
+        ->assertSee('0 of the top 2 covered')
+        ->assertDontSee('End of the top');
+});
+
+test('packages outside the top still list, below a divider, without counting toward coverage', function () {
+    config(['ports.top_package_count' => 1]);
+
+    $this->get(route('ports.index'))
+        ->assertOk()
+        ->assertSee('1 of the top 1 covered')
+        ->assertSeeInOrder(['acme/popular', 'End of the top 1.', 'acme/quiet'])
+        ->assertSee('Showing <span data-visible-count>2</span> of 2 packages', escape: false);
+
+    $this->getJson(route('ports.json'))
+        ->assertJsonPath('top_package_count', 1)
+        ->assertJsonPath('packages.0.top', true)
+        ->assertJsonPath('packages.1.name', 'acme/quiet')
+        ->assertJsonPath('packages.1.top', false);
 });
 
 test('the json endpoint exposes the full catalog', function () {

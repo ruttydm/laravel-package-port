@@ -12,7 +12,10 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        $this->app->singleton(PortCatalog::class, fn (): PortCatalog => new PortCatalog(config('ports.data_path')));
+        $this->app->singleton(PortCatalog::class, fn (): PortCatalog => new PortCatalog(
+            config('ports.data_path'),
+            config('ports.top_package_count'),
+        ));
     }
 
     /**
