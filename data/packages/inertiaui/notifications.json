@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "inertiaui/notifications",
+    "description": "Toasts and notifications for Laravel + Inertia.js",
+    "repository": "https://github.com/inertiaui/notifications",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go port yet. `inertia.Flash` covers a basic flashed toast, but there is no notification center, preferences, digests or Web Push."
+        },
+        "rust": {
+            "status": "ported",
+            "name": "inertiaui-notifications",
+            "url": "https://github.com/inertiaui/notifications/tree/main/rust",
+            "official": true,
+            "notes": "Beta. Lives in the same repository as the PHP package and ships with the same Vue and React components."
+        }
+    }
+}
