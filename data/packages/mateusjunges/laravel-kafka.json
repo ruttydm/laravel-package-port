@@ -10,7 +10,13 @@
             "name": "laravel-kafka",
             "url": "https://github.com/mateusjunges/laravel-kafka-rs",
             "official": true,
-            "notes": "Official Rust port with the fluent producer and consumer API."
+            "notes": "Official Rust port with the fluent producer and consumer API.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-kafka",
+                    "url": "https://github.com/q133ss/laravel-rust-kafka"
+                }
+            ]
         }
     }
 }
