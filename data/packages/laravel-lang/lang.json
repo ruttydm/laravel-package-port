@@ -20,7 +20,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-lang",
-            "url": "https://github.com/rivervo/laravel-lang"
+            "url": "https://github.com/rivervo/laravel-lang",
+            "alternatives": [
+                {
+                    "name": "owlfold-laravel-lang",
+                    "url": "https://github.com/owlfold/laravel-rust-lang"
+                }
+            ]
         }
     }
 }

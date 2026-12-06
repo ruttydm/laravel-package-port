@@ -28,6 +28,10 @@
                 {
                     "name": "laravel-image-rust",
                     "url": "https://github.com/mischasigtermans/laravel-image-rust"
+                },
+                {
+                    "name": "laravel-rust-image",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-image"
                 }
             ]
         }
