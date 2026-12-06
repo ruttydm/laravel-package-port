@@ -26,6 +26,10 @@
                 {
                     "name": "laravel-sqids",
                     "url": "https://github.com/ozkanozcan/laravel-sqids-rust"
+                },
+                {
+                    "name": "laravel-rust-hashids",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-hashids"
                 }
             ]
         }

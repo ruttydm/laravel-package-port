@@ -17,6 +17,10 @@
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/agent"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-visitor-fingerprint",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-visitor-fingerprint"
                 }
             ]
         },
