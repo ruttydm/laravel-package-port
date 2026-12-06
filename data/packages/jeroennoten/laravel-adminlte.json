@@ -10,14 +10,10 @@
             "notes": "This is a Blade theme, and Laravel for Go has no Blade. AdminLTE itself can still be used from `html/template` or Inertia views."
         },
         "rust": {
-            "status": "not-applicable",
-            "notes": "This is a Blade theme, and Laravel for Rust has no Blade. AdminLTE itself can still be used from MiniJinja or Inertia views. oxblade-adminlte is an unreleased community port on the oxblade Blade engine that so far covers only the page shell, menus and auth forms.",
-            "alternatives": [
-                {
-                    "name": "oxblade-adminlte",
-                    "url": "https://github.com/bowerbird-si/oxblade-adminlte"
-                }
-            ]
+            "status": "in-progress",
+            "name": "oxblade-adminlte",
+            "url": "https://github.com/bowerbird-si/oxblade-adminlte",
+            "notes": "Port on the oxblade Blade engine. The 0.1.0 alpha on crates.io covers the page shell, layout classes, the menu builder, asset and plugin resolution and the authentication forms; most widgets and options are still planned."
         }
     }
 }
