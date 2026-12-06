@@ -21,10 +21,14 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-purifier",
-            "url": "https://github.com/ozkanozcan/laravel-purifier-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "name": "laravel-rust-purifier",
+            "url": "https://github.com/bowerbird-si/laravel-rust-purifier",
+            "notes": "Port of the package, checked against mews/purifier 3.4.4 with PHP-generated fixtures (46 of 57 abilities covered, the rest intentionally stricter). Registered as a service provider; no config publishing. Early release (v0.1, alpha).",
             "alternatives": [
+                {
+                    "name": "laravel-purifier",
+                    "url": "https://github.com/ozkanozcan/laravel-purifier-rust"
+                },
                 {
                     "name": "laravel-rust-html-sanitizer",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer"

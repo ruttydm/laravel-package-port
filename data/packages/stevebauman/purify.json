@@ -28,6 +28,10 @@
                 {
                     "name": "laravel-rust-html-sanitizer",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer"
+                },
+                {
+                    "name": "laravel-rust-purifier",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-purifier"
                 }
             ]
         }
