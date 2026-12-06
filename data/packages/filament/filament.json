@@ -43,7 +43,7 @@
             "name": "filament-rust",
             "url": "https://filamentphp.com/rust",
             "official": true,
-            "notes": "Filament's official Rust port, announced on filamentphp.com. The filament-rust crate is under development and not ready for use. filarust is an unofficial direct port, early work in progress. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins. Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's.",
+            "notes": "Filament's official Rust port, announced on filamentphp.com. The filament-rust crate is under development and not ready for use. filarust is an unofficial direct port, early work in progress. laravel-rust-admin provides resource tables, forms, actions and a dashboard, but not Filament's relationship fields, file uploads, multiple panels or plugins. Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's. xitekit-rs is a pre-alpha table, form and dashboard builder for Inertia with its own spec, not a port of Filament.",
             "alternatives": [
                 {
                     "name": "filarust",
@@ -72,6 +72,10 @@
                 {
                     "name": "Pulsar",
                     "url": "https://github.com/PulsarLaravel/Pulsar/tree/main/pulsar-rust"
+                },
+                {
+                    "name": "xitekit-rs",
+                    "url": "https://github.com/xitedev/xitekit-rs"
                 }
             ]
         }
