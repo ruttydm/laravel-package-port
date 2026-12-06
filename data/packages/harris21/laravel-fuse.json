@@ -1,0 +1,29 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "harris21/laravel-fuse",
+    "description": "Circuit breaker for Laravel queue jobs. Protect your workers from cascading failures.",
+    "repository": "https://github.com/harris21/laravel-fuse",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `github.com/sony/gobreaker/v2` is a general-purpose library, not a Laravel package. A circuit breaker, with optional Redis-backed state shared between workers, that can wrap the call in a job middleware returning `queue.Release` while the circuit is open; per-service thresholds, events and the status page are up to you.",
+            "alternatives": [
+                {
+                    "name": "github.com/sony/gobreaker/v2",
+                    "url": "https://github.com/sony/gobreaker"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. `recloser` is a general-purpose library, not a Laravel package. An in-process circuit breaker that can wrap the call in a job middleware that releases the job while the circuit is open; sharing state across workers, events and the status page are up to you.",
+            "alternatives": [
+                {
+                    "name": "recloser",
+                    "url": "https://github.com/lerouxrgd/recloser"
+                }
+            ]
+        }
+    }
+}
