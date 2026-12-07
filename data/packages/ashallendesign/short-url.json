@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "lara-short-url",
             "url": "https://github.com/lara-rust/short-url",
-            "notes": "Community port compatible with the PHP package's tables and behavior (beta)."
+            "notes": "Community port compatible with the PHP package's tables and behavior (beta).",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-short-url",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-short-url"
+                }
+            ]
         }
     }
 }
