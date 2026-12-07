@@ -309,6 +309,7 @@ class EquivalentFinder
             'stats' => Arr::except($library->stats, ['parity']),
             'owner' => $library->owner(),
             'owner_burst' => $burst = $this->catalog->ownerBurst($library),
+            'burst_flagged' => $flagged = $this->isBurst($library, $official),
             'reasons' => array_values(array_filter([
                 $main ? 'Main entry on the port list' : null,
                 $official ? 'By the original package\'s author' : null,
@@ -316,10 +317,19 @@ class EquivalentFinder
                 $library->isVerified() ? 'Verified by a reviewer' : null,
                 $wire ? "Wire-compatible: {$wire->notes}" : null,
                 $library->generalPurpose ? 'General-purpose library, not built for Laravel' : null,
-                $burst >= self::BURST_THRESHOLD ? "Its owner created {$burst} libraries within a few days of it" : null,
+                $flagged ? "Its owner created {$burst} libraries within a few days of it" : null,
             ])),
             'score' => $score,
         ];
+    }
+
+    /**
+     * Whether a library came in a burst of new repositories from one owner. Official and
+     * verified libraries are never flagged: their author or a reviewer already vouches for them.
+     */
+    protected function isBurst(Library $library, bool $official): bool
+    {
+        return ! $official && ! $library->isVerified() && $this->catalog->ownerBurst($library) >= self::BURST_THRESHOLD;
     }
 
     protected function isPlatform(string $name): bool

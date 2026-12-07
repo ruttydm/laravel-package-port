@@ -59,7 +59,6 @@ class CapabilityController extends Controller
             'languages' => $this->catalog->languages(),
             'capability' => $capability,
             'options' => $capability['libraries'][$language->key],
-            'burstThreshold' => EquivalentFinder::BURST_THRESHOLD,
         ]);
     }
 

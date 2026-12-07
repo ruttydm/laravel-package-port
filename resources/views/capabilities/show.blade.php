@@ -93,7 +93,7 @@
                                     {{ $option['parity']['covered'] }} of {{ $option['parity']['abilities'] }} abilities covered, {{ $option['parity']['diverged'] }} diverged, {{ $option['parity']['planned'] }} planned
                                 </div>
                             @endif
-                            @if ($option['owner_burst'] >= $burstThreshold)
+                            @if ($option['burst_flagged'])
                                 <div class="basis-full text-amber-700 lg:text-right dark:text-amber-400">{{ $option['owner'] }} created {{ $option['owner_burst'] }} libraries within a few days of this one</div>
                             @endif
                         </dl>
