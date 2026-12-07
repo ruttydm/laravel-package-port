@@ -25,14 +25,12 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-geoip` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-geoip",
+            "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
+            "relation": "similar",
+            "notes": "Covers about 78%: the request's location, lookups by IP, MaxMind database and web service, ipinfo and ip-api drivers, fallbacks, custom drivers, locales and an update command. Not covered: the other four drivers, `fake()` and sharing the database through a disk.",
             "alternatives": [
-                {
-                    "name": "laravel-geoip",
-                    "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
-                    "relation": "similar"
-                },
                 {
                     "name": "maxminddb",
                     "url": "https://github.com/oschwald/maxminddb-rust",

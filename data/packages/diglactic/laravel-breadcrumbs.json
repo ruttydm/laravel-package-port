@@ -9,15 +9,11 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs` covers the same need but isn't a port of this package. Part of the OzSuite collection.",
-            "alternatives": [
-                {
-                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
-                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
-                    "relation": "similar"
-                }
-            ]
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
+            "relation": "similar",
+            "notes": "Covers about 80%: named breadcrumbs with parents, parameters, crumbs without URLs, custom data and rendering for the current route, with Bootstrap 5, Tailwind and JSON-LD templates. Not covered: route-model binding of parameters, before/after callbacks, macros and the other five template styles."
         },
         "rust": {
             "status": "in-progress",

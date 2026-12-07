@@ -30,14 +30,12 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-user-agent-rust` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-user-agent-rust",
+            "url": "https://github.com/mischasigtermans/laravel-user-agent-rust",
+            "relation": "similar",
+            "notes": "Covers about 90% with the same method names: `is()`, mobile, tablet, phone and desktop checks, browser, platform, device, robots, versions and languages. Not covered: `match()` with a custom regex.",
             "alternatives": [
-                {
-                    "name": "laravel-user-agent-rust",
-                    "url": "https://github.com/mischasigtermans/laravel-user-agent-rust",
-                    "relation": "similar"
-                },
                 {
                     "name": "laravel-rust-visitor-fingerprint",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint"

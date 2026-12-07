@@ -15,8 +15,11 @@
             "notes": "Writes the same actions, routes and runtime files as Wayfinder, with a `wayfinder:generate` command for the Vite plugin."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-rust-typegen` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-rust-wayfinder",
+            "url": "https://github.com/bastianhenneberg/laravel-rust-wayfinder",
+            "relation": "similar",
+            "notes": "Adapted from the Wayfinder draft for Laravel for Rust, with the same import paths and `{ url, method }` shape. Covers about 85%: per-handler functions, verb methods, parameters, `query`/`mergeQuery`, `.form` and a generate command with `--check`. Not covered: named-route modules, model objects as parameters, several routes per handler and regenerating from Vite.",
             "alternatives": [
                 {
                     "name": "laravel-rust-typegen",
@@ -26,10 +29,6 @@
                 {
                     "name": "laravel-rust-typescript-bridge",
                     "url": "https://github.com/n7olkachev/laravel-rust-typescript-bridge"
-                },
-                {
-                    "name": "laravel-rust-wayfinder",
-                    "url": "https://github.com/bastianhenneberg/laravel-rust-wayfinder"
                 }
             ]
         }

@@ -27,15 +27,11 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-geoip` covers the same need but isn't a port of this package.",
-            "alternatives": [
-                {
-                    "name": "laravel-geoip",
-                    "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
-                    "relation": "similar"
-                }
-            ]
+            "status": "ported",
+            "name": "laravel-geoip",
+            "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
+            "relation": "similar",
+            "notes": "Modelled on this package, with the same location fields and default location. Covers about 82%: lookups, MaxMind and ip-api, custom drivers, caching, currency, locales, failure logging and `geoip:update`. Not covered: ipgeolocation, ipdata, ipfinder and `geoip:clear`."
         }
     }
 }

@@ -119,7 +119,7 @@ Two more optional fields work on the main entry and on alternatives:
 
 - `"general_purpose": true` for a library that isn't built for Laravel for Rust or Go, such as casbin or chromedp.
 
-The main entry is a port unless it says `"relation": "similar"`. Use that when the best replacement does the same job without porting the package, such as Sentry's own Go SDK for `sentry/sentry-laravel`. It still counts as ported for coverage, since that's what people should use.
+The main entry is a port unless it says `"relation": "similar"`. Use that when the best replacement does the same job without porting the package, such as Sentry's own Go SDK for `sentry/sentry-laravel`. A similar package can be the main entry only when it functionally replaces the package and covers at least 75% of what it does; say in `notes` roughly how much it covers and what's missing. It still counts as ported for coverage, since that's what people should use. A direct port that covers less stays the main entry, as ports always do.
 - `"wire_compatible": "Same activity_log table and JSON properties"` when it reads and writes the same tables, sessions or serialized formats as the PHP package, so a PHP app and a Rust or Go app can run side by side. Say what is shared.
 
 ### Monorepos

@@ -9,14 +9,12 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/ozkanozcan/ozsuite-go/laravelgo/captcha` covers the same need but isn't a port of this package. Part of the OzSuite collection.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha",
+            "relation": "similar",
+            "notes": "Covers about 85%: reCAPTCHA v2 and v3 (plus Turnstile and hCaptcha), the script and widget, a validation rule and verification. Not covered: reCAPTCHA Enterprise, the invisible submit button, and the form macro API.",
             "alternatives": [
-                {
-                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
-                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha",
-                    "relation": "similar"
-                },
                 {
                     "name": "github.com/coderflexx/laravel-turnstile-go",
                     "url": "https://github.com/coderflexx/laravel-turnstile-go"
@@ -28,14 +26,12 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-captcha` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-captcha",
+            "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
+            "relation": "similar",
+            "notes": "Covers about 85%: reCAPTCHA v2 and v3 (plus Turnstile and hCaptcha), the script and widget, a `Captcha` rule, verification and a test fake. Not covered: reCAPTCHA Enterprise and the invisible submit button.",
             "alternatives": [
-                {
-                    "name": "laravel-captcha",
-                    "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
-                    "relation": "similar"
-                },
                 {
                     "name": "laracaptcha",
                     "url": "https://github.com/edulazaro/laracaptcha-rust"

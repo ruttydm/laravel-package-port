@@ -9,14 +9,12 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/ozkanozcan/ozsuite-go/laravelgo/sendgrid` covers the same need but isn't a port of this package. Part of the OzSuite collection.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/sendgrid",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/sendgrid",
+            "relation": "similar",
+            "notes": "Adds a `sendgrid` mailer to the framework's mail, with the API key and endpoint from the environment, full message mapping, extra payload fields, `send_at` and dynamic templates. Covers about 95%.",
             "alternatives": [
-                {
-                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/sendgrid",
-                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/sendgrid",
-                    "relation": "similar"
-                },
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
                     "url": "https://github.com/sendgrid/sendgrid-go",
@@ -30,14 +28,12 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-sendgrid` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-sendgrid",
+            "url": "https://github.com/ozkanozcan/laravel-sendgrid-rust",
+            "relation": "similar",
+            "notes": "Adds a `sendgrid` mail transport, with the API key and endpoint from the environment, full message mapping, extra payload fields, `send_at` and dynamic templates. Covers about 95%.",
             "alternatives": [
-                {
-                    "name": "laravel-sendgrid",
-                    "url": "https://github.com/ozkanozcan/laravel-sendgrid-rust",
-                    "relation": "similar"
-                },
                 {
                     "name": "laravel-rust-sendgrid",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-sendgrid"

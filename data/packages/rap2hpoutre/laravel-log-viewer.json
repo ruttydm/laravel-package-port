@@ -21,17 +21,16 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-log-viewer` covers the same need but isn't a port of this package. Needs the `daily` log channel, since logs go to stderr by default.",
+            "status": "ported",
+            "name": "laravel-log-viewer-rs",
+            "url": "https://github.com/rivervo/laravel-log-viewer-rs",
+            "relation": "similar",
+            "notes": "A port of opcodesio/log-viewer that covers about 85% of this package: browsing files and folders, parsed entries with search, downloads, deleting files, and glob and size limits. Needs the `daily` log channel, since logs go to stderr by default. The page isn't customisable.",
             "alternatives": [
                 {
                     "name": "laravel-log-viewer",
                     "url": "https://github.com/RanaMoizHaider/laravel-log-viewer",
                     "relation": "similar"
-                },
-                {
-                    "name": "laravel-log-viewer-rs",
-                    "url": "https://github.com/rivervo/laravel-log-viewer-rs"
                 }
             ]
         }

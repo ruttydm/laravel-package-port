@@ -9,14 +9,12 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/ozkanozcan/ozsuite-go/laravelgo/twilio` covers the same need but isn't a port of this package. Part of the OzSuite collection.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
+            "relation": "similar",
+            "notes": "Covers about 95%: a `twilio` notification channel for SMS, MMS, content templates, WhatsApp and calls, the same environment variables, ignored error codes and notifiable routing. Its README says it hasn't been tried against a live Twilio account.",
             "alternatives": [
-                {
-                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
-                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
-                    "relation": "similar"
-                },
                 {
                     "name": "github.com/twilio/twilio-go",
                     "url": "https://github.com/twilio/twilio-go",

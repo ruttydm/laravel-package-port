@@ -9,14 +9,12 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-go-openapi` covers the same need but isn't a port of this package. Infers OpenAPI 3.1 docs from routes, form structs, rules and response types, served with Scalar or Swagger UI.",
+            "status": "ported",
+            "name": "laravel-go-openapi",
+            "url": "https://github.com/webville-dev/laravel-go-openapi",
+            "relation": "similar",
+            "notes": "Covers about 90%: OpenAPI 3.1 inferred from routes, form structs, rules and response types with no annotations, error responses, security schemes, Scalar or Swagger UI, an export and check command, and `//openapi:` overrides. Docs are on by default rather than local-only.",
             "alternatives": [
-                {
-                    "name": "laravel-go-openapi",
-                    "url": "https://github.com/webville-dev/laravel-go-openapi",
-                    "relation": "similar"
-                },
                 {
                     "name": "github.com/swaggo/swag",
                     "url": "https://github.com/swaggo/swag",

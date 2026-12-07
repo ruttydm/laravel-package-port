@@ -31,8 +31,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-qrcode` covers the same need but isn't a port of this package.",
+            "status": "ported",
+            "name": "laravel-rust-qrcode",
+            "url": "https://github.com/bowerbird-si/laravel-rust-qrcode",
+            "notes": "Bowerbird community port v0.1.1 (alpha) on Laravel for Rust 0.2, checked against 83 PHP fixtures. Its parity matrix lists SVG, PNG and EPS output, sizes, colors, error correction, the data helpers and email embedding as covered or diverged; module styles, eye styles, gradients and logo merges are planned.",
             "alternatives": [
                 {
                     "name": "laravel-qrcode",
@@ -42,11 +44,6 @@
                 {
                     "name": "linkxtr-qrcode",
                     "url": "https://github.com/Linkxtr/linkxtr-qrcode"
-                },
-                {
-                    "name": "laravel-rust-qrcode",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-qrcode",
-                    "relation": "port"
                 }
             ]
         }
