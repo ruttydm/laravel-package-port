@@ -36,6 +36,11 @@
                     "name": "livewire",
                     "url": "https://github.com/firlus/livewire-rust",
                     "relation": "port"
+                },
+                {
+                    "name": "edsuuu/rustwire",
+                    "url": "https://github.com/edsuuu/rustwire",
+                    "relation": "port"
                 }
             ]
         }
