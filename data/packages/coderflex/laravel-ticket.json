@@ -10,11 +10,29 @@
             "name": "laravel-ticket",
             "url": "https://github.com/coderflexx/laravel-ticket-rs",
             "official": true,
-            "notes": "Official Rust port with the same tables, columns and stored values. laravel-rust-help-desk is a similar ticketing package (a port of jeffersongoncalves/laravel-help-desk), not a port of this one.",
+            "notes": "Official Rust port with the same tables, columns and stored values. laravel-rust-help-desk and laravel-rust-service-desk are similar ticketing packages (ports of jeffersongoncalves/laravel-help-desk and laravel-service-desk), not ports of this one.",
             "alternatives": [
                 {
                     "name": "laravel-rust-help-desk",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-help-desk"
+                },
+                {
+                    "name": "laravel-rust-service-desk",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-service-desk"
+                }
+            ]
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No Go port yet. laravel-go-help-desk and laravel-go-service-desk are similar ticketing packages (ports of jeffersongoncalves/laravel-help-desk and laravel-service-desk), not ports of this one.",
+            "alternatives": [
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-help-desk",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-help-desk"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-service-desk",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-service-desk"
                 }
             ]
         }

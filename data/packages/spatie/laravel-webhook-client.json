@@ -10,7 +10,13 @@
             "name": "github.com/spatie/laravel-webhook-client-go",
             "url": "https://github.com/spatie/laravel-webhook-client-go",
             "official": true,
-            "notes": "Spatie's official Go port."
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-webhook-signatures",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-webhook-signatures"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
