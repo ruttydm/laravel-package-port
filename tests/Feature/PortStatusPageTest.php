@@ -16,6 +16,7 @@ test('the status page lists every package with a column per language', function 
         ->assertSee('https://github.com/acme/popular-rs')
         ->assertSee('popular-rs')
         ->assertSee('https://github.com/someone/popular-community')
+        ->assertSeeInOrder(['auth-crate', '(general-purpose)'])
         ->assertSee('Rustavel ships with queues.')
         ->assertSee('Needs port')
         ->assertSee('https://github.com/acme/ports/edit/main/data/packages/acme/popular.json');
