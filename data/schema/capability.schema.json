@@ -1,0 +1,31 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "A capability: a need an app has, met by packages in each language",
+    "type": "object",
+    "required": ["slug", "name", "area", "description"],
+    "additionalProperties": false,
+    "properties": {
+        "$schema": { "type": "string" },
+        "slug": {
+            "description": "Must match the file name: data/capabilities/{slug}.json",
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "name": { "type": "string" },
+        "area": {
+            "description": "The group it is listed under, such as \"Auth\" or \"Data\"",
+            "type": "string"
+        },
+        "description": { "type": "string" },
+        "aliases": {
+            "description": "Other words people search for, such as \"rbac\"",
+            "type": "array",
+            "items": { "type": "string" }
+        },
+        "built_in": {
+            "description": "Notes keyed by language key, when that language's framework covers this without a package",
+            "type": "object",
+            "additionalProperties": { "type": "string" }
+        }
+    }
+}

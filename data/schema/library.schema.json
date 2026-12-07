@@ -1,0 +1,71 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "A Rust or Go library for Laravel, including native ones with no PHP original",
+    "type": "object",
+    "required": ["language", "url", "name"],
+    "additionalProperties": false,
+    "properties": {
+        "$schema": { "type": "string" },
+        "language": {
+            "description": "A language key from data/languages.json. The file must live under data/libraries/{language}/.",
+            "type": "string"
+        },
+        "url": {
+            "description": "Source URL. For a package in a subdirectory of a monorepo, link the subdirectory (https://github.com/owner/repo/tree/main/path).",
+            "type": "string",
+            "format": "uri"
+        },
+        "name": {
+            "description": "The crate name or Go module path",
+            "type": "string"
+        },
+        "description": { "type": "string" },
+        "status": { "type": "string", "enum": ["ported", "in-progress"], "default": "ported" },
+        "official": {
+            "description": "true when the original author of the related PHP package made it",
+            "type": "boolean",
+            "default": false
+        },
+        "general_purpose": {
+            "description": "true for a library that isn't built for Laravel for Rust or Go",
+            "type": "boolean",
+            "default": false
+        },
+        "capabilities": {
+            "description": "Capability slugs from data/capabilities/",
+            "type": "array",
+            "items": { "type": "string" },
+            "uniqueItems": true
+        },
+        "relations": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": ["type", "target"],
+                "additionalProperties": false,
+                "properties": {
+                    "type": { "type": "string", "enum": ["port-of", "similar-to", "plugin-of", "wire-compatible-with", "depends-on"] },
+                    "target": {
+                        "description": "A Composer package name in data/packages/ (spatie/laravel-permission), or a library ref (go:github.com/owner/repo)",
+                        "type": "string"
+                    },
+                    "notes": { "type": "string" }
+                }
+            }
+        },
+        "verified": {
+            "description": "Reviewers listed in data/reviewers.json who checked that it installs and does what it says. Only reviewers add these.",
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": ["by", "on"],
+                "additionalProperties": false,
+                "properties": {
+                    "by": { "type": "string", "description": "GitHub login" },
+                    "on": { "type": "string", "format": "date" },
+                    "notes": { "type": "string", "description": "What was checked, and against which framework version" }
+                }
+            }
+        }
+    }
+}

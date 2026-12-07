@@ -6,6 +6,7 @@ class Package
 {
     /**
      * @param  array<string, Port>  $ports  Keyed by language key.
+     * @param  list<string>  $capabilities  Capability slugs from data/capabilities/.
      */
     public function __construct(
         public readonly string $name,
@@ -17,7 +18,13 @@ class Package
         public readonly int $totalDownloads = 0,
         public readonly int $monthlyDownloads = 0,
         public readonly int $stars = 0,
+        public readonly array $capabilities = [],
     ) {}
+
+    public function ref(): string
+    {
+        return Ref::php($this->name);
+    }
 
     public function portFor(Language $language): Port
     {
@@ -61,6 +68,7 @@ class Package
                 'monthly' => $this->monthlyDownloads,
             ],
             'stars' => $this->stars,
+            'capabilities' => $this->capabilities,
             'ports' => $ports,
         ];
     }

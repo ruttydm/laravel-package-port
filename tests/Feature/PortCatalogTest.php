@@ -2,7 +2,9 @@
 
 use App\Catalog\Port;
 use App\Catalog\PortCatalog;
+use App\Catalog\Ref;
 use App\Enums\PortStatus;
+use App\Enums\RelationType;
 use App\Exceptions\Catalog\InvalidCatalogData;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Str;
@@ -151,3 +153,109 @@ test('it rejects malformed json', function () {
     expect(fn () => (new PortCatalog($directory))->validate())
         ->toThrow(InvalidCatalogData::class, 'packages/acme/quiet.json]: Invalid JSON');
 });
+
+test('refs identify a library by its source, so monorepo subdirectories are their own library', function () {
+    expect(Ref::forUrl('go', 'https://github.com/RedZuan/LaraGoX/tree/main/activitylog/'))->toBe('go:github.com/redzuan/laragox/activitylog')
+        ->and(Ref::forUrl('go', 'https://github.com/redzuan/laragox.git'))->toBe('go:github.com/redzuan/laragox')
+        ->and(Ref::forUrl('rust', 'https://github.com/acme/thing/blob/v1/crates/core'))->toBe('rust:github.com/acme/thing/crates/core')
+        ->and(Ref::forUrl('go', 'https://pkg.go.dev/github.com/acme/thing/v2'))->toBe('go:github.com/acme/thing/v2')
+        ->and(Ref::forUrl('rust', 'https://crates.io/crates/thing'))->toBe('rust:crates.io/crates/thing');
+});
+
+test('libraries merge port entries and library files by ref', function () {
+    $libraries = fixtureCatalog()->libraries();
+    $native = $libraries->get('go:github.com/someone/go-kit/auth');
+
+    expect($native->dataFile)->toBe('data/libraries/go/someone/native-auth.json')
+        ->and($native->description)->toBe('Native login for Laravel for Go.')
+        ->and($native->isNative())->toBeTrue()
+        ->and($native->isVerified())->toBeTrue()
+        ->and($native->verifications[0]['by'])->toBe('Reviewer')
+        ->and($native->owner())->toBe('someone')
+        ->and(array_map(fn ($relation) => $relation->type, $native->relationsTo('php:acme/popular')))
+        ->toBe([RelationType::SimilarTo, RelationType::WireCompatibleWith])
+        ->and($native->capabilities)->toBe(['authentication']);
+});
+
+test('main entries are ports and untyped alternatives are only similar', function () {
+    $libraries = fixtureCatalog()->libraries();
+
+    $main = $libraries->get('rust:github.com/acme/popular-rs');
+    $alternative = $libraries->get('rust:github.com/someone/popular-community');
+    $generalPurpose = $libraries->get('rust:github.com/other/auth-crate');
+
+    expect($main->relations[0]->type)->toBe(RelationType::PortOf)
+        ->and($main->relations[0]->main)->toBeTrue()
+        ->and($main->relations[0]->official)->toBeTrue()
+        ->and($main->isNative())->toBeFalse()
+        ->and($main->capabilities)->toBe(['authentication'])
+        ->and($alternative->relations[0]->type)->toBe(RelationType::SimilarTo)
+        ->and($generalPurpose->generalPurpose)->toBeTrue()
+        ->and($generalPurpose->isNative())->toBeFalse();
+});
+
+test('libraries can be found by url, name or ref', function () {
+    $catalog = fixtureCatalog();
+
+    expect($catalog->findLibraries('popular-rs')->pluck('ref')->all())->toBe(['rust:github.com/acme/popular-rs'])
+        ->and($catalog->findLibraries('https://github.com/someone/go-kit/tree/dev/auth')->pluck('ref')->all())->toBe(['go:github.com/someone/go-kit/auth'])
+        ->and($catalog->findLibraries('github.com/someone/go-kit/auth', 'rust'))->toBeEmpty()
+        ->and($catalog->findLibraries('rust:github.com/other/auth-crate'))->toHaveCount(1);
+});
+
+test('capabilities load with their built-in notes', function () {
+    $authentication = fixtureCatalog()->capabilities()->get('authentication');
+
+    expect($authentication->area)->toBe('Auth')
+        ->and($authentication->builtIn)->toBe(['go' => "Go's framework ships with session login."]);
+});
+
+/**
+ * @param  array<string, mixed>  $library
+ */
+function catalogWithLibrary(array $library): PortCatalog
+{
+    $directory = storage_path('framework/testing/catalog-'.Str::random(8));
+    File::copyDirectory(base_path('tests/Fixtures/catalog'), $directory);
+    File::put("{$directory}/libraries/go/someone/new.json", json_encode($library));
+
+    return new PortCatalog($directory);
+}
+
+test('it rejects invalid library files with a helpful message', function (array $library, string $message) {
+    expect(fn () => catalogWithLibrary($library)->validate())
+        ->toThrow(InvalidCatalogData::class, $message);
+})->with([
+    'wrong language directory' => [
+        ['language' => 'rust', 'url' => 'https://github.com/a/b', 'name' => 'b', 'capabilities' => ['queues']],
+        'should live under data/libraries/rust/',
+    ],
+    'unknown capability' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b', 'capabilities' => ['teleportation']],
+        'Unknown capability [teleportation]',
+    ],
+    'relation to an untracked package' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b', 'relations' => [['type' => 'port-of', 'target' => 'acme/missing']]],
+        "isn't a package in data/packages/",
+    ],
+    'verified by someone who is not a reviewer' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b', 'capabilities' => ['queues'], 'verified' => [['by' => 'stranger', 'on' => '2026-12-01']]],
+        "[stranger], who isn't listed in data/reviewers.json",
+    ],
+    'same library as another file' => [
+        ['language' => 'go', 'url' => 'https://github.com/Someone/go-kit/tree/main/auth', 'name' => 'x', 'capabilities' => ['queues']],
+        'describes the same library as data/libraries/go/someone/native-auth.json',
+    ],
+    'nothing to find it by' => [
+        ['language' => 'go', 'url' => 'https://github.com/a/b', 'name' => 'b'],
+        'Add at least one capability or relation',
+    ],
+]);
+
+test('it rejects unknown capabilities and alternative relations in package files', function (array $package, string $message) {
+    expect(fn () => catalogWithPackage('acme/new.json', ['name' => 'acme/new', 'description' => '', 'repository' => 'https://x.test', ...$package])->validate())
+        ->toThrow(InvalidCatalogData::class, $message);
+})->with([
+    'unknown capability' => [['ports' => [], 'capabilities' => ['nope']], 'Unknown capability [nope]'],
+    'unknown relation' => [['ports' => ['go' => ['status' => 'needs-port', 'alternatives' => [['name' => 'x', 'url' => 'https://x.test', 'relation' => 'fork']]]]], '"relation" must be one of: port, similar, plugin'],
+]);
