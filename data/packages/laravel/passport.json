@@ -41,6 +41,10 @@
                 {
                     "name": "laravel-rust-passport",
                     "url": "https://github.com/reusserdesign/laravel-rust-passport"
+                },
+                {
+                    "name": "laravel-rust-oauth",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-oauth"
                 }
             ]
         }
