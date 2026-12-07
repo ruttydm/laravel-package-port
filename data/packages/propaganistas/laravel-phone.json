@@ -22,6 +22,10 @@
                 {
                     "name": "github.com/bowerbird-si/laravel-go-phone",
                     "url": "https://github.com/bowerbird-si/laravel-go-phone"
+                },
+                {
+                    "name": "github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules"
                 }
             ]
         },
