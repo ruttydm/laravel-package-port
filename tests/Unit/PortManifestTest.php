@@ -83,3 +83,17 @@ test('it tells whether a framework requirement includes the latest release line'
     'go same line' => ['go', 'v0.2.3', true],
     'go older line' => ['go', 'v0.1.0', false],
 ]);
+
+test('it counts the framework releases newer than the newest one a requirement allows', function (string $language, string $requirement, ?int $behind) {
+    $releases = $language === 'go' ? ['v0.1.0', 'v0.1.1', 'v0.2.0', 'v0.3.0'] : ['0.1.0', '0.1.1', '0.2.0', '0.3.0'];
+
+    expect(FrameworkVersion::releasesBehind($language, $requirement, $releases))->toBe($behind);
+})->with([
+    'rust current' => ['rust', '>=0.1.0, <1.0', 0],
+    'rust one line behind' => ['rust', '0.2', 1],
+    'rust two lines behind' => ['rust', '0.1', 2],
+    'rust pinned to an old patch' => ['rust', '=0.1.0', 3],
+    'go one behind' => ['go', 'v0.2.0', 1],
+    'go two behind' => ['go', 'v0.1.0', 2],
+    'unreadable' => ['rust', 'nonsense', null],
+]);

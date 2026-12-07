@@ -78,6 +78,7 @@ If a package has several ports, list the extras under `alternatives`. The main e
 - Otherwise, the main entry is the most complete direct port (see below).
 - When a better port appears, promote it and move the previous main entry into `alternatives`. When the main entry falls behind, or turns out not to port this package, demote it the same way. A pull request that does this should explain why the new main entry is the better choice.
 - A community port only replaces another community port as the main entry when it is clearly more complete: it has several substantial features of the package that the current main entry lacks, and keeps up with it on almost everything else. Catching up, or pulling ahead by one command or feature, isn't enough; on a close call the current main entry stays. We check each feature in the code of a tagged release, so comparison tables in pull requests help us review but don't decide it.
+- A port that is two or more releases of Laravel for Rust or Go behind (its `Cargo.toml` or `go.mod` can't use the newest two framework releases) counts against it in this comparison. A current community port can replace a main entry that has fallen that far behind, unless the main entry is official. The site shows each port's framework requirement and how many releases it is behind.
 - Never remove a port, and never replace an official main entry with a community port.
 
 ```json
@@ -184,7 +185,7 @@ Leave download and star counts alone. They're pulled from Packagist automaticall
 
 ## Adding a library
 
-Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library); the 1,000-download floor doesn't, because it's a Packagist rule.
+Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library). Instead of the Packagist download floor, a library file is only shown once it has a tagged release and, for Rust, more than 100 downloads on crates.io (Go has no download counts, so a tagged version on the Go module proxy is enough). Until the weekly refresh confirms that, the file is kept, so the library isn't added twice, but the site, the API and MCP hide it.
 
 ```json
 {

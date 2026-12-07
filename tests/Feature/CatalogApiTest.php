@@ -1,5 +1,7 @@
 <?php
 
+use Illuminate\Support\Facades\File;
+
 beforeEach(function () {
     config(['ports.data_path' => base_path('tests/Fixtures/catalog')]);
 });
@@ -92,7 +94,41 @@ test('options say whether they build against the latest framework release, and l
     $data = $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'go']))->assertOk()->json('data');
     $byName = collect($data['options'])->keyBy('name');
 
-    expect($byName['github.com/someone/go-kit/auth']['framework'])->toBe(['latest' => 'v0.2.0', 'requirement' => 'v0.2.0', 'supports_latest' => true])
+    expect($byName['github.com/someone/go-kit/auth']['framework'])->toMatchArray(['latest' => 'v0.2.0', 'requirement' => 'v0.2.0', 'supports_latest' => true])
         ->and($byName['github.com/someone/popular-go']['framework']['supports_latest'])->toBeFalse()
         ->and($data['gaps'])->toContain('Built against the framework at v0.1.0; the latest release is v0.2.0.');
+});
+
+test('a library two or more framework releases behind ranks below current ones', function () {
+    $directory = storage_path('framework/testing/catalog-behind');
+    File::copyDirectory(base_path('tests/Fixtures/catalog'), $directory);
+    File::put("{$directory}/library-stats.json", json_encode([
+        'frameworks' => ['rust' => '0.3.0'],
+        'framework_releases' => ['rust' => ['0.1.0', '0.1.1', '0.2.0', '0.3.0']],
+        'libraries' => [
+            'rust:github.com/someone/popular-community' => ['framework_version' => '0.1'],
+            'rust:github.com/other/auth-crate' => ['framework_version' => '0.2'],
+        ],
+    ]));
+    config(['ports.data_path' => $directory]);
+
+    $options = $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'rust']))->assertOk()->json('data.options');
+
+    expect(array_column($options, 'name'))->toBe(['popular-rs', 'auth-crate', 'popular-community'])
+        ->and($options[2]['framework']['releases_behind'])->toBe(2)
+        ->and($options[1]['framework']['releases_behind'])->toBe(1);
+
+    File::deleteDirectory(storage_path('framework/testing'));
+});
+
+test('libraries only in data/libraries are hidden until they have a release with enough downloads', function () {
+    $refs = array_column($this->getJson(route('api.libraries.index', ['language' => 'rust']))->assertOk()->json('data'), 'ref');
+    $all = array_column($this->getJson(route('api.libraries.index', ['language' => 'rust', 'include_unlisted' => 1]))->json('data'), 'ref');
+
+    expect($refs)->not->toContain('rust:github.com/someone/unreleased-auth')
+        ->and($all)->toContain('rust:github.com/someone/unreleased-auth');
+
+    $this->getJson(route('api.resolve', ['library' => 'unreleased-auth', 'language' => 'rust']))
+        ->assertOk()
+        ->assertJsonPath('data.0.listed', false);
 });

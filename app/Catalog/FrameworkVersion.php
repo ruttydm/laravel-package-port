@@ -58,6 +58,74 @@ class FrameworkVersion
     }
 
     /**
+     * How many framework releases are newer than the newest one the requirement allows: 0 when it
+     * allows the latest, null when the requirement can't be read or no release list is known.
+     *
+     * @param  list<string>  $releases
+     */
+    public static function releasesBehind(string $language, string $requirement, array $releases): ?int
+    {
+        $parsed = array_values(array_filter(array_map(self::parse(...), $releases)));
+
+        if ($parsed === []) {
+            return null;
+        }
+
+        usort($parsed, fn (array $a, array $b): int => $a <=> $b);
+        $allowed = null;
+
+        foreach ($parsed as $release) {
+            $matches = $language === 'go' ? self::goAllows($requirement, $release) : self::rustAllows($requirement, $release);
+
+            if ($matches === null) {
+                return null;
+            }
+
+            if ($matches) {
+                $allowed = $release;
+            }
+        }
+
+        if ($allowed === null) {
+            return null;
+        }
+
+        return count(array_filter($parsed, fn (array $release): bool => $release > $allowed));
+    }
+
+    /**
+     * @param  array{int, int, int}  $release
+     */
+    protected static function goAllows(string $requirement, array $release): ?bool
+    {
+        $required = self::parse($requirement);
+
+        return $required === null ? null : self::compatibilityKey($required) === self::compatibilityKey($release) && $release >= $required;
+    }
+
+    /**
+     * @param  array{int, int, int}  $release
+     */
+    protected static function rustAllows(string $requirement, array $release): ?bool
+    {
+        $comparators = array_filter(array_map('trim', explode(',', $requirement)), fn (string $part): bool => $part !== '');
+
+        if ($comparators === []) {
+            return null;
+        }
+
+        foreach ($comparators as $comparator) {
+            $matches = self::matches($comparator, $release);
+
+            if ($matches !== true) {
+                return $matches;
+            }
+        }
+
+        return true;
+    }
+
+    /**
      * The release line a version belongs to: the major version, or the minor one below 1.0, e.g. "0.2".
      */
     public static function line(string $version): ?string

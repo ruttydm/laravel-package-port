@@ -276,7 +276,7 @@ class PortCatalog
                         $relations[] = new Relation(RelationType::WireCompatibleWith, $package->ref(), $port->wireCompatible, official: $port->official);
                     }
 
-                    $add($language, $port->url, $port->name, ['status' => $port->status], $relations);
+                    $add($language, $port->url, $port->name, ['status' => $port->status, 'in_package_file' => true], $relations);
                 }
 
                 foreach ($port->alternatives as $alternative) {
@@ -286,7 +286,7 @@ class PortCatalog
                         $relations[] = new Relation(RelationType::WireCompatibleWith, $package->ref(), $alternative['wire_compatible'], official: $alternative['official']);
                     }
 
-                    $add($language, $alternative['url'], $alternative['name'], ['general_purpose' => $alternative['general_purpose'] ?: null], $relations);
+                    $add($language, $alternative['url'], $alternative['name'], ['general_purpose' => $alternative['general_purpose'] ?: null, 'in_package_file' => true], $relations);
                 }
             }
         }
@@ -340,6 +340,7 @@ class PortCatalog
                     verifications: $entry['verified'],
                     stats: $stats[$ref] ?? [],
                     dataFile: $entry['data_file'] ?? null,
+                    inPackageFile: (bool) ($entry['in_package_file'] ?? false),
                 );
             })
             ->sortKeys();
@@ -358,7 +359,7 @@ class PortCatalog
     /**
      * Whether a library builds against its framework's latest release line.
      *
-     * @return array{latest: string, requirement: string, supports_latest: ?bool}|null null when either version is unknown.
+     * @return array{latest: string, requirement: string, supports_latest: ?bool, releases_behind: ?int}|null null when either version is unknown.
      */
     public function frameworkSupport(Library $library): ?array
     {
@@ -373,6 +374,7 @@ class PortCatalog
             'latest' => $latest,
             'requirement' => $requirement,
             'supports_latest' => FrameworkVersion::supportsLatest($library->language, $requirement, $latest),
+            'releases_behind' => FrameworkVersion::releasesBehind($library->language, $requirement, $this->libraryStats()['framework_releases'][$library->language] ?? []),
         ];
     }
 
@@ -404,6 +406,16 @@ class PortCatalog
                 && isset($other->stats['created_at'])
                 && abs(CarbonImmutable::parse($other->stats['created_at'])->diffInDays($created)) <= 3)
             ->count();
+    }
+
+    /**
+     * The libraries shown to people: see Library::isListed().
+     *
+     * @return Collection<string, Library>
+     */
+    public function listedLibraries(): Collection
+    {
+        return $this->libraries()->filter(fn (Library $library): bool => $library->isListed());
     }
 
     /**

@@ -19,6 +19,11 @@ class EquivalentFinder
      */
     public const BURST_THRESHOLD = 10;
 
+    /**
+     * How many framework releases a library can fall behind before it ranks below current ones.
+     */
+    public const RELEASES_BEHIND_THRESHOLD = 2;
+
     public function __construct(protected PortCatalog $catalog) {}
 
     /**
@@ -61,7 +66,7 @@ class EquivalentFinder
      */
     public function optionsFor(string $target, string $language): array
     {
-        return $this->catalog->libraries()
+        return $this->catalog->listedLibraries()
             ->filter(fn (Library $library): bool => $library->language === $language && $library->relationsTo($target) !== [])
             ->map(fn (Library $library): array => $this->option($library, $library->relationsTo($target)))
             ->sortByDesc('score')
@@ -220,7 +225,7 @@ class EquivalentFinder
             return [];
         }
 
-        return $this->catalog->libraries()
+        return $this->catalog->listedLibraries()
             ->filter(fn (Library $library): bool => $library->language === $language
                 && ! in_array($library->ref, $exclude, true)
                 && array_intersect($capabilities, $library->capabilities) !== [])
@@ -264,7 +269,7 @@ class EquivalentFinder
         $framework = $options[0]['framework'] ?? null;
 
         if (($framework['supports_latest'] ?? null) === false) {
-            $gaps[] = "Built against the framework at {$framework['requirement']}; the latest release is {$framework['latest']}.";
+            $gaps[] = "Built against the framework at {$framework['requirement']}".($framework['releases_behind'] ? ", {$framework['releases_behind']} releases behind" : '')."; the latest release is {$framework['latest']}.";
         }
 
         return $gaps;
@@ -282,6 +287,7 @@ class EquivalentFinder
         $wire = collect($relations)->first(fn (Relation $relation): bool => $relation->type === RelationType::WireCompatibleWith);
         $framework = $this->catalog->frameworkSupport($library);
         $behind = ($framework['supports_latest'] ?? null) === false;
+        $farBehind = ($framework['releases_behind'] ?? 0) >= self::RELEASES_BEHIND_THRESHOLD;
 
         $score = ($main ? 1000 : 0)
             + ($official ? 500 : 0)
@@ -294,6 +300,9 @@ class EquivalentFinder
         + ($library->isVerified() ? 80 : 0)
         + ($wire ? 40 : 0)
         + ($library->status === PortStatus::Ported ? 30 : 0)
+        + (($framework['supports_latest'] ?? null) === true ? 40 : 0)
+        - ($farBehind ? 150 : 0)
+        - ($this->isBurst($library, $official) ? 50 : 0)
         - ($library->generalPurpose ? 60 : 0)
         + min(20, (int) (($library->stats['stars'] ?? 0) / 10));
 
@@ -325,7 +334,7 @@ class EquivalentFinder
                 $strongest ? $strongest->type->description() : null,
                 $library->isVerified() ? 'Verified by a reviewer' : null,
                 $wire ? "Wire-compatible: {$wire->notes}" : null,
-                $behind ? "Requires the framework at {$framework['requirement']}, not the latest {$framework['latest']}" : null,
+                $behind ? "Requires the framework at {$framework['requirement']}, ".($framework['releases_behind'] ? "{$framework['releases_behind']} releases behind the latest, {$framework['latest']}" : "not the latest {$framework['latest']}") : null,
                 $library->generalPurpose ? 'General-purpose library, not built for Laravel' : null,
                 $flagged ? "Its owner created {$burst} libraries within a few days of it" : null,
             ])),

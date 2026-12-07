@@ -24,7 +24,7 @@ class CapabilityController extends Controller
     public function index(Request $request): View
     {
         $language = $this->language($request);
-        $libraries = $this->catalog->libraries()->filter(fn (Library $library): bool => $library->language === $language->key);
+        $libraries = $this->catalog->listedLibraries()->filter(fn (Library $library): bool => $library->language === $language->key);
         $packages = $this->catalog->packages();
 
         $capabilities = $this->catalog->capabilities()

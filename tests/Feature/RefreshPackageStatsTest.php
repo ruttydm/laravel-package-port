@@ -46,6 +46,9 @@ test('library stats read releases, the framework version and a monorepo subdirec
         'raw.githubusercontent.com/someone/go-kit/dev/auth/go.mod' => Http::response("module github.com/someone/go-kit/auth\n\nrequire go.laravel.com v0.2.0\n"),
         'raw.githubusercontent.com/someone/go-kit/dev/auth/parity.toml' => Http::response("[upstream]\npackage = \"acme/popular\"\n\n[[ability]]\nstatus = \"covered\"\n\n[[ability]]\nstatus = \"planned\"\n"),
         'proxy.golang.org/go.laravel.com/@latest' => Http::response(['Version' => 'v0.3.0']),
+        'proxy.golang.org/go.laravel.com/@v/list' => Http::response("v0.2.0\nv0.3.0\nv0.1.0\n"),
+        'proxy.golang.org/github.com/someone/go-kit/auth/@v/list' => Http::response("v0.4.0\nv0.3.2\n"),
+        'crates.io/api/v1/crates/laravel-rust/versions' => Http::response(['versions' => [['num' => '0.3.1', 'yanked' => false], ['num' => '0.3.0', 'yanked' => true], ['num' => '0.2.0', 'yanked' => false]]]),
         'crates.io/api/v1/crates/laravel-rust' => Http::response(['crate' => ['max_stable_version' => '0.3.1']]),
         'api.github.com/*' => Http::response(status: 404),
         'raw.githubusercontent.com/*' => Http::response(status: 404),
@@ -56,7 +59,9 @@ test('library stats read releases, the framework version and a monorepo subdirec
     $file = json_decode(File::get("{$this->directory}/library-stats.json"), true);
     $stats = $file['libraries'];
 
-    expect($file['frameworks'])->toBe(['go' => 'v0.3.0', 'rust' => '0.3.1']);
+    expect($file['frameworks'])->toBe(['go' => 'v0.3.0', 'rust' => '0.3.1'])
+        ->and($file['framework_releases'])->toBe(['go' => ['v0.1.0', 'v0.2.0', 'v0.3.0'], 'rust' => ['0.2.0', '0.3.1']])
+        ->and($file['libraries']['go:github.com/someone/go-kit/auth']['latest_tag'])->toBe('v0.4.0');
 
     expect($stats['go:github.com/someone/go-kit/auth'])->toMatchArray([
         'stars' => 31,

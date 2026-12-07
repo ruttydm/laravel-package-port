@@ -61,7 +61,7 @@ class SearchCatalog extends Tool
                 ])
                 ->values()
                 ->all(),
-            'libraries' => $this->catalog->libraries()
+            'libraries' => $this->catalog->listedLibraries()
                 ->filter(fn (Library $library): bool => ($validated['language'] ?? $library->language) === $library->language)
                 ->filter(fn (Library $library): bool => $matches(implode(' ', [$library->ref, $library->description ?? '', ...$library->aliases, ...$library->capabilities])))
                 ->take($limit)

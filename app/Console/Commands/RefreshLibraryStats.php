@@ -54,6 +54,10 @@ class RefreshLibraryStats extends Command
                 'go' => $this->latestGoFramework() ?? ($previousFile['frameworks']['go'] ?? null),
                 'rust' => $this->latestRustFramework() ?? ($previousFile['frameworks']['rust'] ?? null),
             ]),
+            'framework_releases' => array_filter([
+                'go' => $this->goVersions('go.laravel.com') ?: ($previousFile['framework_releases']['go'] ?? null),
+                'rust' => $this->rustFrameworkReleases() ?: ($previousFile['framework_releases']['rust'] ?? null),
+            ]),
             'libraries' => $stats,
         ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES)."\n");
 
@@ -112,6 +116,7 @@ class RefreshLibraryStats extends Command
             'latest_release' => is_array($release) && isset($release['tag_name']) ? ['tag' => $release['tag_name'], 'published_at' => $release['published_at'] ?? null] : null,
             'framework_version' => $manifest !== null ? PortManifest::frameworkVersion($library->language, $manifest) : null,
             'crate' => $crate,
+            'latest_tag' => $library->language === 'go' ? (collect($this->goVersions($library->name))->last() ?? null) : null,
             'downloads' => $crate !== null ? $this->crateDownloads($crate) : null,
             'parity' => $parity === null ? null : [...$parity, 'url' => 'https://github.com/'.implode('/', array_filter([$owner, $repo, 'blob', $branch, $path, 'parity.toml']))],
         ], fn (mixed $value): bool => $value !== null);
@@ -125,6 +130,47 @@ class RefreshLibraryStats extends Command
         $response = Http::timeout(15)->get('https://proxy.golang.org/go.laravel.com/@latest');
 
         return $response->successful() ? $response->json('Version') : null;
+    }
+
+    /**
+     * Tagged versions of a Go module from the module proxy, oldest first.
+     *
+     * @return list<string>
+     */
+    protected function goVersions(string $module): array
+    {
+        // The proxy wants uppercase letters written as "!" and the lowercase letter.
+        $escaped = preg_replace_callback('/[A-Z]/', fn (array $match): string => '!'.strtolower($match[0]), $module);
+        $response = Http::timeout(15)->get("https://proxy.golang.org/{$escaped}/@v/list");
+
+        if (! $response->successful()) {
+            return [];
+        }
+
+        $versions = array_values(array_filter(preg_split('/\R/', trim($response->body())), fn (string $version): bool => preg_match('/^v\d+\.\d+\.\d+$/', $version) === 1));
+        usort($versions, 'version_compare');
+
+        return $versions;
+    }
+
+    /**
+     * Stable, unyanked laravel-rust releases on crates.io, oldest first.
+     *
+     * @return list<string>
+     */
+    protected function rustFrameworkReleases(): array
+    {
+        $response = Http::withHeaders(['User-Agent' => 'laravel-package-port (https://github.com/tighten/laravel-package-port)'])
+            ->timeout(15)
+            ->get('https://crates.io/api/v1/crates/laravel-rust/versions');
+
+        $versions = collect($response->successful() ? $response->json('versions', []) : [])
+            ->reject(fn (array $version): bool => ($version['yanked'] ?? false) || str_contains($version['num'], '-'))
+            ->pluck('num')
+            ->all();
+        usort($versions, 'version_compare');
+
+        return $versions;
     }
 
     /**

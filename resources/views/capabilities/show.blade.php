@@ -75,7 +75,7 @@
                                     @if (($option['framework']['supports_latest'] ?? null) === true)
                                         <dd class="inline font-bold text-emerald-700 dark:text-emerald-400" title="Its requirement includes the latest release, {{ $option['framework']['latest'] }}">✓ latest</dd>
                                     @elseif (($option['framework']['supports_latest'] ?? null) === false)
-                                        <dd class="inline font-bold text-rose-600 dark:text-rose-400" title="The latest release is {{ $option['framework']['latest'] }}">behind {{ $option['framework']['latest'] }}</dd>
+                                        <dd class="inline font-bold text-rose-600 dark:text-rose-400" title="The latest release is {{ $option['framework']['latest'] }}">{{ $option['framework']['releases_behind'] ? $option['framework']['releases_behind'].' releases behind' : 'behind' }} {{ $option['framework']['latest'] }}</dd>
                                     @endif
                                 </div>
                             @endif

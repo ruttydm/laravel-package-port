@@ -25,7 +25,7 @@ class CatalogController extends Controller
 
     public function index(): JsonResponse
     {
-        $libraries = $this->catalog->libraries();
+        $libraries = $this->catalog->listedLibraries();
 
         return response()->json([
             'name' => 'Laravel across languages',
@@ -90,7 +90,7 @@ class CatalogController extends Controller
     public function capabilities(): JsonResponse
     {
         $packages = $this->catalog->packages();
-        $libraries = $this->catalog->libraries();
+        $libraries = $this->catalog->listedLibraries();
 
         return response()->json(['data' => $this->catalog->capabilities()->values()->map(fn (Capability $capability): array => [
             ...$capability->toArray(),
@@ -117,9 +117,10 @@ class CatalogController extends Controller
         $validated = $request->validate([
             'native' => ['nullable', 'boolean'],
             'capability' => ['nullable', 'string'],
+            'include_unlisted' => ['nullable', 'boolean'],
         ]);
 
-        $libraries = $this->catalog->libraries()
+        $libraries = ($request->boolean('include_unlisted') ? $this->catalog->libraries() : $this->catalog->listedLibraries())
             ->filter(fn (Library $library): bool => $language === null || $library->language === $language)
             ->filter(fn (Library $library): bool => ! isset($validated['native']) || $library->isNative() === (bool) $validated['native'])
             ->filter(fn (Library $library): bool => ! isset($validated['capability']) || in_array($validated['capability'], $library->capabilities, true))

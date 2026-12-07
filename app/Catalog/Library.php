@@ -34,7 +34,32 @@ class Library
         public readonly array $verifications = [],
         public readonly array $stats = [],
         public readonly ?string $dataFile = null,
+        public readonly bool $inPackageFile = false,
     ) {}
+
+    /**
+     * Crates.io downloads a Rust library needs before a library file alone gets it listed.
+     */
+    public const MIN_DOWNLOADS = 100;
+
+    /**
+     * Whether it is shown in the options view, search and suggestions. Libraries in a package
+     * file are curated there and always shown. A library that only has its own file in
+     * data/libraries/ also needs a tagged release and, for Rust, more than 100 crates.io
+     * downloads (Go has no download counts). Until the weekly refresh confirms that, it is
+     * tracked, so it isn't added twice, but hidden.
+     */
+    public function isListed(): bool
+    {
+        if ($this->inPackageFile) {
+            return true;
+        }
+
+        return match ($this->language) {
+            'rust' => ($this->stats['downloads']['total'] ?? 0) > self::MIN_DOWNLOADS,
+            default => isset($this->stats['latest_tag']) || isset($this->stats['latest_release']),
+        };
+    }
 
     /**
      * Built natively for the framework: not a general-purpose library, and no PHP package lists it as a direct port.
@@ -91,6 +116,7 @@ class Library
             'description' => $this->description,
             'status' => $this->status->value,
             'native' => $this->isNative(),
+            'listed' => $this->isListed(),
             'general_purpose' => $this->generalPurpose,
             'capabilities' => $this->capabilities,
             'relations' => array_map(fn (Relation $relation): array => $relation->toArray(), $this->relations),
