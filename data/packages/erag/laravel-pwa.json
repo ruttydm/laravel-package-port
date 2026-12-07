@@ -17,6 +17,16 @@
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon"
                 }
             ]
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. laravel-go-pwa-service-worker serves a service worker with offline fallback, but no manifest or install prompt.",
+            "alternatives": [
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-pwa-service-worker",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker"
+                }
+            ]
         }
     }
 }
