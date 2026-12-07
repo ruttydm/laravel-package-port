@@ -17,7 +17,7 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `salesforce_core` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "notes": "No Laravel port yet. `salesforce_core` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs. laravel-rust-salesforce is a Laravel for Rust Salesforce client (SOQL, SOSL and sObject CRUD) that ports jeffersongoncalves/laravel-salesforce, not Forrest.",
             "alternatives": [
                 {
                     "name": "salesforce_core",
@@ -26,6 +26,10 @@
                 {
                     "name": "salesforce-client",
                     "url": "https://github.com/Alkaness/salesforce-client"
+                },
+                {
+                    "name": "laravel-rust-salesforce",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-salesforce"
                 }
             ]
         }

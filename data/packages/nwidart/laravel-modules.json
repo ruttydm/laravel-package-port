@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "not-applicable",
-            "notes": "Rust has modules and Cargo workspaces built in for splitting an app into parts."
+            "notes": "Rust has modules and Cargo workspaces built in for splitting an app into parts. laravel-rust-modules is a community port of the package's commands, module.json manifests and enable/disable statuses for those who want the same layout.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-modules",
+                    "url": "https://github.com/juliusarvyll/laravel-rust-modules"
+                }
+            ]
         }
     }
 }

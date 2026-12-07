@@ -10,7 +10,13 @@
             "name": "laravel-rust-pwa",
             "url": "https://github.com/eramitgupta/laravel-rust-pwa",
             "official": true,
-            "notes": "Official Rust version: manifest, service worker, offline page and install prompt."
+            "notes": "Official Rust version: manifest, service worker, offline page and install prompt.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-pwa-favicon",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon"
+                }
+            ]
         }
     }
 }
