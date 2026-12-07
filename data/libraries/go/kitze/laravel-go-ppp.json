@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-ppp",
+    "name": "github.com/kitze/laravel-go-ppp",
+    "description": "Purchasing power parity pricing with a country dataset, discount snapping, charm pricing and geo-IP lookup for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency",
+        "geolocation"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-dittofeed",
+    "name": "github.com/kitze/laravel-go-dittofeed",
+    "description": "Dittofeed HTTP client with Identify, Track and Batch calls and context-aware retries for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "email"
+    ]
+}

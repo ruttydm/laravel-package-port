@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-ai-judge",
+    "name": "github.com/kitze/laravel-go-ai-judge",
+    "description": "Multi-model AI rubric evaluator with spend ledger, kill switch and SVG badges for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-licensing",
+    "name": "github.com/kitze/laravel-go-licensing",
+    "description": "Desktop app licensing and activation with key generation, seat limits, trials and Polar or LemonSqueezy adapters for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "payments"
+    ]
+}

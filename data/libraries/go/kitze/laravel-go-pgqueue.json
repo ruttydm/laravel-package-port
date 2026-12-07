@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-pgqueue",
+    "name": "github.com/kitze/laravel-go-pgqueue",
+    "description": "PostgreSQL SKIP LOCKED job queue with idempotency keys, backoff, dead letters and a worker pool for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

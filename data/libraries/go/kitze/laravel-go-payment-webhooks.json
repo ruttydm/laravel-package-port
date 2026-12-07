@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-payment-webhooks",
+    "name": "github.com/kitze/laravel-go-payment-webhooks",
+    "description": "Payment webhook normalizer for Polar, Stripe, LemonSqueezy and Paddle with an idempotency store and subscription state machine for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "webhooks",
+        "payments",
+        "subscription-billing"
+    ]
+}

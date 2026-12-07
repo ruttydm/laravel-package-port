@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-ad-capi",
+    "name": "github.com/kitze/laravel-go-ad-capi",
+    "description": "Server-side ad conversion dispatcher for Meta CAPI, Google Ads and TikTok Events API with consent-gated attribution for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

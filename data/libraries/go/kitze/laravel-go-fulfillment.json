@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-fulfillment",
+    "name": "github.com/kitze/laravel-go-fulfillment",
+    "description": "Digital benefit delivery and revocation engine for GitHub invites, Discord roles, license keys and downloads in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

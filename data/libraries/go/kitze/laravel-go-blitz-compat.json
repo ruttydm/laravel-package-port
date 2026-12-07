@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-blitz-compat",
+    "name": "github.com/kitze/laravel-go-blitz-compat",
+    "description": "Migration and compatibility kit for legacy Blitz.js 0.36 passwords, sessions, JWT, CSRF and CUIDs in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "code-upgrades"
+    ]
+}

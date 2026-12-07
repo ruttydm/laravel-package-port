@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-lemonsqueezy",
+    "name": "github.com/kitze/laravel-go-lemonsqueezy",
+    "description": "LemonSqueezy API client, License API adapter and webhook verifier for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "subscription-billing",
+        "webhooks"
+    ]
+}

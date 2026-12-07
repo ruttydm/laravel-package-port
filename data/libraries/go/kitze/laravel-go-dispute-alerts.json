@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-dispute-alerts",
+    "name": "github.com/kitze/laravel-go-dispute-alerts",
+    "description": "Chargeback, dispute and refund alerts over email, Discord and signed webhooks with retries and dedupe for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "payments",
+        "webhooks"
+    ]
+}

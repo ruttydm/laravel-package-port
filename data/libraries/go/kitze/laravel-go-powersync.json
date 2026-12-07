@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-powersync",
+    "name": "github.com/kitze/laravel-go-powersync",
+    "description": "PowerSync companion for Laravel for Go: JWT minting, a JWKS handler and a write-batch CRUD dispatcher.",
+    "status": "ported",
+    "capabilities": [
+        "api-tokens",
+        "rest-apis"
+    ]
+}

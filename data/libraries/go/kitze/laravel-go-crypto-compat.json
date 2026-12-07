@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-crypto-compat",
+    "name": "github.com/kitze/laravel-go-crypto-compat",
+    "description": "Node.js-compatible AES-256-GCM encryption, plaintext-fallback migration helpers and secret masking for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "code-upgrades"
+    ]
+}

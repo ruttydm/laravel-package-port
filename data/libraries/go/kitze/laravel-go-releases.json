@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-releases",
+    "name": "github.com/kitze/laravel-go-releases",
+    "description": "Desktop release distribution for Laravel for Go: SemVer channels, Sparkle appcasts, Electron and Squirrel update feeds.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

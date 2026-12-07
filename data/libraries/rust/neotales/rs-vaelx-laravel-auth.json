@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/neotales/rs-vaelx-auth/tree/main/laravel-auth",
+    "name": "vaelx-laravel-auth",
+    "description": "Vael Auth guards, user provider and auth routes with sessions, API keys, MFA and passkeys for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "authentication",
+        "api-tokens",
+        "roles-and-permissions"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/neotales/rs-vaelx-laravel-dbapi"
+        }
+    ]
+}
