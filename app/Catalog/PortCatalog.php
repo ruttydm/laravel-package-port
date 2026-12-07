@@ -32,6 +32,9 @@ class PortCatalog
     /** @var Collection<string, Library>|null */
     protected ?Collection $libraries = null;
 
+    /** @var array<string, mixed>|null */
+    protected ?array $libraryStats = null;
+
     /** @var array<string, list<string>>|null Lowercase alias => library refs. */
     protected ?array $aliases = null;
 
@@ -314,7 +317,7 @@ class PortCatalog
             );
         }
 
-        $stats = is_file($this->path('library-stats.json')) ? ($this->readJson('library-stats.json')['libraries'] ?? []) : [];
+        $stats = $this->libraryStats()['libraries'] ?? [];
 
         return $this->libraries = collect($entries)
             ->map(function (array $entry, string $ref) use ($packages, $stats): Library {
@@ -340,6 +343,45 @@ class PortCatalog
                 );
             })
             ->sortKeys();
+    }
+
+    /**
+     * The latest release of each language's framework, from data/library-stats.json, e.g. ["rust" => "0.2.0", "go" => "v0.2.0"].
+     *
+     * @return array<string, string>
+     */
+    public function latestFrameworkVersions(): array
+    {
+        return $this->libraryStats()['frameworks'] ?? [];
+    }
+
+    /**
+     * Whether a library builds against its framework's latest release line.
+     *
+     * @return array{latest: string, requirement: string, supports_latest: ?bool}|null null when either version is unknown.
+     */
+    public function frameworkSupport(Library $library): ?array
+    {
+        $latest = $this->latestFrameworkVersions()[$library->language] ?? null;
+        $requirement = $library->stats['framework_version'] ?? null;
+
+        if ($latest === null || $requirement === null) {
+            return null;
+        }
+
+        return [
+            'latest' => $latest,
+            'requirement' => $requirement,
+            'supports_latest' => FrameworkVersion::supportsLatest($library->language, $requirement, $latest),
+        ];
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    protected function libraryStats(): array
+    {
+        return $this->libraryStats ??= is_file($this->path('library-stats.json')) ? $this->readJson('library-stats.json') : [];
     }
 
     /**

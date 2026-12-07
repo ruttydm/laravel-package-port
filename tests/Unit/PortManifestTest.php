@@ -1,5 +1,6 @@
 <?php
 
+use App\Catalog\FrameworkVersion;
 use App\Catalog\PortManifest;
 
 test('it counts abilities by status and reads the upstream from parity.toml', function () {
@@ -68,3 +69,17 @@ test('it reads the crate name from the package section only', function () {
         ->toBe('spatie-laravel-permission')
         ->and(PortManifest::crateName("[workspace]\nmembers = [\"crates/*\"]\n"))->toBeNull();
 });
+
+test('it tells whether a framework requirement includes the latest release line', function (string $language, string $requirement, ?bool $supports) {
+    expect(FrameworkVersion::supportsLatest($language, $requirement, $language === 'go' ? 'v0.2.0' : '0.2.0'))->toBe($supports);
+})->with([
+    'rust open range' => ['rust', '>=0.1.0, <1.0', true],
+    'rust caret on the latest line' => ['rust', '0.2', true],
+    'rust ahead of the latest patch' => ['rust', '^0.2.1', true],
+    'rust older line' => ['rust', '0.1.4', false],
+    'rust upper bound below latest' => ['rust', '<0.2', false],
+    'rust wildcard' => ['rust', '0.2.*', true],
+    'rust unreadable' => ['rust', 'nonsense', null],
+    'go same line' => ['go', 'v0.2.3', true],
+    'go older line' => ['go', 'v0.1.0', false],
+]);

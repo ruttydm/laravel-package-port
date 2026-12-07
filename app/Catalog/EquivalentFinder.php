@@ -261,6 +261,12 @@ class EquivalentFinder
             $gaps[] = "Parity manifest: {$parity['covered']} of {$parity['abilities']} abilities covered, {$parity['diverged']} diverged, {$parity['planned']} planned.";
         }
 
+        $framework = $options[0]['framework'] ?? null;
+
+        if (($framework['supports_latest'] ?? null) === false) {
+            $gaps[] = "Built against the framework at {$framework['requirement']}; the latest release is {$framework['latest']}.";
+        }
+
         return $gaps;
     }
 
@@ -274,6 +280,8 @@ class EquivalentFinder
         $main = collect($relations)->contains(fn (Relation $relation): bool => $relation->main);
         $official = collect($relations)->contains(fn (Relation $relation): bool => $relation->official);
         $wire = collect($relations)->first(fn (Relation $relation): bool => $relation->type === RelationType::WireCompatibleWith);
+        $framework = $this->catalog->frameworkSupport($library);
+        $behind = ($framework['supports_latest'] ?? null) === false;
 
         $score = ($main ? 1000 : 0)
             + ($official ? 500 : 0)
@@ -303,6 +311,7 @@ class EquivalentFinder
             'native' => $library->isNative(),
             'general_purpose' => $library->generalPurpose,
             'wire_compatible' => $wire?->notes,
+            'framework' => $framework,
             'verified' => $library->verifications,
             'capabilities' => $library->capabilities,
             'parity' => $library->stats['parity'] ?? null,
@@ -316,6 +325,7 @@ class EquivalentFinder
                 $strongest ? $strongest->type->description() : null,
                 $library->isVerified() ? 'Verified by a reviewer' : null,
                 $wire ? "Wire-compatible: {$wire->notes}" : null,
+                $behind ? "Requires the framework at {$framework['requirement']}, not the latest {$framework['latest']}" : null,
                 $library->generalPurpose ? 'General-purpose library, not built for Laravel' : null,
                 $flagged ? "Its owner created {$burst} libraries within a few days of it" : null,
             ])),

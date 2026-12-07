@@ -36,6 +36,7 @@ class CatalogController extends Controller
                 'label' => $type->label(),
                 'description' => $type->description(),
             ])->all(),
+            'latest_framework_versions' => (object) $this->catalog->latestFrameworkVersions(),
             'counts' => [
                 'packages' => $this->catalog->packages()->count(),
                 'capabilities' => $this->catalog->capabilities()->count(),
@@ -122,7 +123,7 @@ class CatalogController extends Controller
             ->filter(fn (Library $library): bool => $language === null || $library->language === $language)
             ->filter(fn (Library $library): bool => ! isset($validated['native']) || $library->isNative() === (bool) $validated['native'])
             ->filter(fn (Library $library): bool => ! isset($validated['capability']) || in_array($validated['capability'], $library->capabilities, true))
-            ->map(fn (Library $library): array => $library->toArray())
+            ->map(fn (Library $library): array => [...$library->toArray(), 'framework' => $this->catalog->frameworkSupport($library)])
             ->values();
 
         return response()->json(['data' => $libraries->all()]);
@@ -135,7 +136,7 @@ class CatalogController extends Controller
 
         abort_if($library === null, 404, "No {$language} library at [{$path}].");
 
-        return response()->json(['data' => $library->toArray()]);
+        return response()->json(['data' => [...$library->toArray(), 'framework' => $this->catalog->frameworkSupport($library)]]);
     }
 
     /**

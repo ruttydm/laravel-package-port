@@ -24,7 +24,8 @@ class RefreshLibraryStats extends Command
     public function handle(PortCatalog $catalog): int
     {
         $statsPath = $catalog->path('library-stats.json');
-        $previous = is_file($statsPath) ? (json_decode(file_get_contents($statsPath), true)['libraries'] ?? []) : [];
+        $previousFile = is_file($statsPath) ? json_decode(file_get_contents($statsPath), true) : [];
+        $previous = $previousFile['libraries'] ?? [];
         $stats = [];
         $failures = 0;
 
@@ -49,6 +50,10 @@ class RefreshLibraryStats extends Command
 
         file_put_contents($statsPath, json_encode([
             'generated_at' => now()->toIso8601String(),
+            'frameworks' => array_filter([
+                'go' => $this->latestGoFramework() ?? ($previousFile['frameworks']['go'] ?? null),
+                'rust' => $this->latestRustFramework() ?? ($previousFile['frameworks']['rust'] ?? null),
+            ]),
             'libraries' => $stats,
         ], JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES)."\n");
 
@@ -110,6 +115,28 @@ class RefreshLibraryStats extends Command
             'downloads' => $crate !== null ? $this->crateDownloads($crate) : null,
             'parity' => $parity === null ? null : [...$parity, 'url' => 'https://github.com/'.implode('/', array_filter([$owner, $repo, 'blob', $branch, $path, 'parity.toml']))],
         ], fn (mixed $value): bool => $value !== null);
+    }
+
+    /**
+     * The newest tagged go.laravel.com release from the Go module proxy.
+     */
+    protected function latestGoFramework(): ?string
+    {
+        $response = Http::timeout(15)->get('https://proxy.golang.org/go.laravel.com/@latest');
+
+        return $response->successful() ? $response->json('Version') : null;
+    }
+
+    /**
+     * The newest stable laravel-rust release on crates.io.
+     */
+    protected function latestRustFramework(): ?string
+    {
+        $response = Http::withHeaders(['User-Agent' => 'laravel-package-port (https://github.com/tighten/laravel-package-port)'])
+            ->timeout(15)
+            ->get('https://crates.io/api/v1/crates/laravel-rust');
+
+        return $response->successful() ? $response->json('crate.max_stable_version') : null;
     }
 
     /**

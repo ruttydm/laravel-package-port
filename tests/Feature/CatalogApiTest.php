@@ -87,3 +87,12 @@ test('the api rejects unknown languages and empty composer files', function () {
     $this->postJson(route('api.composer-plan', ['language' => 'go']), ['name' => 'x'])->assertUnprocessable();
     $this->getJson(route('api.packages.show', ['vendor' => 'acme', 'package' => 'missing']))->assertNotFound();
 });
+
+test('options say whether they build against the latest framework release, and lagging ones are noted as gaps', function () {
+    $data = $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'go']))->assertOk()->json('data');
+    $byName = collect($data['options'])->keyBy('name');
+
+    expect($byName['github.com/someone/go-kit/auth']['framework'])->toBe(['latest' => 'v0.2.0', 'requirement' => 'v0.2.0', 'supports_latest' => true])
+        ->and($byName['github.com/someone/popular-go']['framework']['supports_latest'])->toBeFalse()
+        ->and($data['gaps'])->toContain('Built against the framework at v0.1.0; the latest release is v0.2.0.');
+});

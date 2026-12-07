@@ -45,13 +45,18 @@ test('library stats read releases, the framework version and a monorepo subdirec
         'api.github.com/repos/someone/go-kit' => Http::response(['stargazers_count' => 31, 'archived' => false, 'default_branch' => 'dev', 'created_at' => '2026-11-01T00:00:00Z', 'pushed_at' => '2026-12-01T00:00:00Z']),
         'raw.githubusercontent.com/someone/go-kit/dev/auth/go.mod' => Http::response("module github.com/someone/go-kit/auth\n\nrequire go.laravel.com v0.2.0\n"),
         'raw.githubusercontent.com/someone/go-kit/dev/auth/parity.toml' => Http::response("[upstream]\npackage = \"acme/popular\"\n\n[[ability]]\nstatus = \"covered\"\n\n[[ability]]\nstatus = \"planned\"\n"),
+        'proxy.golang.org/go.laravel.com/@latest' => Http::response(['Version' => 'v0.3.0']),
+        'crates.io/api/v1/crates/laravel-rust' => Http::response(['crate' => ['max_stable_version' => '0.3.1']]),
         'api.github.com/*' => Http::response(status: 404),
         'raw.githubusercontent.com/*' => Http::response(status: 404),
     ]);
 
     $this->artisan('ports:refresh-library-stats')->assertSuccessful();
 
-    $stats = json_decode(File::get("{$this->directory}/library-stats.json"), true)['libraries'];
+    $file = json_decode(File::get("{$this->directory}/library-stats.json"), true);
+    $stats = $file['libraries'];
+
+    expect($file['frameworks'])->toBe(['go' => 'v0.3.0', 'rust' => '0.3.1']);
 
     expect($stats['go:github.com/someone/go-kit/auth'])->toMatchArray([
         'stars' => 31,

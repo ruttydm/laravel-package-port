@@ -154,7 +154,7 @@ upstream = "Wildcard permissions such as posts.*"
 status = "planned"
 ```
 
-The weekly refresh reads it and shows the counts next to the port, along with its latest release, stars, crates.io downloads and the Laravel for Rust or Go version it builds against. It isn't required, but it's the strongest signal you can give that a port is complete.
+The weekly refresh reads it and shows the counts next to the port, along with its latest release, stars, crates.io downloads and the Laravel for Rust or Go version it builds against. Laravel for Rust and Go release quickly, so the site also checks whether that requirement includes the framework's latest release line (for example `laravel-rust = "0.2"` when 0.2.0 is out) and marks ports that are behind; they rank lower until they catch up. It isn't required, but it's the strongest signal you can give that a port is complete.
 
 ## Adding a package
 

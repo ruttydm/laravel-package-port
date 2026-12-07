@@ -71,7 +71,13 @@
 
                         <dl class="flex flex-wrap content-start gap-x-4 gap-y-1 text-xs text-zinc-600 tabular-nums lg:justify-end dark:text-zinc-400">
                             @if ($option['stats']['framework_version'] ?? null)
-                                <div><dt class="inline">{{ $language->framework ?? 'Framework' }}</dt> <dd class="inline font-bold text-black dark:text-white">{{ $option['stats']['framework_version'] }}</dd></div>
+                                <div><dt class="inline">{{ $language->framework ?? 'Framework' }}</dt> <dd class="inline font-bold text-black dark:text-white">{{ $option['stats']['framework_version'] }}</dd>
+                                    @if (($option['framework']['supports_latest'] ?? null) === true)
+                                        <dd class="inline font-bold text-emerald-700 dark:text-emerald-400" title="Its requirement includes the latest release, {{ $option['framework']['latest'] }}">✓ latest</dd>
+                                    @elseif (($option['framework']['supports_latest'] ?? null) === false)
+                                        <dd class="inline font-bold text-rose-600 dark:text-rose-400" title="The latest release is {{ $option['framework']['latest'] }}">behind {{ $option['framework']['latest'] }}</dd>
+                                    @endif
+                                </div>
                             @endif
                             @if ($option['stats']['latest_release'] ?? null)
                                 <div><dt class="inline">Release</dt> <dd class="inline font-bold text-black dark:text-white">{{ $option['stats']['latest_release']['tag'] }}</dd>@if ($option['stats']['latest_release']['published_at']) <dd class="inline">{{ Illuminate\Support\Carbon::parse($option['stats']['latest_release']['published_at'])->diffForHumans() }}</dd>@endif</div>

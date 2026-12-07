@@ -1,0 +1,8 @@
+{
+    "generated_at": "2026-12-01T00:00:00+00:00",
+    "frameworks": { "go": "v0.2.0", "rust": "0.2.0" },
+    "libraries": {
+        "go:github.com/someone/go-kit/auth": { "framework_version": "v0.2.0", "created_at": "2026-11-01T00:00:00Z" },
+        "go:github.com/someone/popular-go": { "framework_version": "v0.1.0", "created_at": "2026-11-01T00:00:00Z" }
+    }
+}
