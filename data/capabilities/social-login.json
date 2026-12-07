@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "social-login",
+    "name": "Social login",
+    "area": "Auth",
+    "description": "Let users log in with Google, GitHub, Apple and other OAuth providers.",
+    "aliases": [
+        "oauth client",
+        "socialite",
+        "sign in with google",
+        "sign in with github",
+        "sso"
+    ],
+    "built_in": {
+        "go": "Social login ships with Laravel for Go (`auth/social`), with Google, GitHub and Microsoft built in.",
+        "rust": "Socialite ships with Laravel for Rust; laravel-socialite-providers adds more providers."
+    }
+}

@@ -4,6 +4,9 @@
     "description": "Elegant SSH tasks for PHP.",
     "repository": "https://github.com/laravel/envoy",
     "first_party": true,
+    "capabilities": [
+        "deployment"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

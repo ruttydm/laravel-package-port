@@ -4,6 +4,9 @@
     "description": "Determine if a page may be crawled from robots.txt and robots meta tags",
     "repository": "https://github.com/spatie/robots-txt",
     "first_party": false,
+    "capabilities": [
+        "web-crawling"
+    ],
     "ports": {
         "go": {
             "status": "ported",

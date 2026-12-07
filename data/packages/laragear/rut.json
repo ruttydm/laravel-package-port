@@ -4,6 +4,9 @@
     "description": "Tools to parse, validate and generate Chilean RUT in Laravel.",
     "repository": "https://github.com/Laragear/Rut",
     "first_party": false,
+    "capabilities": [
+        "validation"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

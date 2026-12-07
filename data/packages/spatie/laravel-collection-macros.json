@@ -4,5 +4,8 @@
     "description": "A set of useful Laravel collection macros",
     "repository": "https://github.com/spatie/laravel-collection-macros",
     "first_party": false,
+    "capabilities": [
+        "data-objects"
+    ],
     "ports": {}
 }

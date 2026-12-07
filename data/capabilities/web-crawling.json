@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "web-crawling",
+    "name": "Web crawling",
+    "area": "SEO & Content",
+    "description": "Crawl websites and respect robots.txt rules.",
+    "aliases": [
+        "crawler",
+        "spider",
+        "robots.txt",
+        "scraping"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A helper to query and format a set of opening hours",
     "repository": "https://github.com/spatie/opening-hours",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "ported",

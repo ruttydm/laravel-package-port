@@ -4,6 +4,9 @@
     "description": "Store your application settings",
     "repository": "https://github.com/spatie/laravel-settings",
     "first_party": false,
+    "capabilities": [
+        "app-settings"
+    ],
     "ports": {
         "go": {
             "status": "ported",

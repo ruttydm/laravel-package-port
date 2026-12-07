@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "image-processing",
+    "name": "Image processing",
+    "area": "Files & Media",
+    "description": "Resize, crop, convert and optimize images.",
+    "aliases": [
+        "image manipulation",
+        "thumbnails",
+        "resize",
+        "intervention",
+        "compress images",
+        "optimize images",
+        "webp"
+    ]
+}

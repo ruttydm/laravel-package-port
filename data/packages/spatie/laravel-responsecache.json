@@ -4,6 +4,9 @@
     "description": "Speed up a Laravel application by caching the entire response",
     "repository": "https://github.com/spatie/laravel-responsecache",
     "first_party": false,
+    "capabilities": [
+        "response-caching"
+    ],
     "ports": {
         "go": {
             "status": "ported",

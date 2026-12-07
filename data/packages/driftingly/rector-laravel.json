@@ -4,6 +4,9 @@
     "description": "Rector upgrades rules for Laravel Framework",
     "repository": "https://github.com/driftingly/rector-laravel",
     "first_party": false,
+    "capabilities": [
+        "code-upgrades"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

@@ -4,6 +4,10 @@
     "description": "Adds phone number functionality to Laravel based on Google's libphonenumber API.",
     "repository": "https://github.com/Propaganistas/Laravel-Phone",
     "first_party": false,
+    "capabilities": [
+        "phone-numbers-and-addresses",
+        "validation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

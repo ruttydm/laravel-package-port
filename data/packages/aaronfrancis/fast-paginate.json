@@ -4,6 +4,9 @@
     "description": "Fast paginate for Laravel",
     "repository": "https://github.com/aarondfrancis/fast-paginate",
     "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

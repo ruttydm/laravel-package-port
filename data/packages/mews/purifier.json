@@ -4,6 +4,9 @@
     "description": "Laravel 5/6/7/8/9/10 HtmlPurifier Package",
     "repository": "https://github.com/mewebstudio/Purifier",
     "first_party": false,
+    "capabilities": [
+        "xss-protection"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

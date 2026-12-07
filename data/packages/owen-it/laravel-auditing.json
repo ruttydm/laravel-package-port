@@ -4,6 +4,10 @@
     "description": "Audit changes of your Eloquent models in Laravel",
     "repository": "https://github.com/owen-it/laravel-auditing",
     "first_party": false,
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ],
     "ports": {
         "go": {
             "status": "ported",

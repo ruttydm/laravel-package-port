@@ -4,6 +4,9 @@
     "description": "A simple and easy-to-use PWA (Progressive Web App) package for Laravel applications.",
     "repository": "https://github.com/eramitgupta/laravel-pwa",
     "first_party": false,
+    "capabilities": [
+        "progressive-web-apps"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

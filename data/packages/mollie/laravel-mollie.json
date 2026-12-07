@@ -4,6 +4,9 @@
     "description": "Mollie API client wrapper for Laravel & Mollie Connect provider for Laravel Socialite",
     "repository": "https://github.com/mollie/laravel-mollie",
     "first_party": false,
+    "capabilities": [
+        "payments"
+    ],
     "ports": {
         "go": {
             "status": "ported",

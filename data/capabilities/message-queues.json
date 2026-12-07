@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "message-queues",
+    "name": "Queues and message brokers",
+    "area": "Infrastructure & Queues",
+    "description": "Run queued jobs or consume messages on Redis, RabbitMQ, Kafka or SQS, including FIFO queues.",
+    "aliases": [
+        "queue driver",
+        "rabbitmq",
+        "kafka",
+        "amqp",
+        "sqs",
+        "fifo",
+        "horizon"
+    ]
+}

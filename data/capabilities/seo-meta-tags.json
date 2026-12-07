@@ -1,0 +1,20 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "seo-meta-tags",
+    "name": "SEO meta tags and structured data",
+    "area": "SEO & Content",
+    "description": "Set page titles, descriptions, canonical URLs, Open Graph tags and Schema.org JSON-LD.",
+    "aliases": [
+        "seo",
+        "open graph",
+        "og image",
+        "twitter cards",
+        "meta tags",
+        "json-ld",
+        "schema.org"
+    ],
+    "built_in": {
+        "go": "The `head` package covers titles, descriptions, canonical URLs, robots, Open Graph, Twitter cards and JSON-LD.",
+        "rust": "`laravel::head` covers titles, descriptions, canonical URLs, robots, Open Graph, Twitter cards and JSON-LD."
+    }
+}

@@ -4,6 +4,9 @@
     "description": "Calculate public holidays",
     "repository": "https://github.com/spatie/holidays",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "ported",

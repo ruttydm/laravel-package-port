@@ -4,6 +4,9 @@
     "description": "Telegram Notifications Channel for Laravel",
     "repository": "https://github.com/laravel-notification-channels/telegram",
     "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",

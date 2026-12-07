@@ -4,6 +4,9 @@
     "description": "Laravel Pulse is a real-time application performance monitoring tool and dashboard for your Laravel application.",
     "repository": "https://github.com/laravel/pulse",
     "first_party": true,
+    "capabilities": [
+        "application-monitoring"
+    ],
     "ports": {
         "go": {
             "status": "ported",

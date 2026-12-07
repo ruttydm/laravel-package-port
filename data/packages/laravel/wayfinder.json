@@ -4,6 +4,9 @@
     "description": "Generate TypeScript representations of your Laravel actions and routes.",
     "repository": "https://github.com/laravel/wayfinder",
     "first_party": true,
+    "capabilities": [
+        "javascript-integration"
+    ],
     "ports": {
         "go": {
             "status": "ported",

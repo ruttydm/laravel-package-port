@@ -4,6 +4,9 @@
     "description": "Send Laravel errors to Flare",
     "repository": "https://github.com/spatie/laravel-flare",
     "first_party": false,
+    "capabilities": [
+        "error-tracking"
+    ],
     "ports": {
         "go": {
             "status": "ported",

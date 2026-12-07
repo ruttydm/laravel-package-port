@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "reactive-components",
+    "name": "Reactive server components",
+    "area": "Frontend & UI",
+    "description": "Build interactive pages from server-rendered components without writing much JavaScript.",
+    "aliases": [
+        "livewire",
+        "hotwire",
+        "turbo",
+        "htmx",
+        "volt"
+    ]
+}

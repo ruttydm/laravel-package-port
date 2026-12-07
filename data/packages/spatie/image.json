@@ -4,6 +4,9 @@
     "description": "Manipulate images with an expressive API",
     "repository": "https://github.com/spatie/image",
     "first_party": false,
+    "capabilities": [
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,5 +4,9 @@
     "description": "A multiple select field for Laravel Nova.",
     "repository": "https://github.com/outl1ne/nova-multiselect-field",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
     "ports": {}
 }

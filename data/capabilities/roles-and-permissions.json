@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "roles-and-permissions",
+    "name": "Roles and permissions",
+    "area": "Auth",
+    "description": "Decide what each user may do by giving them roles and permissions.",
+    "aliases": [
+        "acl",
+        "rbac",
+        "authorization",
+        "abilities",
+        "gates",
+        "policies",
+        "spatie permission",
+        "laratrust",
+        "bouncer"
+    ]
+}

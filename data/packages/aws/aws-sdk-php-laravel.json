@@ -4,6 +4,9 @@
     "description": "A simple Laravel 9/10/11/12/13 service provider for including the AWS SDK for PHP.",
     "repository": "https://github.com/aws/aws-sdk-php-laravel",
     "first_party": false,
+    "capabilities": [
+        "api-clients"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

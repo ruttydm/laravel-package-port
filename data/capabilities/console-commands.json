@@ -1,0 +1,20 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "console-commands",
+    "name": "Console prompts and REPL",
+    "area": "Developer Tools & Testing",
+    "description": "Ask questions and show progress in command-line tools, and run code interactively against your app.",
+    "aliases": [
+        "prompts",
+        "cli",
+        "progress bar",
+        "spinner",
+        "tinker",
+        "repl",
+        "shell"
+    ],
+    "built_in": {
+        "go": "Console commands can prompt with `Ask`, `Secret`, `Confirm`, `Select` and `MultiSelect`, and show progress bars and spinners.",
+        "rust": "Console prompts ship with Laravel for Rust."
+    }
+}

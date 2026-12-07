@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "translatable-models",
+    "name": "Translatable models",
+    "area": "Localization",
+    "description": "Store a record's fields in several languages.",
+    "aliases": [
+        "multilingual",
+        "translatable",
+        "i18n models"
+    ]
+}

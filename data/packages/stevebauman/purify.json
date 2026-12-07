@@ -4,6 +4,9 @@
     "description": "An HTML Purifier / Sanitizer for Laravel",
     "repository": "https://github.com/stevebauman/purify",
     "first_party": false,
+    "capabilities": [
+        "xss-protection"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

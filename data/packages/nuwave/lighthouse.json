@@ -4,6 +4,9 @@
     "description": "A framework for serving GraphQL from Laravel",
     "repository": "https://github.com/nuwave/lighthouse",
     "first_party": false,
+    "capabilities": [
+        "graphql"
+    ],
     "ports": {
         "go": {
             "status": "ported",

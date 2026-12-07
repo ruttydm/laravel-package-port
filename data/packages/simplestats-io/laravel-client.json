@@ -4,6 +4,9 @@
     "description": "Laravel analytics, server-side: follows the full funnel from visit to registration to payment, attributed to the channel that drove it. Revenue, MRR, churn and ROAS/CAC per channel. GDPR compliant, ad-blocker proof.",
     "repository": "https://github.com/simplestats-io/laravel-client",
     "first_party": false,
+    "capabilities": [
+        "web-analytics"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

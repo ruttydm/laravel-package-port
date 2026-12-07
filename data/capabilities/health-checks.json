@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "health-checks",
+    "name": "Health checks",
+    "area": "Observability & Debugging",
+    "description": "Check disk space, databases, SSL certificates and scheduled tasks, and alert when they fail.",
+    "aliases": [
+        "health",
+        "uptime",
+        "status checks",
+        "cron monitoring",
+        "heartbeat",
+        "ssl certificate"
+    ]
+}

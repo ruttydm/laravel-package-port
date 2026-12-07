@@ -4,6 +4,9 @@
   "description": "Add CSP headers to the responses of a Laravel app",
   "repository": "https://github.com/spatie/laravel-csp",
   "first_party": false,
+  "capabilities": [
+    "xss-protection"
+  ],
   "ports": {
     "go": {
       "status": "ported",

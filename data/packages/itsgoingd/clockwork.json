@@ -4,6 +4,9 @@
     "description": "php dev tools in your browser",
     "repository": "https://github.com/itsgoingd/clockwork",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

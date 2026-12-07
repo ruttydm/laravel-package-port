@@ -4,6 +4,9 @@
     "description": "Automatic generation of API documentation for Laravel applications.",
     "repository": "https://github.com/dedoc/scramble",
     "first_party": false,
+    "capabilities": [
+        "api-documentation"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

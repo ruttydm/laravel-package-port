@@ -4,6 +4,9 @@
     "description": "Laravel wrapper around OAuth 1 & OAuth 2 libraries.",
     "repository": "https://github.com/laravel/socialite",
     "first_party": true,
+    "capabilities": [
+        "social-login"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

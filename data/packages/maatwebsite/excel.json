@@ -4,6 +4,9 @@
     "description": "Supercharged Excel exports and imports in Laravel",
     "repository": "https://github.com/SpartnerNL/Laravel-Excel",
     "first_party": false,
+    "capabilities": [
+        "excel-import-export"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "A drop in fake logger for testing with the Laravel framework.",
     "repository": "https://github.com/timacdonald/log-fake",
     "first_party": false,
+    "capabilities": [
+        "testing"
+    ],
     "ports": {
         "go": {
             "status": "ported",

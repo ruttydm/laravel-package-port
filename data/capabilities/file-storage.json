@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "file-storage",
+    "name": "File storage",
+    "area": "Files & Media",
+    "description": "Store files on local disk, S3, Google Cloud Storage or Azure Blob, with temporary directories and streamed zip downloads.",
+    "aliases": [
+        "filesystem",
+        "s3",
+        "gcs",
+        "azure blob",
+        "flysystem",
+        "disks",
+        "zip",
+        "zipstream",
+        "temp directory"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Generate slugs when saving Eloquent models",
     "repository": "https://github.com/spatie/laravel-sluggable",
     "first_party": false,
+    "capabilities": [
+        "slugs"
+    ],
     "ports": {
         "go": {
             "status": "ported",

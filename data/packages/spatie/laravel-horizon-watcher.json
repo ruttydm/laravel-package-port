@@ -4,5 +4,9 @@
     "description": "Automatically restart Horizon when local PHP files change",
     "repository": "https://github.com/spatie/laravel-horizon-watcher",
     "first_party": false,
+    "capabilities": [
+        "local-development",
+        "message-queues"
+    ],
     "ports": {}
 }

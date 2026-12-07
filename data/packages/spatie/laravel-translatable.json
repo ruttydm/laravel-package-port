@@ -4,6 +4,9 @@
     "description": "A trait to make an Eloquent model hold translations",
     "repository": "https://github.com/spatie/laravel-translatable",
     "first_party": false,
+    "capabilities": [
+        "translatable-models"
+    ],
     "ports": {
         "go": {
             "status": "ported",

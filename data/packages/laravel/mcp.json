@@ -4,6 +4,9 @@
     "description": "Rapidly build MCP servers for your Laravel applications.",
     "repository": "https://github.com/laravel/mcp",
     "first_party": true,
+    "capabilities": [
+        "mcp-servers"
+    ],
     "ports": {
         "go": {
             "status": "ported",

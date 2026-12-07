@@ -4,6 +4,9 @@
     "description": "Modern Laravel package for the szamlazz.hu invoicing API",
     "repository": "https://github.com/NETipar/szamlazzhu",
     "first_party": false,
+    "capabilities": [
+        "invoicing"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

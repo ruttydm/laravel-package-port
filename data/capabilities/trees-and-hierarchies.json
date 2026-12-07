@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "trees-and-hierarchies",
+    "name": "Trees and hierarchies",
+    "area": "Data & Eloquent",
+    "description": "Store and query nested data such as categories and org charts.",
+    "aliases": [
+        "nested set",
+        "closure table",
+        "adjacency list",
+        "recursive",
+        "tree"
+    ]
+}

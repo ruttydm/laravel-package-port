@@ -4,6 +4,9 @@
     "description": "A Laravel log reader",
     "repository": "https://github.com/rap2hpoutre/laravel-log-viewer",
     "first_party": false,
+    "capabilities": [
+        "log-viewer"
+    ],
     "ports": {
         "go": {
             "status": "ported",

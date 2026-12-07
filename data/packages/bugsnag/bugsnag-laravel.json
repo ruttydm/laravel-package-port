@@ -4,6 +4,9 @@
     "description": "Official Bugsnag notifier for Laravel applications.",
     "repository": "https://github.com/bugsnag/bugsnag-laravel",
     "first_party": false,
+    "capabilities": [
+        "error-tracking"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

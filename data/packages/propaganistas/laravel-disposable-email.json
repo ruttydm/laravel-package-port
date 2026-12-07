@@ -4,6 +4,10 @@
     "description": "Disposable email validator",
     "repository": "https://github.com/Propaganistas/Laravel-Disposable-Email",
     "first_party": false,
+    "capabilities": [
+        "bot-protection",
+        "validation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

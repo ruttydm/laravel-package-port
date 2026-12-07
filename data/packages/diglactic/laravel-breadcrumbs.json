@@ -4,6 +4,9 @@
     "description": "A simple Laravel-style way to create breadcrumbs.",
     "repository": "https://github.com/diglactic/laravel-breadcrumbs",
     "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

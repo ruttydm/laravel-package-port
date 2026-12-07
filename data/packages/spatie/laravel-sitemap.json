@@ -4,6 +4,9 @@
     "description": "Create and generate sitemaps with ease",
     "repository": "https://github.com/spatie/laravel-sitemap",
     "first_party": false,
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
     "ports": {
         "go": {
             "status": "ported",

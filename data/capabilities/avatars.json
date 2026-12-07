@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "avatars",
+    "name": "Avatars",
+    "area": "Files & Media",
+    "description": "Show user avatars from Gravatar or generated initials.",
+    "aliases": [
+        "gravatar",
+        "initials",
+        "profile picture"
+    ]
+}

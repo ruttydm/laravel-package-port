@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "database-reverse-engineering",
+    "name": "Code from an existing database",
+    "area": "Developer Tools & Testing",
+    "description": "Generate models, migrations or seeders from an existing database.",
+    "aliases": [
+        "migrations generator",
+        "models generator",
+        "iseed",
+        "seeders",
+        "schema dump"
+    ]
+}

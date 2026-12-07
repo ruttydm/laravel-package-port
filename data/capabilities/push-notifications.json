@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "push-notifications",
+    "name": "Push notifications",
+    "area": "Messaging & Notifications",
+    "description": "Send push notifications to phones and browsers.",
+    "aliases": [
+        "fcm",
+        "web push",
+        "apns",
+        "pushover"
+    ]
+}

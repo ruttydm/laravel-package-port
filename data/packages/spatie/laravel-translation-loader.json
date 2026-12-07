@@ -4,6 +4,9 @@
     "description": "Store your language lines in the database, yaml or other sources",
     "repository": "https://github.com/spatie/laravel-translation-loader",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

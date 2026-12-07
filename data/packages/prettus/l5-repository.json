@@ -4,6 +4,9 @@
     "description": "Laravel 8|9|10|11|12|13 - Repositories to the database layer",
     "repository": "https://github.com/andersao/l5-repository",
     "first_party": false,
+    "capabilities": [
+        "application-architecture"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

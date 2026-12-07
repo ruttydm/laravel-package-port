@@ -4,6 +4,9 @@
     "description": "Security-first Cloudflare Access (Zero Trust) authentication for Laravel",
     "repository": "https://github.com/returnearly/laravel-cloudflare-zero-trust",
     "first_party": false,
+    "capabilities": [
+        "authentication"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

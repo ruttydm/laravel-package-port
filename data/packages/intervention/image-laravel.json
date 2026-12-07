@@ -4,6 +4,9 @@
     "description": "Laravel Integration of Intervention Image",
     "repository": "https://github.com/Intervention/image-laravel",
     "first_party": false,
+    "capabilities": [
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "The official AI SDK for Laravel.",
     "repository": "https://github.com/laravel/ai",
     "first_party": true,
+    "capabilities": [
+        "llm-integration"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "An elegantly crafted functional API for Laravel Livewire.",
     "repository": "https://github.com/livewire/volt",
     "first_party": true,
+    "capabilities": [
+        "reactive-components"
+    ],
     "ports": {
         "go": {
             "status": "ported",

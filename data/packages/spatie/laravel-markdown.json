@@ -4,6 +4,9 @@
     "description": "A highly configurable markdown renderer and Blade component for Laravel",
     "repository": "https://github.com/spatie/laravel-markdown",
     "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
     "ports": {
         "go": {
             "status": "ported",

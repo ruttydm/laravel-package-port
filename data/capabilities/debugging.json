@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "debugging",
+    "name": "Debugging tools",
+    "area": "Observability & Debugging",
+    "description": "Inspect requests, queries, jobs and dumps while developing, and catch N+1 queries.",
+    "aliases": [
+        "debugbar",
+        "telescope",
+        "clockwork",
+        "ray",
+        "dump",
+        "profiler",
+        "n+1",
+        "query detector"
+    ]
+}

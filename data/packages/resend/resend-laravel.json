@@ -4,6 +4,9 @@
     "description": "Resend for Laravel",
     "repository": "https://github.com/resend/resend-laravel",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

@@ -4,6 +4,9 @@
     "description": "Hijri DateTime integration for Laravel, powered by Pharaonic PHP Hijri.",
     "repository": "https://github.com/Pharaonic/laravel-hijri",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

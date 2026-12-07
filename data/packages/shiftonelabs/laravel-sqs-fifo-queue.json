@@ -4,6 +4,9 @@
     "description": "Adds a Laravel queue driver for Amazon SQS FIFO queues.",
     "repository": "https://github.com/shiftonelabs/laravel-sqs-fifo-queue",
     "first_party": false,
+    "capabilities": [
+        "message-queues"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

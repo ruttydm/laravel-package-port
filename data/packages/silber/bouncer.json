@@ -4,6 +4,9 @@
     "description": "Eloquent roles and abilities.",
     "repository": "https://github.com/JosephSilber/bouncer",
     "first_party": false,
+    "capabilities": [
+        "roles-and-permissions"
+    ],
     "ports": {
         "go": {
             "status": "ported",

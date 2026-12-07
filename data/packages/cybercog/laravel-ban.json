@@ -4,6 +4,9 @@
     "description": "Laravel Ban simplify blocking and banning Eloquent models.",
     "repository": "https://github.com/cybercog/laravel-ban",
     "first_party": false,
+    "capabilities": [
+        "user-administration"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

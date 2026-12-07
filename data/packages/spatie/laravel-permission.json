@@ -4,6 +4,9 @@
     "description": "Permission handling for Laravel 12 and up",
     "repository": "https://github.com/spatie/laravel-permission",
     "first_party": false,
+    "capabilities": [
+        "roles-and-permissions"
+    ],
     "ports": {
         "go": {
             "status": "ported",

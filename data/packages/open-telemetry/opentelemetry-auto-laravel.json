@@ -4,6 +4,9 @@
     "description": "OpenTelemetry auto-instrumentation for Laravel",
     "repository": "https://github.com/opentelemetry-php/contrib-auto-laravel",
     "first_party": false,
+    "capabilities": [
+        "tracing"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

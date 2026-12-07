@@ -4,6 +4,9 @@
     "description": "A Laravel package to backup your application",
     "repository": "https://github.com/spatie/laravel-backup",
     "first_party": false,
+    "capabilities": [
+        "backups"
+    ],
     "ports": {
         "go": {
             "status": "ported",

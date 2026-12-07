@@ -4,6 +4,9 @@
     "description": "Automatic multi-tenancy for your Laravel application.",
     "repository": "https://github.com/archtechx/tenancy",
     "first_party": false,
+    "capabilities": [
+        "multi-tenancy"
+    ],
     "ports": {
         "go": {
             "status": "ported",

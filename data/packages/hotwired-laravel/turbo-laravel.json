@@ -4,6 +4,9 @@
     "description": "Turbo Laravel gives you a set of conventions to make the most out of the Hotwire stack (inspired by turbo-rails gem).",
     "repository": "https://github.com/hotwired-laravel/turbo-laravel",
     "first_party": false,
+    "capabilities": [
+        "reactive-components"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

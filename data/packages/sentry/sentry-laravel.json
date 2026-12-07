@@ -4,6 +4,10 @@
     "description": "Laravel SDK for Sentry (https://sentry.io)",
     "repository": "https://github.com/getsentry/sentry-laravel",
     "first_party": false,
+    "capabilities": [
+        "error-tracking",
+        "tracing"
+    ],
     "ports": {
         "go": {
             "status": "ported",

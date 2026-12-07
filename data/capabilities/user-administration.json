@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "user-administration",
+    "name": "Impersonating and banning users",
+    "area": "Auth",
+    "description": "Let admins log in as another user, and block or suspend accounts.",
+    "aliases": [
+        "impersonate",
+        "login as user",
+        "switch user",
+        "ban",
+        "suspend",
+        "block users"
+    ]
+}

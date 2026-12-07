@@ -4,5 +4,9 @@
     "description": "Testing helpers for your OpenAPI spec",
     "repository": "https://github.com/hotmeteor/spectator",
     "first_party": false,
+    "capabilities": [
+        "api-documentation",
+        "testing"
+    ],
     "ports": {}
 }

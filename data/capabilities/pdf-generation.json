@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "pdf-generation",
+    "name": "PDF generation and parsing",
+    "area": "Documents & Export",
+    "description": "Render HTML or views to PDF files, and read the text out of PDFs.",
+    "aliases": [
+        "pdf",
+        "dompdf",
+        "wkhtmltopdf",
+        "html to pdf",
+        "pdf to text",
+        "pdftotext"
+    ]
+}

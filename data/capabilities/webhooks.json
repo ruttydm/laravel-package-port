@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "webhooks",
+    "name": "Webhooks",
+    "area": "APIs",
+    "description": "Receive and verify webhooks from other services, and send signed webhooks with retries.",
+    "aliases": [
+        "webhook client",
+        "webhook server",
+        "stripe webhooks",
+        "signature",
+        "callbacks"
+    ]
+}

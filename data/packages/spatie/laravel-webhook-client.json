@@ -4,6 +4,9 @@
     "description": "Receive webhooks in Laravel apps",
     "repository": "https://github.com/spatie/laravel-webhook-client",
     "first_party": false,
+    "capabilities": [
+        "webhooks"
+    ],
     "ports": {
         "go": {
             "status": "ported",

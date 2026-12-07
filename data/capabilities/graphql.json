@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "graphql",
+    "name": "GraphQL",
+    "area": "APIs",
+    "description": "Serve a GraphQL API.",
+    "aliases": [
+        "graphql server",
+        "graphiql",
+        "lighthouse",
+        "schema"
+    ]
+}

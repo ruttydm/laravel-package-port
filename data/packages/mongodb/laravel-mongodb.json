@@ -4,6 +4,9 @@
     "description": "A MongoDB based Eloquent model and Query builder for Laravel",
     "repository": "https://github.com/mongodb/laravel-mongodb",
     "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
     "ports": {
         "go": {
             "status": "ported",

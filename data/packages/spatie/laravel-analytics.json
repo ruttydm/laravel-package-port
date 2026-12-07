@@ -4,6 +4,9 @@
     "description": "A Laravel package to retrieve Google Analytics data.",
     "repository": "https://github.com/spatie/laravel-analytics",
     "first_party": false,
+    "capabilities": [
+        "web-analytics"
+    ],
     "ports": {
         "go": {
             "status": "ported",

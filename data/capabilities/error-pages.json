@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "error-pages",
+    "name": "Error pages",
+    "area": "Observability & Debugging",
+    "description": "Show a detailed error page with the stack trace while developing.",
+    "aliases": [
+        "ignition",
+        "whoops",
+        "stack trace",
+        "debug page"
+    ],
+    "built_in": {
+        "go": "In debug mode, server errors render a page with the message, source, wrapped errors and stack."
+    }
+}

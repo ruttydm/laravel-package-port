@@ -4,6 +4,9 @@
     "description": "Extract text from a pdf",
     "repository": "https://github.com/spatie/pdf-to-text",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

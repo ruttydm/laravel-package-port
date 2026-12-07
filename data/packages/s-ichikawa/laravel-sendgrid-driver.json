@@ -4,6 +4,9 @@
     "description": "This library adds a 'sendgrid' mail driver to Laravel.",
     "repository": "https://github.com/s-ichikawa/laravel-sendgrid-driver",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

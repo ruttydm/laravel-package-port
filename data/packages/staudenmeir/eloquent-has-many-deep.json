@@ -4,6 +4,9 @@
     "description": "Laravel Eloquent HasManyThrough relationships with unlimited levels",
     "repository": "https://github.com/staudenmeir/eloquent-has-many-deep",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

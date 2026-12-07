@@ -4,5 +4,8 @@
     "description": "Spatial library for Laravel",
     "repository": "https://github.com/MatanYadaev/laravel-eloquent-spatial",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {}
 }

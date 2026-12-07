@@ -4,6 +4,9 @@
     "description": "A tool for optimizing Blade component performance by folding them into parent templates",
     "repository": "https://github.com/livewire/blaze",
     "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

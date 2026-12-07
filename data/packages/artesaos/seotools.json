@@ -4,6 +4,9 @@
     "description": "SEO Tools for Laravel and Lumen",
     "repository": "https://github.com/artesaos/seotools",
     "first_party": false,
+    "capabilities": [
+        "seo-meta-tags"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

@@ -4,6 +4,9 @@
     "description": "Laravel XSS protection, middleware and sanitization",
     "repository": "https://github.com/protonemedia/laravel-xss-protection",
     "first_party": false,
+    "capabilities": [
+        "xss-protection"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

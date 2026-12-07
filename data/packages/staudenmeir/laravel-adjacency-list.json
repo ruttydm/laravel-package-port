@@ -4,6 +4,9 @@
     "description": "Recursive Laravel Eloquent relationships with CTEs",
     "repository": "https://github.com/staudenmeir/laravel-adjacency-list",
     "first_party": false,
+    "capabilities": [
+        "trees-and-hierarchies"
+    ],
     "ports": {
         "go": {
             "status": "needs-port"

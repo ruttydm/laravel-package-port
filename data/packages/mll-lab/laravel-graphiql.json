@@ -4,5 +4,8 @@
     "description": "Easily integrate GraphiQL into your Laravel project",
     "repository": "https://github.com/mll-lab/laravel-graphiql",
     "first_party": false,
+    "capabilities": [
+        "graphql"
+    ],
     "ports": {}
 }

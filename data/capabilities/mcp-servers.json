@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "mcp-servers",
+    "name": "MCP servers",
+    "area": "AI",
+    "description": "Expose your app's tools and data to AI clients over the Model Context Protocol.",
+    "aliases": [
+        "mcp",
+        "model context protocol",
+        "ai tools"
+    ]
+}

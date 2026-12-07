@@ -4,6 +4,9 @@
     "description": "Desktop/mobile user agent parser with support for Laravel, based on Mobiledetect",
     "repository": "https://github.com/jenssegers/agent",
     "first_party": false,
+    "capabilities": [
+        "user-agent-detection"
+    ],
     "ports": {
         "go": {
             "status": "ported",

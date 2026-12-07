@@ -4,6 +4,9 @@
     "description": "Transform your PHP structures to TypeScript types",
     "repository": "https://github.com/spatie/laravel-typescript-transformer",
     "first_party": false,
+    "capabilities": [
+        "javascript-integration"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

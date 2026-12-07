@@ -4,6 +4,9 @@
     "description": "Browser & Mobile detection package for Laravel.",
     "repository": "https://github.com/hisorange/browser-detect",
     "first_party": false,
+    "capabilities": [
+        "user-agent-detection"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "The Laravel magic applied to joins.",
     "repository": "https://github.com/kirschbaum-development/eloquent-power-joins",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

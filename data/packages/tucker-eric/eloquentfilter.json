@@ -4,6 +4,9 @@
     "description": "An Eloquent way to filter Eloquent Models",
     "repository": "https://github.com/Tucker-Eric/EloquentFilter",
     "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
     "ports": {
         "go": {
             "status": "ported",

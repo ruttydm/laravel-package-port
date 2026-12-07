@@ -4,6 +4,9 @@
     "description": "JSON Web Token Authentication for Laravel and Lumen",
     "repository": "https://github.com/PHP-Open-Source-Saver/jwt-auth",
     "first_party": false,
+    "capabilities": [
+        "api-tokens"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "The official Laravel plugin for Saloon",
     "repository": "https://github.com/saloonphp/laravel-plugin",
     "first_party": false,
+    "capabilities": [
+        "api-clients"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

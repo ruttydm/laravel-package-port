@@ -4,6 +4,9 @@
     "description": "An SDK to easily work with the Mailcoach API in Laravel apps",
     "repository": "https://github.com/spatie/laravel-mailcoach-sdk",
     "first_party": false,
+    "capabilities": [
+        "newsletters"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "Preventing spam submitted through forms",
     "repository": "https://github.com/spatie/laravel-honeypot",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "go": {
             "status": "ported",

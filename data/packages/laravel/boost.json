@@ -4,6 +4,9 @@
     "description": "Laravel Boost accelerates AI-assisted development by providing the essential context and structure that AI needs to generate high-quality, Laravel-specific code.",
     "repository": "https://github.com/laravel/boost",
     "first_party": true,
+    "capabilities": [
+        "ai-coding-assistants"
+    ],
     "ports": {
         "go": {
             "status": "ported",

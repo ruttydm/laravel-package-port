@@ -4,6 +4,9 @@
     "description": "Retrieve a user's location by their IP Address",
     "repository": "https://github.com/stevebauman/location",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

@@ -4,6 +4,9 @@
     "description": "A front-end framework for Laravel.",
     "repository": "https://github.com/livewire/livewire",
     "first_party": true,
+    "capabilities": [
+        "reactive-components"
+    ],
     "ports": {
         "go": {
             "status": "ported",

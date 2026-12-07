@@ -4,6 +4,9 @@
     "description": "Easily add new or override built-in providers in Laravel Socialite.",
     "repository": "https://github.com/SocialiteProviders/Manager",
     "first_party": false,
+    "capabilities": [
+        "social-login"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

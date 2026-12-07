@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "filtering-and-sorting",
+    "name": "Filtering, sorting and pagination",
+    "area": "APIs",
+    "description": "Filter, sort and page through results from query string parameters, including server-side data tables.",
+    "aliases": [
+        "query builder",
+        "filters",
+        "sorting",
+        "pagination",
+        "paginate",
+        "datatables",
+        "tables"
+    ]
+}

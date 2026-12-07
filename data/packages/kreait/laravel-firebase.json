@@ -4,6 +4,10 @@
     "description": "A Laravel package for the Firebase PHP Admin SDK",
     "repository": "https://github.com/beste/laravel-firebase",
     "first_party": false,
+    "capabilities": [
+        "api-clients",
+        "push-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "An elegant debug assistant for the Laravel framework.",
     "repository": "https://github.com/laravel/telescope",
     "first_party": true,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "go": {
             "status": "ported",

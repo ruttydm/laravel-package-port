@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "newsletters",
+    "name": "Newsletters and email marketing",
+    "area": "Messaging & Notifications",
+    "description": "Manage mailing list subscribers and campaigns.",
+    "aliases": [
+        "mailchimp",
+        "mailcoach",
+        "email marketing",
+        "subscribers"
+    ]
+}

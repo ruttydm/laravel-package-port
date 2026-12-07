@@ -4,6 +4,9 @@
     "description": "Laravel Sanctum provides a featherweight authentication system for SPAs and simple APIs.",
     "repository": "https://github.com/laravel/sanctum",
     "first_party": true,
+    "capabilities": [
+        "api-tokens"
+    ],
     "ports": {
         "go": {
             "status": "ported",

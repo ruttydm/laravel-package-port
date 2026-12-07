@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "redirects",
+    "name": "Redirects and short URLs",
+    "area": "SEO & Content",
+    "description": "Redirect old or missing URLs, and create short links that track visits.",
+    "aliases": [
+        "301",
+        "404 redirects",
+        "url shortener",
+        "short links"
+    ]
+}

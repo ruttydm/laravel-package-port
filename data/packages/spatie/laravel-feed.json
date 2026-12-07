@@ -4,6 +4,9 @@
     "description": "Generate rss feeds",
     "repository": "https://github.com/spatie/laravel-feed",
     "first_party": false,
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
     "ports": {
         "go": {
             "status": "ported",

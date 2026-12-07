@@ -4,6 +4,9 @@
     "description": "Currency formatting and conversion package for Laravel",
     "repository": "https://github.com/akaunting/laravel-money",
     "first_party": false,
+    "capabilities": [
+        "money-and-currency"
+    ],
     "ports": {
         "rust": {
             "status": "needs-port",

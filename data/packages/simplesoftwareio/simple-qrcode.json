@@ -4,6 +4,9 @@
     "description": "Simple QrCode is a QR code generator made for Laravel.",
     "repository": "https://github.com/SimpleSoftwareIO/simple-qrcode",
     "first_party": false,
+    "capabilities": [
+        "qr-codes-and-barcodes"
+    ],
     "ports": {
         "go": {
             "status": "ported",

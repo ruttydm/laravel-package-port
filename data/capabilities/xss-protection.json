@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "xss-protection",
+    "name": "XSS protection and CSP",
+    "area": "Security",
+    "description": "Sanitize user-submitted HTML and send Content Security Policy headers.",
+    "aliases": [
+        "xss",
+        "html purifier",
+        "sanitize",
+        "purify",
+        "csp",
+        "content security policy",
+        "security headers",
+        "nonce"
+    ]
+}

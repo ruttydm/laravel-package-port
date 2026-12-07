@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "browser-testing",
+    "name": "Browser testing",
+    "area": "Developer Tools & Testing",
+    "description": "Drive a real browser in end-to-end tests.",
+    "aliases": [
+        "e2e",
+        "dusk",
+        "selenium",
+        "playwright",
+        "webdriver"
+    ]
+}

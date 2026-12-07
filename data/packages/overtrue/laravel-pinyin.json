@@ -4,6 +4,9 @@
     "description": "Chinese to Pinyin translator.",
     "repository": "https://github.com/overtrue/laravel-pinyin",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

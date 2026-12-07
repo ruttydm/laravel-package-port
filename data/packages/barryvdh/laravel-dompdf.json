@@ -4,6 +4,9 @@
     "description": "A DOMPDF Wrapper for Laravel",
     "repository": "https://github.com/barryvdh/laravel-dompdf",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

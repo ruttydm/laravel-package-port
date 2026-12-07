@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "excel-import-export",
+    "name": "Excel and CSV import/export",
+    "area": "Documents & Export",
+    "description": "Read and write Excel, CSV and other spreadsheet files.",
+    "aliases": [
+        "excel",
+        "csv",
+        "xlsx",
+        "spreadsheets",
+        "maatwebsite",
+        "google sheets"
+    ]
+}

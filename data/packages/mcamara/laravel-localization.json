@@ -4,6 +4,9 @@
     "description": "Easy localization for Laravel",
     "repository": "https://github.com/mcamara/laravel-localization",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "go": {
             "status": "ported",

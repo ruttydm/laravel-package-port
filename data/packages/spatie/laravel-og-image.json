@@ -4,6 +4,10 @@
     "description": "Generate OG images for your Laravel app",
     "repository": "https://github.com/spatie/laravel-og-image",
     "first_party": false,
+    "capabilities": [
+        "seo-meta-tags",
+        "screenshots"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

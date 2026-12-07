@@ -4,6 +4,9 @@
     "description": "Psalm plugin for Laravel",
     "repository": "https://github.com/psalm/psalm-plugin-laravel",
     "first_party": false,
+    "capabilities": [
+        "static-analysis"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

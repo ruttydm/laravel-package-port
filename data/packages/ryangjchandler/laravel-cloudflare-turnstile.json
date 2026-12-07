@@ -4,6 +4,9 @@
     "description": "A simple package to help integrate Cloudflare Turnstile.",
     "repository": "https://github.com/ryangjchandler/laravel-cloudflare-turnstile",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

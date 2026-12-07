@@ -4,6 +4,10 @@
     "description": "Create unified resources and data transfer objects",
     "repository": "https://github.com/spatie/laravel-data",
     "first_party": false,
+    "capabilities": [
+        "data-objects",
+        "rest-apis"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

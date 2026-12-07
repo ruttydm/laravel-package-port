@@ -4,6 +4,9 @@
     "description": "RabbitMQ driver for Laravel Queue. Supports Laravel Horizon.",
     "repository": "https://github.com/vyuldashev/laravel-queue-rabbitmq",
     "first_party": false,
+    "capabilities": [
+        "message-queues"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

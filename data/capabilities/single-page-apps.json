@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "single-page-apps",
+    "name": "Single-page apps (Inertia)",
+    "area": "Frontend & UI",
+    "description": "Build React, Vue or Svelte pages driven by server-side routes and controllers.",
+    "aliases": [
+        "inertia",
+        "spa",
+        "react",
+        "vue",
+        "svelte"
+    ],
+    "built_in": {
+        "go": "Inertia support ships with Laravel for Go; new apps use Inertia with React.",
+        "rust": "Inertia support ships with Laravel for Rust, built on the inertia-laravel-rust crate."
+    }
+}

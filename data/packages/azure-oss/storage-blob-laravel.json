@@ -4,5 +4,8 @@
     "description": "Azure Storage Blob filesystem driver for Laravel",
     "repository": "https://github.com/php-oss-for-azure/azure-storage-blob-laravel-php",
     "first_party": false,
+    "capabilities": [
+        "file-storage"
+    ],
     "ports": {}
 }

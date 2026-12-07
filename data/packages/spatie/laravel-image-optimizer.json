@@ -4,6 +4,9 @@
     "description": "Optimize images in your Laravel app",
     "repository": "https://github.com/spatie/laravel-image-optimizer",
     "first_party": false,
+    "capabilities": [
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

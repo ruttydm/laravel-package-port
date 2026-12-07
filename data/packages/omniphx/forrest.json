@@ -4,6 +4,9 @@
     "description": "A Laravel library for Salesforce",
     "repository": "https://github.com/omniphx/forrest",
     "first_party": false,
+    "capabilities": [
+        "api-clients"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

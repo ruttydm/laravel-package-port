@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "websockets",
+    "name": "WebSockets and broadcasting",
+    "area": "Messaging & Notifications",
+    "description": "Push real-time events to browsers over WebSockets.",
+    "aliases": [
+        "realtime",
+        "broadcasting",
+        "pusher",
+        "reverb",
+        "echo"
+    ],
+    "built_in": {
+        "go": "The Reverb WebSocket server ships with Laravel for Go (`reverb:start`); production uses managed Reverb on Laravel Cloud.",
+        "rust": "The Reverb WebSocket server ships with Laravel for Rust (`reverb:start`)."
+    }
+}

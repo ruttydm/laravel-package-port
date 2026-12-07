@@ -4,6 +4,9 @@
     "description": "Add Cloudflare ip addresses to trusted proxies for Laravel.",
     "repository": "https://github.com/monicahq/laravel-cloudflare",
     "first_party": false,
+    "capabilities": [
+        "deployment"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "Toasts and notifications for Laravel + Inertia.js",
     "repository": "https://github.com/inertiaui/notifications",
     "first_party": false,
+    "capabilities": [
+        "flash-messages"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

@@ -4,6 +4,10 @@
     "description": "Handle stripe webhooks in a Laravel application",
     "repository": "https://github.com/spatie/laravel-stripe-webhooks",
     "first_party": false,
+    "capabilities": [
+        "webhooks",
+        "payments"
+    ],
     "ports": {
         "go": {
             "status": "ported",

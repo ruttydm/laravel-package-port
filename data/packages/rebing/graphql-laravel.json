@@ -4,6 +4,9 @@
     "description": "Laravel wrapper for PHP GraphQL",
     "repository": "https://github.com/rebing/graphql-laravel",
     "first_party": false,
+    "capabilities": [
+        "graphql"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

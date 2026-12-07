@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "slugs",
+    "name": "Slugs",
+    "area": "Data & Eloquent",
+    "description": "Generate unique URL slugs from model fields.",
+    "aliases": [
+        "sluggable",
+        "permalink",
+        "url slug"
+    ]
+}

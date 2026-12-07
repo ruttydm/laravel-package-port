@@ -4,6 +4,9 @@
     "description": "A simple eloquent trait that allows relationships to be accessed through child models.",
     "repository": "https://github.com/tighten/parental",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "ported",

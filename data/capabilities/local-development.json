@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "local-development",
+    "name": "Local development",
+    "area": "Developer Tools & Testing",
+    "description": "Run the app and its services locally, with reloads on change.",
+    "aliases": [
+        "docker",
+        "sail",
+        "hot reload",
+        "dev environment"
+    ]
+}

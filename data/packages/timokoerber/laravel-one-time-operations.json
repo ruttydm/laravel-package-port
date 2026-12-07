@@ -4,6 +4,9 @@
     "description": "Run operations once after deployment - just like you do it with migrations!",
     "repository": "https://github.com/TimoKoerber/laravel-one-time-operations",
     "first_party": false,
+    "capabilities": [
+        "deployment"
+    ],
     "ports": {
         "rust": {
             "status": "needs-port",

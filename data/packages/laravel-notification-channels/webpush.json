@@ -4,6 +4,9 @@
     "description": "Web Push Notifications driver for Laravel.",
     "repository": "https://github.com/laravel-notification-channels/webpush",
     "first_party": false,
+    "capabilities": [
+        "push-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",

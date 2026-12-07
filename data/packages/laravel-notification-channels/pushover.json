@@ -4,6 +4,9 @@
     "description": "Pushover notifications for Laravel.",
     "repository": "https://github.com/laravel-notification-channels/pushover",
     "first_party": false,
+    "capabilities": [
+        "push-notifications"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

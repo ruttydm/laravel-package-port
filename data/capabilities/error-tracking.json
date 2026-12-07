@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "error-tracking",
+    "name": "Error tracking",
+    "area": "Observability & Debugging",
+    "description": "Report exceptions to an error tracking service.",
+    "aliases": [
+        "sentry",
+        "bugsnag",
+        "rollbar",
+        "flare",
+        "exceptions",
+        "crash reporting"
+    ]
+}

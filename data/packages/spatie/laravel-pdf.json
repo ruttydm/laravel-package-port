@@ -4,6 +4,9 @@
     "description": "Create PDFs in Laravel apps",
     "repository": "https://github.com/spatie/laravel-pdf",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

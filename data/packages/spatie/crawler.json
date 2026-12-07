@@ -4,6 +4,9 @@
     "description": "Crawl all internal links found on a website",
     "repository": "https://github.com/spatie/crawler",
     "first_party": false,
+    "capabilities": [
+        "web-crawling"
+    ],
     "ports": {
         "go": {
             "status": "ported",

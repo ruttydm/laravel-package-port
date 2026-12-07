@@ -4,6 +4,9 @@
     "description": "Transform your PHP to JavaScript",
     "repository": "https://github.com/laracasts/PHP-Vars-To-Js-Transformer",
     "first_party": false,
+    "capabilities": [
+        "javascript-integration"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

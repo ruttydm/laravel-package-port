@@ -4,6 +4,9 @@
     "description": "Add tags and taggable behaviour to your Laravel app",
     "repository": "https://github.com/spatie/laravel-tags",
     "first_party": false,
+    "capabilities": [
+        "tags"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "Sortable behaviour for eloquent models",
     "repository": "https://github.com/spatie/eloquent-sortable",
     "first_party": false,
+    "capabilities": [
+        "sortable-models"
+    ],
     "ports": {
         "go": {
             "status": "ported",

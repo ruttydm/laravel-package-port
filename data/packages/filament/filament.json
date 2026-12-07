@@ -4,6 +4,10 @@
     "description": "An open-source framework for building polished, maintainable business software with Laravel.",
     "repository": "https://github.com/filamentphp/panels",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "in-progress",

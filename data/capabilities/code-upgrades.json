@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "code-upgrades",
+    "name": "Automated code upgrades",
+    "area": "Developer Tools & Testing",
+    "description": "Rewrite code automatically for new framework versions.",
+    "aliases": [
+        "rector",
+        "refactoring",
+        "upgrade",
+        "codemods"
+    ]
+}

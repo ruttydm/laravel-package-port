@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "subscription-billing",
+    "name": "Subscription billing",
+    "area": "Payments & Commerce",
+    "description": "Manage subscriptions, plans, trials and invoices.",
+    "aliases": [
+        "subscriptions",
+        "cashier",
+        "stripe billing",
+        "paddle",
+        "saas billing"
+    ]
+}

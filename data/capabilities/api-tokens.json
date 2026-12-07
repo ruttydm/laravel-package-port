@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "api-tokens",
+    "name": "API tokens and JWT",
+    "area": "Auth",
+    "description": "Authenticate SPAs, mobile apps and API clients with personal access tokens or JSON Web Tokens.",
+    "aliases": [
+        "personal access tokens",
+        "bearer tokens",
+        "sanctum",
+        "spa auth",
+        "jwt",
+        "json web token",
+        "tymon"
+    ]
+}

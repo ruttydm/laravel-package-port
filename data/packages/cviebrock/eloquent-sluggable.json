@@ -4,6 +4,9 @@
     "description": "Easy creation of slugs for your Eloquent models in Laravel",
     "repository": "https://github.com/cviebrock/eloquent-sluggable",
     "first_party": false,
+    "capabilities": [
+        "slugs"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

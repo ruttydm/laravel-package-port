@@ -4,6 +4,9 @@
     "description": "A One Time Password Authentication package, compatible with Google Authenticator.",
     "repository": "https://github.com/antonioribeiro/google2fa-laravel",
     "first_party": false,
+    "capabilities": [
+        "two-factor-authentication"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "Eloquent Double Entry Accounting with focus on IFRS Compliant Reporting",
     "repository": "https://github.com/ekmungai/eloquent-ifrs",
     "first_party": false,
+    "capabilities": [
+        "invoicing"
+    ],
     "ports": {
         "go": {
             "status": "in-progress",

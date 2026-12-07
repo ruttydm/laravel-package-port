@@ -4,6 +4,9 @@
     "description": "Monitor the health of a Laravel application",
     "repository": "https://github.com/spatie/laravel-health",
     "first_party": false,
+    "capabilities": [
+        "health-checks"
+    ],
     "ports": {
         "go": {
             "status": "ported",

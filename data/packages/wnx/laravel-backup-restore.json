@@ -4,6 +4,9 @@
     "description": "A package to restore database backups made with spatie/laravel-backup.",
     "repository": "https://github.com/stefanzweifel/laravel-backup-restore",
     "first_party": false,
+    "capabilities": [
+        "backups"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

@@ -4,5 +4,9 @@
     "description": "Filament support for `spatie/laravel-permission`.",
     "repository": "https://github.com/bezhanSalleh/filament-shield",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "roles-and-permissions"
+    ],
     "ports": {}
 }

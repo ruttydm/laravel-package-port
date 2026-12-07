@@ -4,6 +4,9 @@
     "description": "Laravel Scout provides a driver based solution to searching your Eloquent models.",
     "repository": "https://github.com/laravel/scout",
     "first_party": true,
+    "capabilities": [
+        "full-text-search"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

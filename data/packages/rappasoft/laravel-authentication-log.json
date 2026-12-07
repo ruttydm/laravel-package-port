@@ -4,6 +4,9 @@
     "description": "Log user authentication details and send new device notifications.",
     "repository": "https://github.com/rappasoft/laravel-authentication-log",
     "first_party": false,
+    "capabilities": [
+        "activity-log"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

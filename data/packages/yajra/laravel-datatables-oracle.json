@@ -4,6 +4,9 @@
     "description": "jQuery DataTables API for Laravel",
     "repository": "https://github.com/yajra/laravel-datatables",
     "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

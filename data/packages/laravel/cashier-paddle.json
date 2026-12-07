@@ -4,6 +4,10 @@
     "description": "Cashier Paddle provides an expressive, fluent interface to Paddle's subscription billing services.",
     "repository": "https://github.com/laravel/cashier-paddle",
     "first_party": true,
+    "capabilities": [
+        "subscription-billing",
+        "payments"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

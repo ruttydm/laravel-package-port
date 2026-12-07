@@ -4,6 +4,9 @@
     "description": "Rollbar error monitoring integration for Laravel projects",
     "repository": "https://github.com/rollbar/rollbar-php-laravel",
     "first_party": false,
+    "capabilities": [
+        "error-tracking"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

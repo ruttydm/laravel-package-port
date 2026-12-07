@@ -4,6 +4,9 @@
     "description": "The Unofficial Telegram Bot API PHP SDK",
     "repository": "https://github.com/irazasyed/telegram-bot-sdk",
     "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",

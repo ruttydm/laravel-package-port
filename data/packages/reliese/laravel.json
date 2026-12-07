@@ -4,6 +4,9 @@
     "description": "Reliese Components for Laravel Framework code generation.",
     "repository": "https://github.com/reliese/laravel",
     "first_party": false,
+    "capabilities": [
+        "database-reverse-engineering"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

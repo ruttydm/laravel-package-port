@@ -4,6 +4,9 @@
     "description": "Laravel Mail driver for Microsoft Office 365 using the MSGraph API",
     "repository": "https://github.com/InnoGE/laravel-msgraph-mail",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "response-caching",
+    "name": "Response caching",
+    "area": "Infrastructure & Queues",
+    "description": "Cache whole responses to serve repeat requests faster.",
+    "aliases": [
+        "page cache",
+        "http cache",
+        "full page cache"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A powerful Laravel package for integrating Large Language Models (LLMs) into your applications.",
     "repository": "https://github.com/prism-php/prism",
     "first_party": false,
+    "capabilities": [
+        "llm-integration"
+    ],
     "ports": {
         "go": {
             "status": "ported",

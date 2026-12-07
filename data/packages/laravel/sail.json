@@ -4,6 +4,9 @@
     "description": "Docker files for running a basic Laravel application.",
     "repository": "https://github.com/laravel/sail",
     "first_party": true,
+    "capabilities": [
+        "local-development"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

@@ -4,6 +4,9 @@
     "description": "Tools for creating Laravel packages",
     "repository": "https://github.com/spatie/laravel-package-tools",
     "first_party": false,
+    "capabilities": [
+        "package-development"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

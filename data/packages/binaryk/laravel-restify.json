@@ -4,6 +4,9 @@
     "description": "Laravel REST API helpers",
     "repository": "https://github.com/BinarCode/laravel-restify",
     "first_party": false,
+    "capabilities": [
+        "rest-apis"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

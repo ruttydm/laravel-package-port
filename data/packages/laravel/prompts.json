@@ -4,6 +4,9 @@
     "description": "Add beautiful and user-friendly forms to your command-line applications.",
     "repository": "https://github.com/laravel/prompts",
     "first_party": true,
+    "capabilities": [
+        "console-commands"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

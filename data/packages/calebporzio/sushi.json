@@ -4,6 +4,9 @@
     "description": "Eloquent's missing \"array\" driver.",
     "repository": "https://github.com/calebporzio/sushi",
     "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

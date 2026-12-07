@@ -4,6 +4,9 @@
     "description": "Laravel Impersonate is a plugin that allows to you to authenticate as your users.",
     "repository": "https://github.com/404labfr/laravel-impersonate",
     "first_party": false,
+    "capabilities": [
+        "user-administration"
+    ],
     "ports": {
         "go": {
             "status": "ported",

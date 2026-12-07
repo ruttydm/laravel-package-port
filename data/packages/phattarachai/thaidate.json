@@ -4,6 +4,9 @@
     "description": "A Laravel, PHP package for thaidate() function",
     "repository": "https://github.com/phattarachai/thaidate",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

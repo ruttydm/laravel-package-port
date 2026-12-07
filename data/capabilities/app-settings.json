@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "app-settings",
+    "name": "App settings",
+    "area": "Data & Eloquent",
+    "description": "Store typed application settings that admins can change at runtime.",
+    "aliases": [
+        "settings",
+        "configuration",
+        "options"
+    ]
+}

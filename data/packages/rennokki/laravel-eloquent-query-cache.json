@@ -4,6 +4,9 @@
     "description": "Adding cache on your Laravel Eloquent queries' results is now a breeze.",
     "repository": "https://github.com/renoki-co/laravel-eloquent-query-cache",
     "first_party": false,
+    "capabilities": [
+        "query-caching"
+    ],
     "ports": {
         "go": {
             "status": "ported",

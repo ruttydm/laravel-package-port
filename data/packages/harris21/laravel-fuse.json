@@ -4,6 +4,9 @@
     "description": "Circuit breaker for Laravel queue jobs. Protect your workers from cascading failures.",
     "repository": "https://github.com/harris21/laravel-fuse",
     "first_party": false,
+    "capabilities": [
+        "circuit-breakers"
+    ],
     "ports": {
         "go": {
             "status": "ported",

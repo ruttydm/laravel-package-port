@@ -4,6 +4,9 @@
     "description": "Nested Set Model for Laravel 5.7 and up",
     "repository": "https://github.com/lazychaser/laravel-nestedset",
     "first_party": false,
+    "capabilities": [
+        "trees-and-hierarchies"
+    ],
     "ports": {
         "go": {
             "status": "ported",

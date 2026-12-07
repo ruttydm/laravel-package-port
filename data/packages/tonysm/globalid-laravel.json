@@ -4,6 +4,9 @@
     "description": "Identify app models with a URI. Inspired by the globalid gem.",
     "repository": "https://github.com/tonysm/globalid-laravel",
     "first_party": false,
+    "capabilities": [
+        "unique-ids"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

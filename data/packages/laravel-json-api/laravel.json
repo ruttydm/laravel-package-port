@@ -4,6 +4,9 @@
     "description": "JSON:API for Laravel applications.",
     "repository": "https://github.com/laravel-json-api/laravel",
     "first_party": false,
+    "capabilities": [
+        "rest-apis"
+    ],
     "ports": {
         "rust": {
             "status": "needs-port",

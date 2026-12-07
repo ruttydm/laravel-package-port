@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "package-development",
+    "name": "Package development",
+    "area": "Developer Tools & Testing",
+    "description": "Build and test reusable packages for the framework.",
+    "aliases": [
+        "packages",
+        "service provider",
+        "testbench",
+        "plugins"
+    ],
+    "built_in": {
+        "go": "A package's `Register` method adds settings, services, routes, views, assets, migrations and commands."
+    }
+}

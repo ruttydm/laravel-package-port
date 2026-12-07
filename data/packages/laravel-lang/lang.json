@@ -4,6 +4,9 @@
     "description": "Translations by native speakers for the Laravel ecosystem",
     "repository": "https://github.com/Laravel-Lang/lang",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "go": {
             "status": "ported",

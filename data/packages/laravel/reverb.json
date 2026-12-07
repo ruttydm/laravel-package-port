@@ -4,6 +4,9 @@
     "description": "Laravel Reverb provides a real-time WebSocket communication backend for Laravel applications.",
     "repository": "https://github.com/laravel/reverb",
     "first_party": true,
+    "capabilities": [
+        "websockets"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

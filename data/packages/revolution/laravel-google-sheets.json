@@ -4,6 +4,10 @@
     "description": "Google Sheets API v4",
     "repository": "https://github.com/invokable/laravel-google-sheets",
     "first_party": false,
+    "capabilities": [
+        "excel-import-export",
+        "api-clients"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "backups",
+    "name": "Backups",
+    "area": "Infrastructure & Queues",
+    "description": "Dump databases and back up files, then restore them.",
+    "aliases": [
+        "database dump",
+        "backup",
+        "restore",
+        "pg_dump",
+        "mysqldump"
+    ]
+}

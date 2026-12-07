@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "api-documentation",
+    "name": "API documentation",
+    "area": "APIs",
+    "description": "Generate OpenAPI specs and browsable docs for your API.",
+    "aliases": [
+        "openapi",
+        "swagger",
+        "api docs",
+        "redoc"
+    ]
+}

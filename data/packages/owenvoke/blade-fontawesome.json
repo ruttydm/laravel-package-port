@@ -4,6 +4,9 @@
     "description": "A package to easily make use of Font Awesome in your Laravel Blade views",
     "repository": "https://github.com/owenvoke/blade-fontawesome",
     "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

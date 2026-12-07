@@ -4,6 +4,9 @@
     "description": "Vonage Notification Channel for laravel.",
     "repository": "https://github.com/laravel/vonage-notification-channel",
     "first_party": true,
+    "capabilities": [
+        "sms"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

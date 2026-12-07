@@ -4,6 +4,9 @@
     "description": "No CAPTCHA reCAPTCHA For Laravel.",
     "repository": "https://github.com/anhskohbo/no-captcha",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

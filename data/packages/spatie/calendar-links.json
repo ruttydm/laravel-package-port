@@ -4,6 +4,9 @@
     "description": "Generate add to calendar links for Google, iCal and other calendar systems",
     "repository": "https://github.com/spatie/calendar-links",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "ported",

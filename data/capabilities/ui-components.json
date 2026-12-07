@@ -1,0 +1,21 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "ui-components",
+    "name": "UI components",
+    "area": "Frontend & UI",
+    "description": "Ready-made interface pieces such as modals, form inputs, icons, breadcrumbs and layouts.",
+    "aliases": [
+        "component library",
+        "modals",
+        "design system",
+        "flux",
+        "form inputs",
+        "date picker",
+        "multiselect",
+        "icons",
+        "heroicons",
+        "lucide",
+        "font awesome",
+        "breadcrumbs"
+    ]
+}

@@ -4,5 +4,8 @@
     "description": "A leaky bucket rate limiter and corresponding middleware with route-level granularity compatible with Laravel.",
     "repository": "https://github.com/artisansdk/ratelimiter",
     "first_party": false,
+    "capabilities": [
+        "rate-limiting"
+    ],
     "ports": {}
 }

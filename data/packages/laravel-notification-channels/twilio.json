@@ -4,6 +4,9 @@
     "description": "Provides Twilio notification channel for Laravel",
     "repository": "https://github.com/laravel-notification-channels/twilio",
     "first_party": false,
+    "capabilities": [
+        "sms"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

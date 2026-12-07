@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "tracing",
+    "name": "Tracing and metrics",
+    "area": "Observability & Debugging",
+    "description": "Export traces and metrics with OpenTelemetry or Prometheus.",
+    "aliases": [
+        "opentelemetry",
+        "otel",
+        "distributed tracing",
+        "spans",
+        "prometheus",
+        "metrics",
+        "grafana"
+    ]
+}

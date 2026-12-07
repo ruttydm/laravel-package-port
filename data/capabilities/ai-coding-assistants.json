@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "ai-coding-assistants",
+    "name": "AI coding assistants",
+    "area": "AI",
+    "description": "Give AI coding agents the context and tools they need for your codebase.",
+    "aliases": [
+        "boost",
+        "agents",
+        "copilot",
+        "ai guidelines"
+    ]
+}

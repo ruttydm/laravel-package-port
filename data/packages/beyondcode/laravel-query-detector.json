@@ -4,6 +4,9 @@
     "description": "Laravel N+1 Query Detector",
     "repository": "https://github.com/beyondcode/laravel-query-detector",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "go": {
             "status": "ported",

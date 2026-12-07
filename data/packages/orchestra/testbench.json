@@ -4,5 +4,9 @@
     "description": "Laravel Testing Helper for Packages Development",
     "repository": "https://github.com/orchestral/testbench",
     "first_party": false,
+    "capabilities": [
+        "package-development",
+        "testing"
+    ],
     "ports": {}
 }

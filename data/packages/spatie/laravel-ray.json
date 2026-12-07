@@ -4,6 +4,9 @@
     "description": "Easily debug Laravel apps",
     "repository": "https://github.com/spatie/laravel-ray",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "go": {
             "status": "ported",

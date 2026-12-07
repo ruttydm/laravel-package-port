@@ -4,6 +4,9 @@
     "description": "Easily optimize images using PHP",
     "repository": "https://github.com/spatie/image-optimizer",
     "first_party": false,
+    "capabilities": [
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "ported",

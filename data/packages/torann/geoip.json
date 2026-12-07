@@ -4,6 +4,9 @@
     "description": "Support for multiple Geographical Location services.",
     "repository": "https://github.com/Torann/laravel-geoip",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {
         "go": {
             "status": "ported",

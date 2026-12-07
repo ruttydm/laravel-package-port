@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "application-monitoring",
+    "name": "Application monitoring",
+    "area": "Observability & Debugging",
+    "description": "Track slow requests, queries, queues and usage in production.",
+    "aliases": [
+        "apm",
+        "performance monitoring",
+        "pulse",
+        "nightwatch",
+        "horizon",
+        "queue dashboard"
+    ]
+}

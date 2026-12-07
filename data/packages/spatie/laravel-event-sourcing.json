@@ -4,5 +4,8 @@
     "description": "The easiest way to get started with event sourcing in Laravel",
     "repository": "https://github.com/spatie/laravel-event-sourcing",
     "first_party": false,
+    "capabilities": [
+        "event-sourcing"
+    ],
     "ports": {}
 }

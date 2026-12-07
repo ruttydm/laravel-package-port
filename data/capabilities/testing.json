@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "testing",
+    "name": "Testing helpers",
+    "area": "Developer Tools & Testing",
+    "description": "Helpers and fakes for writing tests.",
+    "aliases": [
+        "tests",
+        "pest",
+        "phpunit",
+        "fakes",
+        "assertions"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Laravel IMAP client",
     "repository": "https://github.com/Webklex/laravel-imap",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
             "status": "ported",

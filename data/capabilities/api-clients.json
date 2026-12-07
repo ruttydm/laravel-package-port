@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "api-clients",
+    "name": "Third-party API clients",
+    "area": "APIs",
+    "description": "Call third-party and cloud provider APIs such as AWS, Firebase, Google and Salesforce.",
+    "aliases": [
+        "http client",
+        "sdk",
+        "saloon",
+        "aws",
+        "firebase",
+        "google apis",
+        "salesforce",
+        "integrations"
+    ]
+}

@@ -4,6 +4,10 @@
     "description": "Snappy PDF/Image for Laravel",
     "repository": "https://github.com/barryvdh/laravel-snappy",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation",
+        "screenshots"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
