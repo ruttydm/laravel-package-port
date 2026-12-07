@@ -4,6 +4,8 @@
     title="Laravel package directory for Rust and Go"
     description="Search every Laravel for Rust and Laravel for Go package: ports of PHP packages and packages built natively for the framework."
 >
+    <x-domain-move-notice class="mt-4" />
+
     <header class="mt-4 grid gap-x-12 border-t-12 border-black pt-6 pb-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,380px)] lg:pt-8 dark:border-white">
         <h1 class="lg:col-span-2 text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[88px] lg:leading-[.88]">Laravel package directory</h1>
         <p class="mt-5 max-w-[680px] text-[17px]/[23px] lg:text-xl/[26px]">

@@ -12,6 +12,8 @@
     title="JSON API and MCP server"
     description="Read-only JSON API and MCP server for Laravel for Rust and Laravel for Go packages and PHP port status."
 >
+    <x-domain-move-notice class="mt-4" />
+
     <header class="mt-4 border-t-12 border-black pt-6 pb-7 lg:pt-8 dark:border-white">
         <h1 class="text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[88px] lg:leading-[.88]">JSON API &amp; MCP</h1>
         <p class="mt-5 max-w-[680px] text-[17px]/[23px] lg:text-xl/[26px]">
