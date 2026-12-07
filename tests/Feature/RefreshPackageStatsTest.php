@@ -37,3 +37,27 @@ test('it writes packagist stats and keeps old values when a fetch fails', functi
         'stars' => 5,
     ])->and($stats['generated_at'])->not->toBe('2026-11-01T00:00:00+00:00');
 });
+
+test('library stats read releases, the framework version and a monorepo subdirectory parity manifest', function () {
+    Http::preventStrayRequests();
+    Http::fake([
+        'api.github.com/repos/someone/go-kit/releases/latest' => Http::response(['tag_name' => 'v0.4.0', 'published_at' => '2026-12-01T00:00:00Z']),
+        'api.github.com/repos/someone/go-kit' => Http::response(['stargazers_count' => 31, 'archived' => false, 'default_branch' => 'dev', 'created_at' => '2026-11-01T00:00:00Z', 'pushed_at' => '2026-12-01T00:00:00Z']),
+        'raw.githubusercontent.com/someone/go-kit/dev/auth/go.mod' => Http::response("module github.com/someone/go-kit/auth\n\nrequire go.laravel.com v0.2.0\n"),
+        'raw.githubusercontent.com/someone/go-kit/dev/auth/parity.toml' => Http::response("[upstream]\npackage = \"acme/popular\"\n\n[[ability]]\nstatus = \"covered\"\n\n[[ability]]\nstatus = \"planned\"\n"),
+        'api.github.com/*' => Http::response(status: 404),
+        'raw.githubusercontent.com/*' => Http::response(status: 404),
+    ]);
+
+    $this->artisan('ports:refresh-library-stats')->assertSuccessful();
+
+    $stats = json_decode(File::get("{$this->directory}/library-stats.json"), true)['libraries'];
+
+    expect($stats['go:github.com/someone/go-kit/auth'])->toMatchArray([
+        'stars' => 31,
+        'latest_release' => ['tag' => 'v0.4.0', 'published_at' => '2026-12-01T00:00:00Z'],
+        'framework_version' => 'v0.2.0',
+    ])
+        ->and($stats['go:github.com/someone/go-kit/auth']['parity'])->toMatchArray(['upstream' => 'acme/popular', 'abilities' => 2, 'covered' => 1, 'planned' => 1])
+        ->and($stats)->not->toHaveKey('rust:github.com/acme/popular-rs');
+});
