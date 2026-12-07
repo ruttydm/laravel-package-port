@@ -20,8 +20,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `laravel-breadcrumbs` covers the same need but isn't a port of this package.",
+            "status": "in-progress",
+            "name": "oxblade-breadcrumbs",
+            "url": "https://github.com/bowerbird-si/oxblade-breadcrumbs",
+            "notes": "Direct port of diglactic/laravel-breadcrumbs 10.1.0, tested against PHP-generated fixtures; not released yet.",
             "alternatives": [
                 {
                     "name": "laravel-breadcrumbs",
