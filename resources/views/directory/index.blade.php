@@ -1,11 +1,11 @@
 @use('Illuminate\Support\Number')
 @php($chip = 'inline-flex items-baseline gap-1.5 px-2 py-1 text-[13px] font-medium ring-1 ring-zinc-400 ring-inset hover:text-red-600 hover:ring-red-600 dark:hover:text-red-400')
 <x-layout
-    title="Laravel for Rust and Go package directory"
+    title="Laravel package directory for Rust and Go"
     description="Search every Laravel for Rust and Laravel for Go package: ports of PHP packages and packages built natively for the framework."
 >
     <header class="mt-4 grid gap-x-12 border-t-12 border-black pt-6 pb-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,380px)] lg:pt-8 dark:border-white">
-        <h1 class="lg:col-span-2 text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[88px] lg:leading-[.88]">Package directory</h1>
+        <h1 class="lg:col-span-2 text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[88px] lg:leading-[.88]">Laravel package directory</h1>
         <p class="mt-5 max-w-[680px] text-[17px]/[23px] lg:text-xl/[26px]">
             {{ number_format($libraryCount) }} packages for {{ ($language ? collect([$language]) : $languages)->map(fn ($each) => $each->framework ?? $each->name)->join(' and ') }}, including {{ number_format($nativeCount) }} built natively with no PHP original.
             Search by name, by the PHP package you use now, or by what you need.

@@ -50,7 +50,7 @@ test('the real directory renders and finds spatie/laravel-permission ports', fun
 test('the directory is the home page, points to port status, and lists the most popular packages per language', function () {
     $this->get('/')
         ->assertOk()
-        ->assertSee('Package directory')
+        ->assertSee('Laravel package directory')
         ->assertSee("We're still tracking ports.", false)
         ->assertSee(route('ports.index'))
         ->assertSeeInOrder(['Most popular', 'Browse by what it does']);
