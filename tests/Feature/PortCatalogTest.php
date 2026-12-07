@@ -259,3 +259,15 @@ test('it rejects unknown capabilities and alternative relations in package files
     'unknown capability' => [['ports' => [], 'capabilities' => ['nope']], 'Unknown capability [nope]'],
     'unknown relation' => [['ports' => ['go' => ['status' => 'needs-port', 'alternatives' => [['name' => 'x', 'url' => 'https://x.test', 'relation' => 'fork']]]]], '"relation" must be one of: port, similar, plugin'],
 ]);
+
+test('ports:lookup finds listed libraries by tree url and fails for new monorepo subdirectories', function () {
+    config(['ports.data_path' => base_path('tests/Fixtures/catalog')]);
+
+    $this->artisan('ports:lookup', ['query' => ['https://github.com/Someone/go-kit/tree/dev/auth/']])
+        ->expectsOutputToContain('listed https://github.com/Someone/go-kit/tree/dev/auth/ as go:github.com/someone/go-kit/auth in data/libraries/go/someone/native-auth.json')
+        ->assertSuccessful();
+
+    $this->artisan('ports:lookup', ['query' => ['https://github.com/someone/go-kit/tree/main/billing']])
+        ->expectsOutputToContain('not listed')
+        ->assertFailed();
+});
