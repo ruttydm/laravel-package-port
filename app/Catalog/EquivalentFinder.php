@@ -1,0 +1,333 @@
+<?php
+
+namespace App\Catalog;
+
+use App\Enums\PortStatus;
+use App\Enums\RelationType;
+use Illuminate\Support\Arr;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Str;
+
+/**
+ * Answers "what do I use in Rust or Go instead of this PHP package?", for one package, a
+ * capability, or a whole composer.json. The site, the JSON API and the MCP server share it.
+ */
+class EquivalentFinder
+{
+    public function __construct(protected PortCatalog $catalog) {}
+
+    /**
+     * The Rust or Go options for a PHP package, best first.
+     *
+     * @return array<string, mixed>
+     */
+    public function forPackage(string $name, string $language): array
+    {
+        $name = strtolower(trim($name));
+        $package = $this->catalog->packages()->first(fn (Package $package): bool => $package->name === $name);
+
+        if ($package === null) {
+            return $this->untracked($name, $language);
+        }
+
+        $port = $package->ports[$language] ?? Port::needed();
+        $options = $this->optionsFor($package->ref(), $language);
+
+        return [
+            'package' => $package->name,
+            'tracked' => true,
+            'language' => $language,
+            'status' => $port->status->value,
+            'notes' => $port->notes,
+            'capabilities' => $package->capabilities,
+            'built_in' => $this->builtInNotes($package->capabilities, $language),
+            'best' => $port->status === PortStatus::Ported || $port->status === PortStatus::InProgress ? ($options[0] ?? null) : null,
+            'options' => $options,
+            'also_consider' => $this->capabilityOptions($package->capabilities, $language, exclude: [$package->ref(), ...array_column($options, 'ref')]),
+            'gaps' => $this->gaps($port, $options),
+        ];
+    }
+
+    /**
+     * Libraries related to one PHP package, ranked: the curated main entry, then official,
+     * direct ports, add-ons and similar packages; verified and Laravel-specific ones first.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function optionsFor(string $target, string $language): array
+    {
+        return $this->catalog->libraries()
+            ->filter(fn (Library $library): bool => $library->language === $language && $library->relationsTo($target) !== [])
+            ->map(fn (Library $library): array => $this->option($library, $library->relationsTo($target)))
+            ->sortByDesc('score')
+            ->values()
+            ->all();
+    }
+
+    /**
+     * Everything that meets a capability in one language: implementations of each PHP package
+     * that has it, plus native libraries.
+     *
+     * @return array<string, mixed>|null
+     */
+    public function forCapability(string $slug, ?string $language = null): ?array
+    {
+        $capability = $this->catalog->capabilities()->get($slug);
+
+        if ($capability === null) {
+            return null;
+        }
+
+        $languages = $language === null ? $this->catalog->languages()->pluck('key')->all() : [$language];
+        $packages = $this->catalog->packages()->filter(fn (Package $package): bool => in_array($slug, $package->capabilities, true))->values();
+
+        return [
+            ...$capability->toArray(),
+            'php_packages' => $packages->map(fn (Package $package): array => [
+                'name' => $package->name,
+                'ref' => $package->ref(),
+                'description' => $package->description,
+                'monthly_downloads' => $package->monthlyDownloads,
+                'statuses' => collect($languages)->mapWithKeys(fn (string $key): array => [$key => ($package->ports[$key] ?? Port::needed())->status->value])->all(),
+            ])->all(),
+            'libraries' => collect($languages)->mapWithKeys(fn (string $key): array => [
+                $key => $this->capabilityOptions([$slug], $key),
+            ])->all(),
+        ];
+    }
+
+    /**
+     * A migration plan for a composer.json: one row per required package.
+     *
+     * @param  array<string, mixed>  $composer
+     * @return array{language: string, summary: array<string, int>, dependencies: list<array<string, mixed>>}
+     */
+    public function planComposer(array $composer, string $language): array
+    {
+        $dependencies = collect([
+            ...array_map(fn (string $name): array => [$name, false], array_keys(is_array($composer['require'] ?? null) ? $composer['require'] : [])),
+            ...array_map(fn (string $name): array => [$name, true], array_keys(is_array($composer['require-dev'] ?? null) ? $composer['require-dev'] : [])),
+        ])->unique(0)->values();
+
+        $rows = $dependencies->map(function (array $dependency) use ($language): array {
+            [$name, $dev] = $dependency;
+
+            if ($this->isPlatform($name)) {
+                return ['package' => $name, 'dev' => $dev, 'kind' => 'framework', 'status' => 'framework', 'notes' => 'Part of PHP or Laravel itself; the framework in this language takes its place.'];
+            }
+
+            $result = $this->forPackage($name, $language);
+
+            return [
+                'package' => $name,
+                'dev' => $dev,
+                'kind' => $result['tracked'] ? 'tracked' : 'untracked',
+                ...Arr::only($result, ['status', 'notes', 'capabilities', 'built_in', 'best', 'gaps']),
+                'options' => array_slice($result['options'], 0, 5),
+                'also_consider' => array_slice($result['also_consider'], 0, 3),
+            ];
+        })->all();
+
+        return [
+            'language' => $language,
+            'summary' => collect($rows)->countBy(fn (array $row): string => $this->verdict($row))->all(),
+            'dependencies' => array_map(fn (array $row): array => ['verdict' => $this->verdict($row), ...$row], $rows),
+        ];
+    }
+
+    /**
+     * One word for a plan row: ready, partial, built-in, not-needed, missing, framework or unknown.
+     *
+     * @param  array<string, mixed>  $row
+     */
+    protected function verdict(array $row): string
+    {
+        return match (true) {
+            $row['kind'] === 'framework' => 'framework',
+            $row['kind'] === 'untracked' => $row['also_consider'] === [] ? 'unknown' : 'similar-only',
+            $row['status'] === PortStatus::Ported->value => 'ready',
+            $row['status'] === PortStatus::InProgress->value => 'in-progress',
+            $row['status'] === PortStatus::BuiltIn->value => 'built-in',
+            $row['status'] === PortStatus::NotApplicable->value => 'not-needed',
+            $row['options'] !== [] || $row['also_consider'] !== [] => 'similar-only',
+            default => 'missing',
+        };
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    protected function untracked(string $name, string $language): array
+    {
+        $capabilities = $this->guessCapabilities($name);
+
+        return [
+            'package' => $name,
+            'tracked' => false,
+            'language' => $language,
+            'status' => null,
+            'notes' => 'Not on the list. Packages with at least 1,000 monthly downloads can be added; see CONTRIBUTING.md.',
+            'capabilities' => $capabilities,
+            'built_in' => $this->builtInNotes($capabilities, $language),
+            'best' => null,
+            'options' => [],
+            'also_consider' => $this->capabilityOptions($capabilities, $language),
+            'gaps' => [],
+        ];
+    }
+
+    /**
+     * Capabilities whose slug or aliases appear in an untracked package's name, e.g.
+     * "acme/laravel-rbac" matches the "rbac" alias of roles-and-permissions.
+     *
+     * @return list<string>
+     */
+    protected function guessCapabilities(string $name): array
+    {
+        $words = collect(preg_split('/[^a-z0-9]+/', Str::after($name, '/')))
+            ->reject(fn (string $word): bool => in_array($word, ['', 'laravel', 'php', 'eloquent', 'package', 'for'], true));
+        $haystack = ' '.$words->join(' ').' ';
+
+        return $this->catalog->capabilities()
+            ->filter(function (Capability $capability) use ($haystack): bool {
+                foreach ([str_replace('-', ' ', $capability->slug), ...$capability->aliases] as $term) {
+                    if (strlen($term) > 2 && str_contains($haystack, ' '.strtolower($term).' ')) {
+                        return true;
+                    }
+                }
+
+                return false;
+            })
+            ->keys()
+            ->all();
+    }
+
+    /**
+     * Libraries in a language with any of the given capabilities, ranked.
+     *
+     * @param  list<string>  $capabilities
+     * @param  list<string>  $exclude  Refs to leave out.
+     * @return list<array<string, mixed>>
+     */
+    protected function capabilityOptions(array $capabilities, string $language, array $exclude = []): array
+    {
+        if ($capabilities === []) {
+            return [];
+        }
+
+        return $this->catalog->libraries()
+            ->filter(fn (Library $library): bool => $library->language === $language
+                && ! in_array($library->ref, $exclude, true)
+                && array_intersect($capabilities, $library->capabilities) !== [])
+            ->map(fn (Library $library): array => $this->option($library, collect($library->relations)->filter(fn (Relation $relation): bool => str_starts_with($relation->target, 'php:'))->values()->all()))
+            ->sortByDesc('score')
+            ->values()
+            ->all();
+    }
+
+    /**
+     * @param  list<string>  $capabilities
+     */
+    protected function builtInNotes(array $capabilities, string $language): ?string
+    {
+        return $this->catalog->capabilities()->only($capabilities)
+            ->map(fn (Capability $capability): ?string => $capability->builtIn[$language] ?? null)
+            ->filter()
+            ->first();
+    }
+
+    /**
+     * What a port leaves out, from its notes and its parity manifest.
+     *
+     * @param  list<array<string, mixed>>  $options
+     * @return list<string>
+     */
+    protected function gaps(Port $port, array $options): array
+    {
+        $gaps = [];
+
+        if ($port->notes !== null && preg_match('/\b(no |not |without|missing|lacks|isn\'t|doesn\'t|yet\b|only )/i', $port->notes)) {
+            $gaps[] = $port->notes;
+        }
+
+        $parity = $options[0]['parity'] ?? null;
+
+        if ($parity !== null && (($parity['diverged'] ?? 0) > 0 || ($parity['planned'] ?? 0) > 0)) {
+            $gaps[] = "Parity manifest: {$parity['covered']} of {$parity['abilities']} abilities covered, {$parity['diverged']} diverged, {$parity['planned']} planned.";
+        }
+
+        return $gaps;
+    }
+
+    /**
+     * @param  list<Relation>  $relations  Its relations to the package being looked up, strongest first.
+     * @return array<string, mixed>
+     */
+    protected function option(Library $library, array $relations): array
+    {
+        $strongest = $relations[0] ?? null;
+        $main = collect($relations)->contains(fn (Relation $relation): bool => $relation->main);
+        $official = collect($relations)->contains(fn (Relation $relation): bool => $relation->official);
+        $wire = collect($relations)->first(fn (Relation $relation): bool => $relation->type === RelationType::WireCompatibleWith);
+
+        $score = ($main ? 1000 : 0)
+            + ($official ? 500 : 0)
+            + match ($strongest?->type) {
+                RelationType::PortOf => 300,
+                RelationType::PluginOf => 150,
+                RelationType::SimilarTo => 100,
+                default => 0,
+            }
+        + ($library->isVerified() ? 80 : 0)
+        + ($wire ? 40 : 0)
+        + ($library->status === PortStatus::Ported ? 30 : 0)
+        - ($library->generalPurpose ? 60 : 0)
+        + min(20, (int) (($library->stats['stars'] ?? 0) / 10));
+
+        return [
+            'ref' => $library->ref,
+            'name' => $library->name,
+            'url' => $library->url,
+            'language' => $library->language,
+            'status' => $library->status->value,
+            'relation' => $strongest?->type->value,
+            'relation_label' => $strongest?->type->label(),
+            'relates_to' => $strongest?->target,
+            'main' => $main,
+            'official' => $official,
+            'native' => $library->isNative(),
+            'general_purpose' => $library->generalPurpose,
+            'wire_compatible' => $wire?->notes,
+            'verified' => $library->verifications,
+            'capabilities' => $library->capabilities,
+            'parity' => $library->stats['parity'] ?? null,
+            'stats' => Arr::except($library->stats, ['parity']),
+            'reasons' => array_values(array_filter([
+                $main ? 'Main entry on the port list' : null,
+                $official ? 'By the original package\'s author' : null,
+                $strongest ? $strongest->type->description() : null,
+                $library->isVerified() ? 'Verified by a reviewer' : null,
+                $wire ? "Wire-compatible: {$wire->notes}" : null,
+                $library->generalPurpose ? 'General-purpose library, not built for Laravel' : null,
+            ])),
+            'score' => $score,
+        ];
+    }
+
+    protected function isPlatform(string $name): bool
+    {
+        return $name === 'php'
+            || str_starts_with($name, 'ext-')
+            || str_starts_with($name, 'lib-')
+            || in_array($name, ['laravel/framework', 'laravel/laravel', 'composer/composer', 'composer-plugin-api', 'composer-runtime-api'], true)
+            || str_starts_with($name, 'illuminate/');
+    }
+
+    /**
+     * @return Collection<int, string>
+     */
+    public function languageKeys(): Collection
+    {
+        return $this->catalog->languages()->pluck('key');
+    }
+}

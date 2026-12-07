@@ -1,0 +1,89 @@
+<?php
+
+beforeEach(function () {
+    config(['ports.data_path' => base_path('tests/Fixtures/catalog')]);
+});
+
+test('the index lists languages, relation types and counts', function () {
+    $this->getJson(route('api.index'))
+        ->assertOk()
+        ->assertJsonPath('languages.0.key', 'rust')
+        ->assertJsonPath('relation_types.0.type', 'port-of')
+        ->assertJsonPath('counts.packages', 2)
+        ->assertJsonPath('counts.capabilities', 2);
+});
+
+test('resolve ranks the official main entry above alternatives', function () {
+    $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'rust']))
+        ->assertOk()
+        ->assertJsonPath('data.status', 'ported')
+        ->assertJsonPath('data.best.name', 'popular-rs')
+        ->assertJsonPath('data.best.official', true)
+        ->assertJsonPath('data.options.1.name', 'popular-community')
+        ->assertJsonPath('data.options.1.relation', 'similar-to')
+        ->assertJsonPath('data.options.2.general_purpose', true);
+});
+
+test('resolve puts a verified, wire-compatible native library above an unverified similar one', function () {
+    $options = $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'go']))
+        ->assertOk()
+        ->json('data.options');
+
+    // The in-progress community main entry stays first; the official SDK alternative beats the native library.
+    expect(array_column($options, 'name'))->toBe(['github.com/someone/popular-go', 'popular-go-sdk', 'github.com/someone/go-kit/auth'])
+        ->and($options[2]['verified'][0]['by'])->toBe('Reviewer')
+        ->and($options[2]['wire_compatible'])->toBe('Same users table');
+});
+
+test('resolve reports built-in notes from capabilities and suggests similar libraries for untracked packages', function () {
+    $this->getJson(route('api.resolve', ['package' => 'someone/laravel-login', 'language' => 'go']))
+        ->assertOk()
+        ->assertJsonPath('data.tracked', false)
+        ->assertJsonPath('data.capabilities', ['authentication'])
+        ->assertJsonPath('data.built_in', "Go's framework ships with session login.")
+        ->assertJsonPath('data.also_consider.0.name', 'github.com/someone/popular-go')
+        ->assertJsonPath('data.also_consider.2.name', 'github.com/someone/go-kit/auth');
+});
+
+test('libraries are found by monorepo tree url and filtered by native', function () {
+    $this->getJson(route('api.resolve', ['library' => 'https://github.com/someone/go-kit/tree/main/auth', 'language' => 'go']))
+        ->assertOk()
+        ->assertJsonPath('data.0.ref', 'go:github.com/someone/go-kit/auth')
+        ->assertJsonPath('data.0.native', true);
+
+    $native = $this->getJson(route('api.libraries.index', ['language' => 'go', 'native' => 1]))->assertOk()->json('data');
+
+    expect(array_column($native, 'ref'))->toContain('go:github.com/someone/go-kit/auth')
+        ->not->toContain('go:github.com/someone/popular-go');
+});
+
+test('a capability lists php packages and libraries per language', function () {
+    $this->getJson(route('api.capabilities.show', ['slug' => 'authentication', 'language' => 'go']))
+        ->assertOk()
+        ->assertJsonPath('data.php_packages.0.name', 'acme/popular')
+        ->assertJsonPath('data.php_packages.0.statuses.go', 'in-progress')
+        ->assertJsonMissingPath('data.libraries.rust');
+
+    $this->getJson(route('api.capabilities.show', ['slug' => 'nope']))->assertNotFound();
+});
+
+test('the composer plan gives a verdict for every dependency', function () {
+    $plan = $this->postJson(route('api.composer-plan', ['language' => 'rust']), [
+        'require' => ['php' => '^8.3', 'laravel/framework' => '^12.0', 'acme/popular' => '^1.0', 'acme/quiet' => '^2.0', 'vendor/mystery' => '*'],
+        'require-dev' => ['acme/popular' => '*'],
+    ])->assertOk()->json('data');
+
+    expect(array_column($plan['dependencies'], 'verdict', 'package'))->toBe([
+        'php' => 'framework',
+        'laravel/framework' => 'framework',
+        'acme/popular' => 'ready',
+        'acme/quiet' => 'built-in',
+        'vendor/mystery' => 'unknown',
+    ])->and($plan['summary'])->toBe(['framework' => 2, 'ready' => 1, 'built-in' => 1, 'unknown' => 1]);
+});
+
+test('the api rejects unknown languages and empty composer files', function () {
+    $this->getJson(route('api.resolve', ['package' => 'acme/popular', 'language' => 'cobol']))->assertUnprocessable();
+    $this->postJson(route('api.composer-plan', ['language' => 'go']), ['name' => 'x'])->assertUnprocessable();
+    $this->getJson(route('api.packages.show', ['vendor' => 'acme', 'package' => 'missing']))->assertNotFound();
+});
