@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "brewless/laravel",
+    "description": "What a Laravel application needs to run on Brewless: the release, schedule and queue routes its own containers answer on, and trust in the edge in front of it.",
+    "repository": "https://github.com/brewless/laravel",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "brewless-laravel",
+            "url": "https://github.com/brewless/laravel-rust",
+            "official": true,
+            "notes": "Brewless's official Rust port: the release, command, schedule, queue and status routes, edge trust and caching, and SMTP mail."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/brewless/laravel-go",
+            "url": "https://github.com/brewless/laravel-go",
+            "official": true,
+            "notes": "Brewless's official Go port: the release, command, schedule, queue and status routes, edge trust and caching, and SMTP mail."
+        }
+    }
+}

@@ -7,11 +7,15 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No billing integration yet. Paddle's official Go SDK covers the API, but not subscriptions on your models.",
+            "notes": "No billing integration yet. Paddle's official Go SDK and laravel-go-paddle cover the API and webhooks, but not subscriptions on your models.",
             "alternatives": [
                 {
                     "name": "github.com/PaddleHQ/paddle-go-sdk",
                     "url": "https://github.com/PaddleHQ/paddle-go-sdk"
+                },
+                {
+                    "name": "github.com/kitze/laravel-go-paddle",
+                    "url": "https://github.com/kitze/laravel-go-paddle"
                 }
             ]
         },

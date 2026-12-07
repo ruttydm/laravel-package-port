@@ -16,6 +16,16 @@
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-short-url"
                 }
             ]
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-go-shortener is a shortlink redirect and visit analytics kit, not a port of this package.",
+            "alternatives": [
+                {
+                    "name": "github.com/kitze/laravel-go-shortener",
+                    "url": "https://github.com/kitze/laravel-go-shortener"
+                }
+            ]
         }
     }
 }
