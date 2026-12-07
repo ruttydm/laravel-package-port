@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-shopify",
+    "name": "laravel-rust-shopify",
+    "description": "Shopify Admin API client (REST + GraphQL) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

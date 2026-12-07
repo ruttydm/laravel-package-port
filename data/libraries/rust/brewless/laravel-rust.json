@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/brewless/laravel-rust",
+    "name": "brewless-laravel",
+    "description": "Runs a Laravel for Rust application on Brewless serverless containers.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

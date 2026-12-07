@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/izzudin96/billplz-laravel-rust",
+    "name": "billplz-laravel",
+    "description": "Billplz payment gateway client for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/tomschlick/laravel-rust-request-migrations",
+    "name": "laravel-request-migrations",
+    "description": "HTTP Request Migrations for API Versioning in Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis"
+    ]
+}

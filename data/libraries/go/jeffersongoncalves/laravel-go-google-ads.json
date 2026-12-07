@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-google-ads",
+    "name": "github.com/jeffersongoncalves/laravel-go-google-ads",
+    "description": "Google Ads REST client for Laravel for Go: GAQL search, campaign, ad group and keyword performance, pause/enable campaigns and budget updates.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

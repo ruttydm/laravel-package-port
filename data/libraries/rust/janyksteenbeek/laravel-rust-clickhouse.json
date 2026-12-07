@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/janyksteenbeek/laravel-rust-clickhouse",
+    "name": "laravel-rust-clickhouse",
+    "description": "ClickHouse DB adapter for the Laravel for Rust framework, built on the official clickhouse client.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/puth-io/puth/tree/master/workspaces/clients/go/laravel",
+    "name": "go.puth.io/laravel",
+    "description": "Puth browser testing for Laravel for Go: the test's application answers the browser, with no running server.",
+    "status": "ported",
+    "capabilities": [
+        "browser-testing",
+        "testing"
+    ]
+}

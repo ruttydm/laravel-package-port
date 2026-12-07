@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-natsqueue",
+    "name": "github.com/runforyou-ai/laravel-go-natsqueue",
+    "description": "NATS JetStream queue driver for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

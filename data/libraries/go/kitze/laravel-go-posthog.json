@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-posthog",
+    "name": "github.com/kitze/laravel-go-posthog",
+    "description": "Host-agnostic PostHog integration for Laravel for Go: server-side capture/batch/exceptions, cached feature flags, consent-aware config, and reverse proxy.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "feature-flags"
+    ]
+}

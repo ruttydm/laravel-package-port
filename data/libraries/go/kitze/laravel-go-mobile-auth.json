@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-mobile-auth",
+    "name": "github.com/kitze/laravel-go-mobile-auth",
+    "description": "PKCE S256 authorization code exchange and hashed opaque bearer sessions for native Swift and Kotlin companion apps on Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "api-tokens"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/breeso/bree/tree/main/crates/bree-laravel",
+    "name": "bree-laravel",
+    "description": "Bree service provider for Laravel for Rust that evaluates Luau business rules in-process.",
+    "status": "ported",
+    "capabilities": [
+        "app-settings",
+        "validation"
+    ]
+}

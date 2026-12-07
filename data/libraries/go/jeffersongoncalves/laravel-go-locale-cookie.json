@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-locale-cookie",
+    "name": "github.com/jeffersongoncalves/laravel-go-locale-cookie",
+    "description": "Cookie-based locale for Laravel for Go: resolve each request's locale from a cookie, switch it and redirect back safely.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ]
+}

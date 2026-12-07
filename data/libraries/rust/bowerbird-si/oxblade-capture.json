@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-capture",
+    "name": "oxblade-capture",
+    "description": "Rust port of ryangjchandler/blade-capture-directive: `@capture` and `@endcapture` for oxblade, inline partials that a template stores in a variable and calls later with arguments.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

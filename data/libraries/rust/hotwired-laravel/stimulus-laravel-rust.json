@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hotwired-laravel/stimulus-laravel-rust",
+    "name": "stimulus-laravel",
+    "description": "Use Stimulus in your Laravel app.",
+    "status": "ported",
+    "capabilities": [
+        "javascript-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "hotwired-laravel/turbo-laravel"
+        }
+    ]
+}

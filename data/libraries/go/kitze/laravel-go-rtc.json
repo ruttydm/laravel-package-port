@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-rtc",
+    "name": "github.com/kitze/laravel-go-rtc",
+    "description": "WebRTC room signaling ring-buffer relay (SSE fanout, polling, heartbeats) and Cloudflare Calls TURN ephemeral ICE credential issuer for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "websockets",
+        "audio-and-video"
+    ]
+}

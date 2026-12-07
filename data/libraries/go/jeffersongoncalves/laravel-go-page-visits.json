@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-page-visits",
+    "name": "github.com/jeffersongoncalves/laravel-go-page-visits",
+    "description": "Privacy-aware page-view tracking for Laravel for Go: background storage, bot and datacenter flags, daily aggregation and pruning.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

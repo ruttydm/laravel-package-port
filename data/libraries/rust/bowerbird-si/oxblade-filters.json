@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-filters",
+    "name": "oxblade-filters",
+    "description": "Rust port of conedevelopment/blade-filters: pipe filters inside Blade echoes, such as {{ $name | upper }}, with built-in and custom filters, for oxblade.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

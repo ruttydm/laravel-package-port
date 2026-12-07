@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-page-cache",
+    "name": "github.com/jeffersongoncalves/laravel-go-page-cache",
+    "description": "Full-page cache for guest GET requests in Laravel for Go, with pause/resume, flush, forget-one-path and hit/miss stats.",
+    "status": "ported",
+    "capabilities": [
+        "response-caching"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-responsecache"
+        }
+    ]
+}

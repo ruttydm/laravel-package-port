@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-gamification",
+    "name": "github.com/kitze/laravel-go-gamification",
+    "description": "Sparks/XP/Levels gamification engine for Laravel for Go: 10-level curve, 29 point types, 50 badge evaluators, shop catalog, leaderboards, and atomic ledger.",
+    "status": "ported",
+    "capabilities": [
+        "trends"
+    ]
+}

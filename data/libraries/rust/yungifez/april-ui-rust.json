@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/yungifez/april-ui-rust",
+    "name": "april-ui-rust",
+    "description": "April UI components for Laravel for Rust and MiniJinja. Initial POC.",
+    "status": "in-progress",
+    "capabilities": [
+        "ui-components"
+    ]
+}

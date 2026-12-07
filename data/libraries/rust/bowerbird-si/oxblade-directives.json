@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-directives",
+    "name": "oxblade-directives",
+    "description": "Rust port of appstract/laravel-blade-directives: handy extra Blade directives for oxblade and Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

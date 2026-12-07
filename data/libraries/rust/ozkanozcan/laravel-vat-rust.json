@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-vat-rust",
+    "name": "laravel-vat",
+    "description": "VAT number validation (EU, UK, CH, NO), VIES and HMRC checks, VAT rates and exact decimal calculations for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "validation"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/robertvansteen/laravel-inertia-typed",
+    "name": "laravel-inertia-typed",
+    "description": "End-to-end typed Rust ↔ Inertia ↔ TypeScript layer for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps",
+        "javascript-integration"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/redzuandikasasmito/laragox",
+    "name": "github.com/redzuandikasasmito/laragox",
+    "description": "Community packages for Laravel for Go: a log viewer for daily log files and an activity log that records who did what, with automatic model change tracking.",
+    "status": "ported",
+    "capabilities": [
+        "log-viewer",
+        "activity-log"
+    ]
+}

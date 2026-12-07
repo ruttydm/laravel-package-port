@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-netgsm-rust",
+    "name": "laravel-netgsm",
+    "description": "NetGSM SMS notification channel for Laravel for Rust, with a framework-independent REST v2 client.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

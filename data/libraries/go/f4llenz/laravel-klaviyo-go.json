@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/f4llenz/laravel-klaviyo-go",
+    "name": "github.com/f4llenz/laravel-klaviyo-go",
+    "description": "Klaviyo profile and event sync with consent-aware email and SMS subscribe for Laravel for Go: queued sending that follows Klaviyo's rate limits, and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "newsletters",
+        "api-clients"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "rust:github.com/f4llenz/laravel-klaviyo-rust"
+        }
+    ]
+}

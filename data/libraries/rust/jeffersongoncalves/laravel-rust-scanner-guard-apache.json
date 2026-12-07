@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-apache",
+    "name": "laravel-rust-scanner-guard-apache",
+    "description": "Apache denylist sink for laravel-rust-scanner-guard: banned IPs as Require not ip lines, reloaded on change.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard"
+        }
+    ]
+}

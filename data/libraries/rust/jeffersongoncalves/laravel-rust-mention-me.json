@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-mention-me",
+    "name": "laravel-rust-mention-me",
+    "description": "Mention Me referral API client (offers, referrals, rewards, referees) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

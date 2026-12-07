@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy",
+    "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-caddy",
+    "description": "Caddy (and FrankenPHP) denylist sink for Laravel for Go Scanner Guard: writes banned IPs as a client_ip matcher and reloads Caddy.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-scanner-guard"
+        }
+    ]
+}

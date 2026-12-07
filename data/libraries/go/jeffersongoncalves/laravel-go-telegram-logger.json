@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-telegram-logger",
+    "name": "github.com/jeffersongoncalves/laravel-go-telegram-logger",
+    "description": "Send Laravel for Go logs to Telegram: grouping, dedup, rate limits, redaction, per-level chats and topics.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "error-tracking"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "jeffersongoncalves/laravel-discord-logger"
+        }
+    ]
+}

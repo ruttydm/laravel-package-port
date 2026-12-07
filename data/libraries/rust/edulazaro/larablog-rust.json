@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/edulazaro/larablog-rust",
+    "name": "larablog",
+    "description": "Markdown blogs for Laravel for Rust in several languages, where every language has its own URL.",
+    "status": "ported",
+    "capabilities": [
+        "templating",
+        "translations"
+    ]
+}

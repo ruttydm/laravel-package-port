@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-linkedin-ads",
+    "name": "github.com/jeffersongoncalves/laravel-go-linkedin-ads",
+    "description": "LinkedIn Marketing API client for Laravel for Go: campaigns, analytics, creatives and audience counts.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

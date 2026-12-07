@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/virgildotcodes/langfuse-laravel-rust",
+    "name": "langfuse-laravel-rust",
+    "description": "Langfuse LLM observability, scores and prompt management for Laravel for Rust applications.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration",
+        "tracing"
+    ]
+}

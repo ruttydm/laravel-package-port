@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-sso-client",
+    "name": "github.com/jeffersongoncalves/laravel-go-sso-client",
+    "description": "SSO client for Laravel for Go: OAuth2 authorization code + PKCE login, JWKS or signed userinfo token verification and single logout webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "social-login",
+        "authentication"
+    ]
+}

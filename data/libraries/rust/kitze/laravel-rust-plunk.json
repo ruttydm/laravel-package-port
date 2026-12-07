@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-plunk",
+    "name": "laravel-rust-plunk",
+    "description": "Plunk Next HTTP mail transport, transactional client, events, and contacts for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "newsletters"
+    ]
+}

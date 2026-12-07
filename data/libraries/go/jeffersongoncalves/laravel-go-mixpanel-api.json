@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-mixpanel-api",
+    "name": "github.com/jeffersongoncalves/laravel-go-mixpanel-api",
+    "description": "Mixpanel API client for Laravel for Go: track events, set profiles, insights, funnels, retention and raw export.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ]
+}

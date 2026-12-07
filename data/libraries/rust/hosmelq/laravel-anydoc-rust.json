@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hosmelq/laravel-anydoc-rust",
+    "name": "laravel-anydoc",
+    "description": "Convert PDFs, Office files, and more to Markdown from Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "pdf-generation",
+        "templating"
+    ]
+}

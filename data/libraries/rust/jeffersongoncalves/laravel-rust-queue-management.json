@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-queue-management",
+    "name": "laravel-rust-queue-management",
+    "description": "Inspect and manage Laravel for Rust queues from code: pending, failed and batched jobs; retry, forget, flush, delete.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-404to301-rust",
+    "name": "laravel-404to301",
+    "description": "Redirect 404 responses with 301/302 rules from the database and log missing URLs for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "redirects"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-missing-page-redirector"
+        }
+    ]
+}

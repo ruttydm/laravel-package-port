@@ -1,0 +1,22 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/comfycodersbv/laravel-crud-builder-rust",
+    "name": "tranquil-tools-crud-builder",
+    "description": "CRUD scaffolding for Laravel for Rust, built on the tranquil-tools form and table builders.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/comfycodersbv/laravel-form-builder-rust"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/comfycodersbv/laravel-table-builder-rust"
+        }
+    ]
+}

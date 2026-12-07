@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-cloudflare-email",
+    "name": "laravel-rust-cloudflare-email",
+    "description": "Cloudflare Email Sending REST API transport and client for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

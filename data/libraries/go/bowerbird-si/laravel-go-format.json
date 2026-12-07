@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-format",
+    "name": "github.com/bowerbird-si/laravel-go-format",
+    "description": "Go port of illuminate/support: Laravel's Str, Number, Carbon and PHP formatting helpers, byte for byte, for Go and Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "money-and-currency"
+    ]
+}

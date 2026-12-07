@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-subscriptions",
+    "name": "github.com/kitze/laravel-go-subscriptions",
+    "description": "Resilient SaaS subscription entitlements for Laravel for Go: plan tiers, checkout reservations, outage grace periods, customer sync, and atomic quotas.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "feature-flags"
+    ]
+}

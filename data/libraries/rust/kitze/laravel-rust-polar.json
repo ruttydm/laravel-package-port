@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-polar",
+    "name": "laravel-rust-polar",
+    "description": "Polar billing client, Standard Webhooks HMAC-SHA256 verification, cache-backed deduplication, and typed Laravel events for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "webhooks"
+    ]
+}

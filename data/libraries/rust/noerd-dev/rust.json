@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/noerd-dev/rust",
+    "name": "noerd",
+    "description": "Noerd for Laravel for Rust: the screen runtime, tenants and the YAML-driven lists and details behind the noerd Vue frontend.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "multi-tenancy"
+    ]
+}

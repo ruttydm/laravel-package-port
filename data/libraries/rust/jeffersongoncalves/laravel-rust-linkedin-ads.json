@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads",
+    "name": "laravel-rust-linkedin-ads",
+    "description": "LinkedIn Marketing API client for Laravel for Rust: ad accounts, campaigns, analytics, creatives and audience counts.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

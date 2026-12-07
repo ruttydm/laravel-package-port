@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-cloudflare-email",
+    "name": "github.com/kitze/laravel-go-cloudflare-email",
+    "description": "Cloudflare Email Sending REST API client and go.laravel.com/mail transport adapter for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

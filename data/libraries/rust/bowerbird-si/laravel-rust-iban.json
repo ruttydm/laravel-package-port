@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-iban",
+    "name": "laravel-rust-iban",
+    "description": "Rust port of globalcitizen/php-iban: IBAN validation, formatting, parsing, national checksums, and country registry data for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "payments"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-demio",
+    "name": "laravel-rust-demio",
+    "description": "Demio API v1 client for Laravel for Rust: webinar events and dates, registrations and participants.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/brewless/laravel-go",
+    "name": "github.com/brewless/laravel-go",
+    "description": "Brewless for Laravel for Go applications (Go module).",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

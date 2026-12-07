@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-world-rust",
+    "name": "laravel-world",
+    "description": "World countries, states and cities with localized names, lookups and nearest-city search for Laravel for Rust, with optional database seeding.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation"
+    ]
+}

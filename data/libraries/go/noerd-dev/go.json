@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/noerd-dev/go",
+    "name": "github.com/noerd-dev/go",
+    "description": "Noerd for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels",
+        "multi-tenancy"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "rust:github.com/noerd-dev/rust"
+        }
+    ]
+}

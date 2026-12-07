@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-user",
+    "name": "laravel-rust-user",
+    "description": "Ready-made User model for Laravel for Rust: users table, session login, active-only provider and cached count.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

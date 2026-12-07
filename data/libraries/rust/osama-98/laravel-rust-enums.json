@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/osama-98/laravel-rust-enums",
+    "name": "laravel-rust-enums",
+    "description": "Translated labels and helpers for Rust enums in Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "enums-and-states",
+        "translations"
+    ]
+}

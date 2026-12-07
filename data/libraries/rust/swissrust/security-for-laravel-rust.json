@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/security-for-laravel-rust",
+    "name": "security-for-laravel-rust",
+    "description": "A security check for Laravel for Rust applications: known vulnerabilities in crates and npm packages, unsafe settings, and what your site exposes.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

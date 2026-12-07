@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-github-client",
+    "name": "laravel-rust-github-client",
+    "description": "Small GitHub client for Laravel for Rust: tri-state repo probe, branches, version branches, manifests and rate limits.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

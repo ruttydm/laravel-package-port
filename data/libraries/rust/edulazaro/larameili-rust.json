@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/edulazaro/larameili-rust",
+    "name": "larameili",
+    "description": "Larameili for Laravel for Rust: Eloquent-style models for Meilisearch, where the index is the primary store.",
+    "status": "ported",
+    "capabilities": [
+        "full-text-search"
+    ]
+}

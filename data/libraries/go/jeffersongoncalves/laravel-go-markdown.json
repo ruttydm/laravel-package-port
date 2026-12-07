@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-markdown",
+    "name": "github.com/jeffersongoncalves/laravel-go-markdown",
+    "description": "GitHub-flavoured Markdown for Laravel for Go (goldmark): raw HTML escaped, stripped or allowed, unsafe links blanked, heading permalinks.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-markdown"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-format",
+    "name": "laravel-rust-format",
+    "description": "Rust port of illuminate/support: Laravel's Str, Number and Carbon formatting, byte for byte, as Rust functions and MiniJinja filters.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "money-and-currency"
+    ]
+}

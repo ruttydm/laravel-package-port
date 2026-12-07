@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-tolt",
+    "name": "laravel-rust-tolt",
+    "description": "Tolt affiliate API client (partners, links, commissions, transactions) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

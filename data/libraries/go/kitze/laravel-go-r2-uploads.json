@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-r2-uploads",
+    "name": "github.com/kitze/laravel-go-r2-uploads",
+    "description": "Pure-Go Cloudflare R2 and S3 AWS SigV4 presigned direct uploads, verified HEAD checks, and HTTP Range private streaming proxy for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "file-storage"
+    ]
+}

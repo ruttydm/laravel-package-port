@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-sponsors",
+    "name": "laravel-rust-sponsors",
+    "description": "Reusable sponsorship slot engine with atomic FIFO spotlight queue, lifetime locks, daily-shuffled grid slots, Polar activation, and remote sponsor feeds for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bosunski/laravel-workers-adapter",
+    "name": "laravel-workers",
+    "description": "Run Laravel for Rust applications on Cloudflare Workers.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

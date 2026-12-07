@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-topic-normalizer",
+    "name": "github.com/jeffersongoncalves/laravel-go-topic-normalizer",
+    "description": "Normalize free-form tags into unique, GitHub-style slugs in Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "tags",
+        "slugs"
+    ]
+}

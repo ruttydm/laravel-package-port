@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/durable-workflow/sdk-rust/tree/main/integrations/laravel",
+    "name": "durable-workflow-laravel",
+    "description": "Laravel for Rust integration for the Durable Workflow Rust SDK.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

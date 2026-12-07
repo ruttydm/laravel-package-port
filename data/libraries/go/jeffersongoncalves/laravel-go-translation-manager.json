@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-translation-manager",
+    "name": "github.com/jeffersongoncalves/laravel-go-translation-manager",
+    "description": "Database translation overrides on top of JSON lang files for Laravel for Go: scan, edit, export.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/flat-duck/sword",
+    "name": "rust-avel-sword",
+    "description": ".",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/dubovkar/laravel-go-bridge",
+    "name": "github.com/dubovkar/laravel-go-bridge",
+    "description": "Run Laravel PHP and Laravel for Go side by side with shared sessions and cookies, migrating endpoint by endpoint.",
+    "status": "in-progress",
+    "capabilities": [
+        "application-architecture"
+    ]
+}

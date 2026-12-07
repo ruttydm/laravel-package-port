@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/depfloy/queue-rust",
+    "name": "depfloy-queue",
+    "description": "Laravel for Rust queue depth and job outcomes for the Depfloy queue manager.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "application-monitoring"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/cole-robertson/litebucket/tree/main/laravel-rust-pkg/laravel-litebucket",
+    "name": "laravel-litebucket",
+    "description": "LiteBucket integration for Laravel for Rust: durable SQLite on S3, R2 or Laravel Cloud Object Storage.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers",
+        "file-storage"
+    ]
+}

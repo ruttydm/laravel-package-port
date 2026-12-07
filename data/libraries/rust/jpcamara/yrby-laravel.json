@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jpcamara/yrby-laravel",
+    "name": "yrby-laravel",
+    "description": "Yrby's collaborative documents for Laravel for Rust (beta).",
+    "status": "ported",
+    "capabilities": [
+        "websockets",
+        "reactive-components"
+    ]
+}

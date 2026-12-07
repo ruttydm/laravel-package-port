@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-plunk",
+    "name": "github.com/kitze/laravel-go-plunk",
+    "description": "Plunk Next HTTP mail transport, transactional email client (/v1/send), event tracking (/v1/track), and contacts API for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "newsletters"
+    ]
+}

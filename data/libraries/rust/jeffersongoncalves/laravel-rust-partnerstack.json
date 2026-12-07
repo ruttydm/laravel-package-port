@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-partnerstack",
+    "name": "laravel-rust-partnerstack",
+    "description": "PartnerStack v2 API client (partnerships, customers, transactions, deals, leads) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

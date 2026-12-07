@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-ai-credits",
+    "name": "github.com/kitze/laravel-go-ai-credits",
+    "description": "Atomic AI credit ledger for Laravel for Go: double-spend-proof balance holds, partial settlement, idempotent grants/clawbacks, and metering outbox.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "llm-integration"
+    ]
+}

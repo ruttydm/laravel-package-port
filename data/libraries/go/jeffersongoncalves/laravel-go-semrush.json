@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-semrush",
+    "name": "github.com/jeffersongoncalves/laravel-go-semrush",
+    "description": "Semrush Analytics API client for Laravel for Go: domain, keyword and backlink reports parsed into rows.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "api-clients"
+    ]
+}

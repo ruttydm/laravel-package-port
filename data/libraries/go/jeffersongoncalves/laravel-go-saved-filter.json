@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-saved-filter",
+    "name": "github.com/jeffersongoncalves/laravel-go-saved-filter",
+    "description": "Saved table views for Laravel for Go: filters, sort, columns, page size and grouping per owner and tenant.",
+    "status": "ported",
+    "capabilities": [
+        "filtering-and-sorting"
+    ]
+}

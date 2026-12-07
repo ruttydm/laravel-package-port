@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/baspa/laravel-timezones-rs",
+    "name": "laravel-timezones",
+    "description": "Timezone dropdowns for Laravel for Rust: DST-aware timezone lists grouped by continent, a <select> view, and validation rules.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "validation"
+    ]
+}

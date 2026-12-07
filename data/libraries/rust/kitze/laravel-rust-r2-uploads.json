@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-r2-uploads",
+    "name": "laravel-rust-r2-uploads",
+    "description": "Pure-Rust Cloudflare R2 / S3 AWS SigV4 presigned direct uploads, verified HEAD confirmation, private bucket isolation, and durable purge ledger for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads",
+        "file-storage"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/benchmark-for-laravel-rust",
+    "name": "benchmark-for-laravel-rust",
+    "description": "Benchmarks and load tests for Laravel for Rust applications: measure routes and code, compare against a saved baseline, and let AI agents optimize with numbers.",
+    "status": "ported",
+    "capabilities": [
+        "testing",
+        "tracing"
+    ]
+}

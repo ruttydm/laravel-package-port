@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/toneflix/laravel-social-interactions-go",
+    "name": "github.com/toneflix/laravel-social-interactions-go",
+    "description": "Laravel for Go port of toneflix/laravel-social-interactions.",
+    "status": "ported",
+    "capabilities": [
+        "trends"
+    ]
+}

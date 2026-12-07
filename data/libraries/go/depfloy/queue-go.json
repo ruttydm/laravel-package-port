@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/depfloy/queue-go",
+    "name": "github.com/depfloy/queue-go",
+    "description": "Laravel for Go queue depth and job outcomes for the Depfloy queue manager.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "application-monitoring"
+    ]
+}

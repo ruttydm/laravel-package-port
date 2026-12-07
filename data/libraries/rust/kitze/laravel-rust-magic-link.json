@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-magic-link",
+    "name": "laravel-rust-magic-link",
+    "description": "Hashed single-use magic-link authentication with eligibility guards and rate limiting for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

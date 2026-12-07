@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-dub",
+    "name": "laravel-rust-dub",
+    "description": "Dub.co API client for Laravel for Rust: short links (create, list, info, update, delete, bulk) and click analytics by country and device.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "api-clients"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-whatsapp-rust",
+    "name": "laravel-whatsapp",
+    "description": "WhatsApp Business Cloud API notification channel for Laravel for Rust, with a framework-independent client.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications"
+    ]
+}

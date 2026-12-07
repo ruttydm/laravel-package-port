@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-mention-me",
+    "name": "github.com/jeffersongoncalves/laravel-go-mention-me",
+    "description": "Mention Me referral API client for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

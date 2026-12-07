@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-webhook-signatures",
+    "name": "github.com/jeffersongoncalves/laravel-go-webhook-signatures",
+    "description": "Webhook signature verification for Laravel for Go: GitHub, Mailgun, Postmark, Resend, SendGrid and AWS SNS.",
+    "status": "ported",
+    "capabilities": [
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-webhook-client"
+        }
+    ]
+}

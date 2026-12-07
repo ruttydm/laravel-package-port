@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/phattarachai/baht-text-rust",
+    "name": "baht-text-laravel-rust",
+    "description": "Thai baht amounts in words for Laravel for Rust, as Excel's BAHTTEXT writes them.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ]
+}

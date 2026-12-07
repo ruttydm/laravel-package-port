@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ricardoaugustotulio/laravel-rust-blade",
+    "name": "laravel-rust-blade",
+    "description": "Render existing Laravel Blade (.blade.php) templates in Laravel for Rust. Template-syntax compatibility, no PHP execution.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

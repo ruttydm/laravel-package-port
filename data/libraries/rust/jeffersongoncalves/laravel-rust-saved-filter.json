@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-saved-filter",
+    "name": "laravel-rust-saved-filter",
+    "description": "Saved table views (filters, sort, search, columns) per user, tenant and table for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "filtering-and-sorting"
+    ]
+}

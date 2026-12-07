@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-autentique",
+    "name": "github.com/jeffersongoncalves/laravel-go-autentique",
+    "description": "Autentique (Brazilian e-signature) GraphQL client for Laravel for Go: documents, signers, folders and signed webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

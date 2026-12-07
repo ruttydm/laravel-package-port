@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-cache",
+    "name": "oxblade-cache",
+    "description": "Rust port of ryangjchandler/blade-cache-directive: cache chunks of a Blade template with @cache and @endcache in oxblade and Laravel for Rust's cache store.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating",
+        "response-caching"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

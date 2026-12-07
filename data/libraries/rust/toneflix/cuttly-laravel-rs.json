@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/toneflix/cuttly-laravel-rs",
+    "name": "cuttly-laravel",
+    "description": "A Laravel for Rust API wrapper for Cutt.ly API.",
+    "status": "ported",
+    "capabilities": [
+        "redirects",
+        "api-clients"
+    ]
+}

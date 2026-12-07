@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade",
+    "name": "oxblade",
+    "description": "Laravel Blade templates for Rust. Renders the same HTML as Laravel, checked byte for byte against PHP on 980 cases.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-iletimerkezi-rust",
+    "name": "laravel-iletimerkezi",
+    "description": "İleti Merkezi SMS notification channel for Laravel for Rust, with a framework-independent JSON API client.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

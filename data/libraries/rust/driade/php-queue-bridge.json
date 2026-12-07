@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/driade/php-queue-bridge",
+    "name": "php-queue-bridge",
+    "description": "Run Laravel PHP queue jobs with Rust workers.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

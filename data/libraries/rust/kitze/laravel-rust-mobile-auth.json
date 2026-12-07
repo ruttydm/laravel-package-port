@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-mobile-auth",
+    "name": "laravel-rust-mobile-auth",
+    "description": "PKCE S256 authorization code exchange and hashed opaque bearer sessions for native Swift/Kotlin apps on Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "api-tokens"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-trpc",
+    "name": "github.com/kitze/laravel-go-trpc",
+    "description": "Pure-Go tRPC v11 server with HTTP Batch, unstable_httpBatchStreamLink (application/jsonl), and SuperJSON codec verified against @trpc/client v11 for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis",
+        "javascript-integration"
+    ]
+}

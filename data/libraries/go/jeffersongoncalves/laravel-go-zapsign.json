@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-zapsign",
+    "name": "github.com/jeffersongoncalves/laravel-go-zapsign",
+    "description": "ZapSign (Brazilian e-signature) REST client for Laravel for Go: documents, templates, signers, batch signing and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

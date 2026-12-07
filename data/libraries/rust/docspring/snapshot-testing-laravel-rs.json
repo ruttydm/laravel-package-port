@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/docspring/snapshot-testing-laravel-rs",
+    "name": "snapshot-testing-laravel",
+    "description": "Snapshot testing for Laravel for Rust apps: browser screenshots plus HTML, JSON and text snapshots, with optional VisualCI review.",
+    "status": "ported",
+    "capabilities": [
+        "testing",
+        "browser-testing",
+        "screenshots"
+    ]
+}

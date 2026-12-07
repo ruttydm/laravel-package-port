@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-trustpilot",
+    "name": "github.com/jeffersongoncalves/laravel-go-trustpilot",
+    "description": "Trustpilot REST API client for Laravel for Go: business units, reviews, replies, invitations and tags.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

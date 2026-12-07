@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-report-url",
+    "name": "laravel-rust-report-url",
+    "description": "Expiring, signed download links for generated reports in Laravel for Rust (owner-only access, daily prune).",
+    "status": "ported",
+    "capabilities": [
+        "file-storage"
+    ]
+}

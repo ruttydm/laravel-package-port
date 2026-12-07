@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-created-by",
+    "name": "github.com/jeffersongoncalves/laravel-go-created-by",
+    "description": "Stamp created_by, updated_by, deleted_by and restored_by from the context's user in Laravel for Go model hooks.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ]
+}

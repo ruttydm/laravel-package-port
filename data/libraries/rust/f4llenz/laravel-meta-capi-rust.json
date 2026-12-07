@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/f4llenz/laravel-meta-capi-rust",
+    "name": "laravel-meta-capi-rust",
+    "description": "Meta Conversions API for Laravel for Rust: server events, PII hashing, fbp/fbc capture and queued delivery.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ]
+}

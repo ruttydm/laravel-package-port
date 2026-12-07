@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-short-url",
+    "name": "laravel-rust-short-url",
+    "description": "Short URLs for Laravel for Rust: random or custom keys, expiry, visit limits, single-use links, UTM tagging, privacy-friendly visit tracking.",
+    "status": "ported",
+    "capabilities": [
+        "redirects"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "ashallendesign/short-url"
+        }
+    ]
+}
