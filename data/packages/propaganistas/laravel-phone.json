@@ -13,15 +13,19 @@
             "alternatives": [
                 {
                     "name": "github.com/nyaruka/phonenumbers/v2",
-                    "url": "https://github.com/nyaruka/phonenumbers"
+                    "url": "https://github.com/nyaruka/phonenumbers",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/orhan17/laravel-phone-go",
-                    "url": "https://github.com/orhan17/laravel-phone-go"
+                    "url": "https://github.com/orhan17/laravel-phone-go",
+                    "relation": "port"
                 },
                 {
                     "name": "github.com/bowerbird-si/laravel-go-phone",
-                    "url": "https://github.com/bowerbird-si/laravel-go-phone"
+                    "url": "https://github.com/bowerbird-si/laravel-go-phone",
+                    "relation": "port"
                 }
             ]
         },
@@ -32,7 +36,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-phone",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-phone"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-phone",
+                    "relation": "port"
                 }
             ]
         }

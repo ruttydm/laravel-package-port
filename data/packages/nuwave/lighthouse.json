@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
-                    "url": "https://github.com/99designs/gqlgen"
+                    "url": "https://github.com/99designs/gqlgen",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

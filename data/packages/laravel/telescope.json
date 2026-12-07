@@ -17,7 +17,8 @@
             "alternatives": [
                 {
                     "name": "laravel-telescope",
-                    "url": "https://github.com/rivervo/laravel-telescope"
+                    "url": "https://github.com/rivervo/laravel-telescope",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-studio",

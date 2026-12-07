@@ -12,11 +12,15 @@
             "alternatives": [
                 {
                     "name": "github.com/firebase/genkit/go",
-                    "url": "https://github.com/genkit-ai/genkit"
+                    "url": "https://github.com/genkit-ai/genkit",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/tmc/langchaingo",
-                    "url": "https://github.com/tmc/langchaingo"
+                    "url": "https://github.com/tmc/langchaingo",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-ai-gateway",
@@ -34,11 +38,15 @@
                 },
                 {
                     "name": "rig-core",
-                    "url": "https://github.com/0xPlaygrounds/rig"
+                    "url": "https://github.com/0xPlaygrounds/rig",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "genai",
-                    "url": "https://github.com/jeremychone/rust-genai"
+                    "url": "https://github.com/jeremychone/rust-genai",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-rust-ai-gateway",

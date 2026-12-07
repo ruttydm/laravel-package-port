@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/oschwald/geoip2-golang/v2",
-                    "url": "https://github.com/oschwald/geoip2-golang"
+                    "url": "https://github.com/oschwald/geoip2-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/geoip",

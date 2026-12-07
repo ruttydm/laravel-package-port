@@ -20,7 +20,8 @@
                 {
                     "name": "inertia-laravel-rust",
                     "url": "https://github.com/inertiajs/inertia-laravel-rust",
-                    "official": true
+                    "official": true,
+                    "relation": "port"
                 }
             ]
         }

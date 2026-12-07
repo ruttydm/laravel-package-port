@@ -13,11 +13,14 @@
             "alternatives": [
                 {
                     "name": "github.com/boombuler/barcode",
-                    "url": "https://github.com/boombuler/barcode"
+                    "url": "https://github.com/boombuler/barcode",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/bowerbird-si/laravel-go-barcode",
-                    "url": "https://github.com/bowerbird-si/laravel-go-barcode"
+                    "url": "https://github.com/bowerbird-si/laravel-go-barcode",
+                    "relation": "port"
                 }
             ]
         },
@@ -29,7 +32,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-barcode",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-barcode"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-barcode",
+                    "relation": "port"
                 }
             ]
         }

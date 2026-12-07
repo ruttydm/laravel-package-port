@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/casbin/casbin/v3",
-                    "url": "https://github.com/apache/casbin"
+                    "url": "https://github.com/apache/casbin",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/Vitorpignataro/laravel-go-permission",
@@ -34,7 +36,8 @@
             "alternatives": [
                 {
                     "name": "laravel-permission",
-                    "url": "https://github.com/rivervo/laravel-permission"
+                    "url": "https://github.com/rivervo/laravel-permission",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-permission-role-rust",

@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/plutov/paypal/v4",
-                    "url": "https://github.com/plutov/paypal"
+                    "url": "https://github.com/plutov/paypal",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

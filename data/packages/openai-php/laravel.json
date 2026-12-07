@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/openai/openai-go/v4",
-                    "url": "https://github.com/openai/openai-go"
+                    "url": "https://github.com/openai/openai-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -25,7 +27,9 @@
             "alternatives": [
                 {
                     "name": "async-openai",
-                    "url": "https://github.com/64bit/async-openai"
+                    "url": "https://github.com/64bit/async-openai",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-ai",

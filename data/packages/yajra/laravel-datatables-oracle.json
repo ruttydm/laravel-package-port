@@ -21,7 +21,8 @@
             "alternatives": [
                 {
                     "name": "laravel-datatables",
-                    "url": "https://github.com/rivervo/laravel-datatables"
+                    "url": "https://github.com/rivervo/laravel-datatables",
+                    "relation": "port"
                 }
             ]
         }

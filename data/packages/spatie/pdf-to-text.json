@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/ledongthuc/pdf",
-                    "url": "https://github.com/ledongthuc/pdf"
+                    "url": "https://github.com/ledongthuc/pdf",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

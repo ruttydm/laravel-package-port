@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/gocolly/colly/v2",
-                    "url": "https://github.com/gocolly/colly"
+                    "url": "https://github.com/gocolly/colly",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

@@ -26,7 +26,8 @@
             "alternatives": [
                 {
                     "name": "laravel-webhook-client",
-                    "url": "https://github.com/rivervo/laravel-webhook-client"
+                    "url": "https://github.com/rivervo/laravel-webhook-client",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-webhook-signatures",

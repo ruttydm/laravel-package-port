@@ -21,7 +21,9 @@
                 },
                 {
                     "name": "github.com/casbin/casbin/v3",
-                    "url": "https://github.com/apache/casbin"
+                    "url": "https://github.com/apache/casbin",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

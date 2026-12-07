@@ -11,7 +11,9 @@
             "alternatives": [
                 {
                     "name": "github.com/godror/godror",
-                    "url": "https://github.com/godror/godror"
+                    "url": "https://github.com/godror/godror",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

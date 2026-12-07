@@ -11,7 +11,9 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

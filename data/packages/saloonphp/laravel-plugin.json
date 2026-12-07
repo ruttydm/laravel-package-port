@@ -11,7 +11,9 @@
             "alternatives": [
                 {
                     "name": "github.com/go-resty/resty/v2",
-                    "url": "https://github.com/go-resty/resty"
+                    "url": "https://github.com/go-resty/resty",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -25,7 +27,9 @@
                 },
                 {
                     "name": "reqwest-middleware",
-                    "url": "https://github.com/TrueLayer/reqwest-middleware"
+                    "url": "https://github.com/TrueLayer/reqwest-middleware",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

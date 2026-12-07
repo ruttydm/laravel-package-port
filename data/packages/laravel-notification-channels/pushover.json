@@ -15,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "pushover-rs",
-                    "url": "https://github.com/Emka877/pushover-rs"
+                    "url": "https://github.com/Emka877/pushover-rs",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

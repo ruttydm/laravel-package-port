@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/golang-jwt/jwt",
-                    "url": "https://github.com/golang-jwt/jwt"
+                    "url": "https://github.com/golang-jwt/jwt",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

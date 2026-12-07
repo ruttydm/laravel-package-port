@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
-                    "url": "https://github.com/sendgrid/sendgrid-go"
+                    "url": "https://github.com/sendgrid/sendgrid-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-sendgrid",

@@ -29,7 +29,8 @@
                 },
                 {
                     "name": "laravel-rust-hashids",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-hashids"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-hashids",
+                    "relation": "port"
                 }
             ]
         }

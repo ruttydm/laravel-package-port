@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/go-webauthn/webauthn",
-                    "url": "https://github.com/go-webauthn/webauthn"
+                    "url": "https://github.com/go-webauthn/webauthn",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

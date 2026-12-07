@@ -14,7 +14,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-kafka",
-                    "url": "https://github.com/q133ss/laravel-rust-kafka"
+                    "url": "https://github.com/q133ss/laravel-rust-kafka",
+                    "relation": "port"
                 }
             ]
         },

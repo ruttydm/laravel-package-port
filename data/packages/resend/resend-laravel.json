@@ -11,7 +11,9 @@
             "alternatives": [
                 {
                     "name": "github.com/resend/resend-go/v4",
-                    "url": "https://github.com/resend/resend-go"
+                    "url": "https://github.com/resend/resend-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-resend",

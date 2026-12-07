@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/codingsince1985/geo-golang",
-                    "url": "https://github.com/codingsince1985/geo-golang"
+                    "url": "https://github.com/codingsince1985/geo-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

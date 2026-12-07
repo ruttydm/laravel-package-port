@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-medialibrary",
-                    "url": "https://github.com/rivervo/laravel-medialibrary"
+                    "url": "https://github.com/rivervo/laravel-medialibrary",
+                    "relation": "port"
                 }
             ]
         }

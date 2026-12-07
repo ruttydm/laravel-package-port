@@ -26,7 +26,8 @@
             "alternatives": [
                 {
                     "name": "laravel-activitylog",
-                    "url": "https://github.com/rivervo/laravel-activitylog"
+                    "url": "https://github.com/rivervo/laravel-activitylog",
+                    "relation": "port"
                 }
             ]
         }

@@ -12,7 +12,9 @@
             "alternatives": [
                 {
                     "name": "google.golang.org/api/sheets/v4",
-                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/sheets/v4"
+                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/sheets/v4",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -22,11 +24,15 @@
             "alternatives": [
                 {
                     "name": "google-sheets4",
-                    "url": "https://github.com/Byron/google-apis-rs/tree/main/gen/sheets4"
+                    "url": "https://github.com/Byron/google-apis-rs/tree/main/gen/sheets4",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "sheets",
-                    "url": "https://github.com/oxidecomputer/third-party-api-clients/tree/main/google/sheets"
+                    "url": "https://github.com/oxidecomputer/third-party-api-clients/tree/main/google/sheets",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

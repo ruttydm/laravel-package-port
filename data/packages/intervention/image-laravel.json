@@ -12,11 +12,15 @@
             "alternatives": [
                 {
                     "name": "github.com/davidbyttow/govips/v2",
-                    "url": "https://github.com/davidbyttow/govips"
+                    "url": "https://github.com/davidbyttow/govips",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/h2non/bimg",
-                    "url": "https://github.com/h2non/bimg"
+                    "url": "https://github.com/h2non/bimg",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -31,7 +35,8 @@
                 },
                 {
                     "name": "laravel-rust-image",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-image"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-image",
+                    "relation": "port"
                 }
             ]
         }

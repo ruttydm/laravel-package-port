@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/alexliesenfeld/health",
-                    "url": "https://github.com/alexliesenfeld/health"
+                    "url": "https://github.com/alexliesenfeld/health",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -26,7 +28,8 @@
             "alternatives": [
                 {
                     "name": "laravel-health",
-                    "url": "https://github.com/rivervo/laravel-health"
+                    "url": "https://github.com/rivervo/laravel-health",
+                    "relation": "port"
                 }
             ]
         }

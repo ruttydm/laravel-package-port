@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/temoto/robotstxt",
-                    "url": "https://github.com/temoto/robotstxt"
+                    "url": "https://github.com/temoto/robotstxt",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

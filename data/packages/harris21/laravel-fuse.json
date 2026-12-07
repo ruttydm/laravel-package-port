@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/sony/gobreaker/v2",
-                    "url": "https://github.com/sony/gobreaker"
+                    "url": "https://github.com/sony/gobreaker",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -27,7 +29,9 @@
             "alternatives": [
                 {
                     "name": "recloser",
-                    "url": "https://github.com/lerouxrgd/recloser"
+                    "url": "https://github.com/lerouxrgd/recloser",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

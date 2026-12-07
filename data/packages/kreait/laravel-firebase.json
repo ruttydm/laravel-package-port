@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "firebase.google.com/go/v4",
-                    "url": "https://github.com/firebase/firebase-admin-go"
+                    "url": "https://github.com/firebase/firebase-admin-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -25,7 +27,8 @@
             "alternatives": [
                 {
                     "name": "laravel-firebase",
-                    "url": "https://github.com/rivervo/laravel-firebase"
+                    "url": "https://github.com/rivervo/laravel-firebase",
+                    "relation": "port"
                 }
             ]
         }

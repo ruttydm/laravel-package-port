@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/nicksnyder/go-i18n",
-                    "url": "https://github.com/nicksnyder/go-i18n"
+                    "url": "https://github.com/nicksnyder/go-i18n",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

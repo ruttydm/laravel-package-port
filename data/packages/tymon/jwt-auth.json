@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/golang-jwt/jwt",
-                    "url": "https://github.com/golang-jwt/jwt"
+                    "url": "https://github.com/golang-jwt/jwt",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -24,7 +26,8 @@
             "alternatives": [
                 {
                     "name": "jwt-laravel-rust",
-                    "url": "https://github.com/yusufalper/jwt-laravel-rust"
+                    "url": "https://github.com/yusufalper/jwt-laravel-rust",
+                    "relation": "port"
                 }
             ]
         }

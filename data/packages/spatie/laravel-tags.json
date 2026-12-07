@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-tags",
-                    "url": "https://github.com/rivervo/laravel-tags"
+                    "url": "https://github.com/rivervo/laravel-tags",
+                    "relation": "port"
                 }
             ]
         }

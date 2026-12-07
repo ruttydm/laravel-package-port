@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/rickar/cal/v2",
-                    "url": "https://github.com/rickar/cal"
+                    "url": "https://github.com/rickar/cal",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/holidays",

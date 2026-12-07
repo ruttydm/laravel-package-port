@@ -36,7 +36,8 @@
                 },
                 {
                     "name": "laravel-tenancy",
-                    "url": "https://github.com/rivervo/laravel-tenancy"
+                    "url": "https://github.com/rivervo/laravel-tenancy",
+                    "relation": "port"
                 },
                 {
                     "name": "tenancy-laravel-rust",

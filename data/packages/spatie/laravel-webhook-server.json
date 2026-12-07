@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-webhook-server",
-                    "url": "https://github.com/rivervo/laravel-webhook-server"
+                    "url": "https://github.com/rivervo/laravel-webhook-server",
+                    "relation": "port"
                 }
             ]
         }

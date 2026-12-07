@@ -19,11 +19,13 @@
             "alternatives": [
                 {
                     "name": "laravel-socialite-providers",
-                    "url": "https://github.com/rivervo/laravel-socialite-providers"
+                    "url": "https://github.com/rivervo/laravel-socialite-providers",
+                    "relation": "plugin"
                 },
                 {
                     "name": "laravel-socialite",
-                    "url": "https://github.com/aproxtimedev/laravel-socialite-rust"
+                    "url": "https://github.com/aproxtimedev/laravel-socialite-rust",
+                    "relation": "port"
                 }
             ]
         }

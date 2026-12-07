@@ -14,7 +14,8 @@
             "alternatives": [
                 {
                     "name": "laravel-adjacency-list",
-                    "url": "https://github.com/jfatr/laravel-adjacency-list-rs"
+                    "url": "https://github.com/jfatr/laravel-adjacency-list-rs",
+                    "relation": "port"
                 }
             ]
         }

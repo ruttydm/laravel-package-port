@@ -12,7 +12,9 @@
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",
-                    "url": "https://github.com/qax-os/excelize"
+                    "url": "https://github.com/qax-os/excelize",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",

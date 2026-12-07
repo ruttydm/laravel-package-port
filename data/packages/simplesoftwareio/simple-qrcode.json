@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
-                    "url": "https://github.com/yeqown/go-qrcode"
+                    "url": "https://github.com/yeqown/go-qrcode",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
@@ -37,7 +39,8 @@
                 },
                 {
                     "name": "laravel-rust-qrcode",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-qrcode"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-qrcode",
+                    "relation": "port"
                 }
             ]
         }

@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-honeypot",
-                    "url": "https://github.com/rivervo/laravel-honeypot"
+                    "url": "https://github.com/rivervo/laravel-honeypot",
+                    "relation": "port"
                 }
             ]
         }

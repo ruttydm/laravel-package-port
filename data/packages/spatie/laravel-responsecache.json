@@ -26,7 +26,8 @@
             "alternatives": [
                 {
                     "name": "laravel-responsecache",
-                    "url": "https://github.com/rivervo/laravel-responsecache"
+                    "url": "https://github.com/rivervo/laravel-responsecache",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-page-cache",

@@ -17,7 +17,9 @@
                 },
                 {
                     "name": "github.com/mojocn/base64Captcha",
-                    "url": "https://github.com/mojocn/base64Captcha"
+                    "url": "https://github.com/mojocn/base64Captcha",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -29,7 +31,9 @@
             "alternatives": [
                 {
                     "name": "captcha",
-                    "url": "https://github.com/daniel-e/captcha"
+                    "url": "https://github.com/daniel-e/captcha",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-captcha",

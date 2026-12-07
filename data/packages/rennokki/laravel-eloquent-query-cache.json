@@ -19,7 +19,8 @@
             "alternatives": [
                 {
                     "name": "laravel-query-cache",
-                    "url": "https://github.com/jfatr/laravel-query-cache-rs"
+                    "url": "https://github.com/jfatr/laravel-query-cache-rs",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-cache-query",

@@ -21,7 +21,8 @@
             "alternatives": [
                 {
                     "name": "laravel-socialite-providers",
-                    "url": "https://github.com/rivervo/laravel-socialite-providers"
+                    "url": "https://github.com/rivervo/laravel-socialite-providers",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-socialite",

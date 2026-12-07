@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-schedule-monitor",
-                    "url": "https://github.com/rivervo/laravel-schedule-monitor"
+                    "url": "https://github.com/rivervo/laravel-schedule-monitor",
+                    "relation": "port"
                 }
             ]
         }

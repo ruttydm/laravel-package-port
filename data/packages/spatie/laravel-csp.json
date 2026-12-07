@@ -30,7 +30,8 @@
       "alternatives": [
         {
           "name": "laravel-csp",
-          "url": "https://github.com/rivervo/laravel-csp"
+          "url": "https://github.com/rivervo/laravel-csp",
+          "relation": "port"
         },
         {
           "name": "laravel-rust-security-headers",

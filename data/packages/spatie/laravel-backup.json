@@ -19,7 +19,8 @@
             "alternatives": [
                 {
                     "name": "laravel-backup",
-                    "url": "https://github.com/rivervo/laravel-backup"
+                    "url": "https://github.com/rivervo/laravel-backup",
+                    "relation": "port"
                 }
             ]
         }

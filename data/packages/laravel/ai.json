@@ -12,15 +12,21 @@
             "alternatives": [
                 {
                     "name": "github.com/firebase/genkit/go",
-                    "url": "https://github.com/genkit-ai/genkit"
+                    "url": "https://github.com/genkit-ai/genkit",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/tmc/langchaingo",
-                    "url": "https://github.com/tmc/langchaingo"
+                    "url": "https://github.com/tmc/langchaingo",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/cloudwego/eino",
-                    "url": "https://github.com/cloudwego/eino"
+                    "url": "https://github.com/cloudwego/eino",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -31,15 +37,18 @@
             "alternatives": [
                 {
                     "name": "laravel-ai-rs",
-                    "url": "https://github.com/carrot-on-the-horse/laravel-ai-rs"
+                    "url": "https://github.com/carrot-on-the-horse/laravel-ai-rs",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-ai-sdk",
-                    "url": "https://github.com/gianargamosa/laravel-ai-sdk"
+                    "url": "https://github.com/gianargamosa/laravel-ai-sdk",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-ai-rust",
-                    "url": "https://github.com/leonhausdorf/laravel-ai-rust"
+                    "url": "https://github.com/leonhausdorf/laravel-ai-rust",
+                    "relation": "port"
                 }
             ]
         }

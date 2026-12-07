@@ -11,7 +11,9 @@
             "alternatives": [
                 {
                     "name": "github.com/swaggo/swag",
-                    "url": "https://github.com/swaggo/swag"
+                    "url": "https://github.com/swaggo/swag",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

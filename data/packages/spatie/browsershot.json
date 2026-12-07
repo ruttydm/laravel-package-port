@@ -14,11 +14,15 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/go-rod/rod",
-                    "url": "https://github.com/go-rod/rod"
+                    "url": "https://github.com/go-rod/rod",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

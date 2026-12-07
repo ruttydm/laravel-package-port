@@ -12,7 +12,9 @@
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
-                    "url": "https://github.com/ua-parser/uap-go"
+                    "url": "https://github.com/ua-parser/uap-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",

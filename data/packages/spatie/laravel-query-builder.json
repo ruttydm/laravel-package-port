@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-query-builder",
-                    "url": "https://github.com/rivervo/laravel-query-builder"
+                    "url": "https://github.com/rivervo/laravel-query-builder",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-query-builder",

@@ -20,7 +20,8 @@
             "alternatives": [
                 {
                     "name": "laravel-translatable",
-                    "url": "https://github.com/rivervo/laravel-translatable"
+                    "url": "https://github.com/rivervo/laravel-translatable",
+                    "relation": "port"
                 }
             ]
         }

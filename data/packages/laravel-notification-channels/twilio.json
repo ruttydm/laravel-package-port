@@ -13,7 +13,9 @@
             "alternatives": [
                 {
                     "name": "github.com/twilio/twilio-go",
-                    "url": "https://github.com/twilio/twilio-go"
+                    "url": "https://github.com/twilio/twilio-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

@@ -17,7 +17,9 @@
                 },
                 {
                     "name": "github.com/go-telegram/bot",
-                    "url": "https://github.com/go-telegram/bot"
+                    "url": "https://github.com/go-telegram/bot",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -29,7 +31,8 @@
             "alternatives": [
                 {
                     "name": "laravel-notification-channels",
-                    "url": "https://github.com/rivervo/laravel-notification-channels"
+                    "url": "https://github.com/rivervo/laravel-notification-channels",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-telegram-channel",

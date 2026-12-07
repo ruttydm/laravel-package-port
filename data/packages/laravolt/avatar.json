@@ -13,7 +13,8 @@
             "alternatives": [
                 {
                     "name": "github.com/bowerbird-si/laravel-go-avatar",
-                    "url": "https://github.com/bowerbird-si/laravel-go-avatar"
+                    "url": "https://github.com/bowerbird-si/laravel-go-avatar",
+                    "relation": "port"
                 }
             ]
         },
@@ -25,7 +26,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-avatar",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-avatar"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-avatar",
+                    "relation": "port"
                 }
             ]
         }

@@ -15,7 +15,8 @@
             "alternatives": [
                 {
                     "name": "laravel-data",
-                    "url": "https://github.com/rivervo/laravel-data"
+                    "url": "https://github.com/rivervo/laravel-data",
+                    "relation": "port"
                 }
             ]
         }
