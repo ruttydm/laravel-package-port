@@ -63,13 +63,12 @@ class Library
     }
 
     /**
-     * How popular it is, by GitHub stars. Crates.io downloads are left out because they count
-     * every crate that depends on it: a crate the framework depends on gets a download for each
-     * new app and CI build. The Go module proxy publishes no download counts at all.
+     * How popular it is: GitHub stars, plus one per 100 crates.io downloads in the last 90 days
+     * for Rust. The Go module proxy publishes no download counts, so Go ranks by stars alone.
      */
     public function popularity(): int
     {
-        return (int) ($this->stats['stars'] ?? 0);
+        return (int) ($this->stats['stars'] ?? 0) + intdiv((int) ($this->stats['downloads']['recent'] ?? 0), 100);
     }
 
     public function isVerified(): bool

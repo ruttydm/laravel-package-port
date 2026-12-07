@@ -43,7 +43,7 @@
     @if ($results === null)
         <section class="mt-12" aria-labelledby="popular-heading">
             <h2 id="popular-heading" class="border-t-3 border-black pt-3 text-[28px]/[30px] font-bold tracking-tight dark:border-white">Most popular</h2>
-            <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">By GitHub stars. Download counts aren't used: crates.io counts every download as a dependency of another crate, and Go publishes none. General-purpose libraries are left out.</p>
+            <p class="mt-1 text-sm text-zinc-600 dark:text-zinc-400">Rust by GitHub stars and crates.io downloads; Go by GitHub stars, since the Go module proxy doesn't publish download counts. General-purpose libraries are left out.</p>
             <div @class(['mt-4 grid gap-x-10 gap-y-6', 'md:grid-cols-2' => count($popular) > 1])>
                 @foreach ($popular as $key => $options)
                     <div>
@@ -64,6 +64,9 @@
                                         @endif
                                     </span>
                                     <span class="shrink-0 text-xs whitespace-nowrap text-zinc-600 tabular-nums dark:text-zinc-400">
+                                        @if (isset($option['stats']['downloads']['recent']))
+                                            {{ Number::abbreviate($option['stats']['downloads']['recent']) }} downloads (90d) ·
+                                        @endif
                                         ★ {{ Number::abbreviate($option['stats']['stars'] ?? 0) }}
                                     </span>
                                 </li>
