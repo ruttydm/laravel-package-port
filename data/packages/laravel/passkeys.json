@@ -4,6 +4,9 @@
     "description": "Passwordless authentication using WebAuthn/passkeys for Laravel",
     "repository": "https://github.com/laravel/passkeys-server",
     "first_party": true,
+    "capabilities": [
+        "passkeys"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/go-webauthn/webauthn",
-                    "url": "https://github.com/go-webauthn/webauthn"
+                    "url": "https://github.com/go-webauthn/webauthn",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

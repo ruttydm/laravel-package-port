@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-basecoat",
+    "name": "oxblade-basecoat",
+    "description": "Blade components for Basecoat UI on oxblade and Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components",
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

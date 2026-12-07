@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/tiered-cache-for-laravel-rust",
+    "name": "tiered-cache-for-laravel-rust",
+    "description": "A cache store for Laravel for Rust that answers from the process's memory and keeps every instance in step over Redis.",
+    "status": "ported",
+    "capabilities": [
+        "query-caching"
+    ]
+}

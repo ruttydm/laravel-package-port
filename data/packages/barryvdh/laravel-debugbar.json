@@ -4,6 +4,9 @@
     "description": "PHP Debugbar integration for Laravel",
     "repository": "https://github.com/fruitcake/laravel-debugbar",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "go": {
             "status": "ported",

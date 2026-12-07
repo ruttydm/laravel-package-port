@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-clearbit",
+    "name": "laravel-rust-clearbit",
+    "description": "Clearbit API client for Laravel for Rust: person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

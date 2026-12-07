@@ -4,12 +4,16 @@
     "description": "No CAPTCHA reCAPTCHA For Laravel.",
     "repository": "https://github.com/anhskohbo/no-captcha",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection.",
+            "relation": "similar",
+            "notes": "Covers about 85%: reCAPTCHA v2 and v3 (plus Turnstile and hCaptcha), the script and widget, a validation rule and verification. Not covered: reCAPTCHA Enterprise, the invisible submit button, and the form macro API.",
             "alternatives": [
                 {
                     "name": "github.com/coderflexx/laravel-turnstile-go",
@@ -25,7 +29,8 @@
             "status": "ported",
             "name": "laravel-captcha",
             "url": "https://github.com/ozkanozcan/laravel-captcha-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "relation": "similar",
+            "notes": "Covers about 85%: reCAPTCHA v2 and v3 (plus Turnstile and hCaptcha), the script and widget, a `Captcha` rule, verification and a test fake. Not covered: reCAPTCHA Enterprise and the invisible submit button.",
             "alternatives": [
                 {
                     "name": "laracaptcha",

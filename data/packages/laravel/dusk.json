@@ -4,6 +4,9 @@
     "description": "Laravel Dusk provides simple end-to-end testing and browser automation.",
     "repository": "https://github.com/laravel/dusk",
     "first_party": true,
+    "capabilities": [
+        "browser-testing"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-html-sanitizer",
+    "name": "github.com/jeffersongoncalves/laravel-go-html-sanitizer",
+    "description": "HTML sanitizer for Laravel for Go (bluemonday): safe elements only, separate link and media schemes, extra attributes and an input-length cap.",
+    "status": "ported",
+    "capabilities": [
+        "xss-protection"
+    ]
+}

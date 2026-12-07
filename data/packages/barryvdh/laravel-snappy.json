@@ -4,6 +4,10 @@
     "description": "Snappy PDF/Image for Laravel",
     "repository": "https://github.com/barryvdh/laravel-snappy",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation",
+        "screenshots"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

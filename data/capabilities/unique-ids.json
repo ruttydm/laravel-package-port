@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "unique-ids",
+    "name": "UUIDs and public IDs",
+    "area": "Data & Eloquent",
+    "description": "Generate UUIDs, show short non-sequential IDs in URLs, or refer to any record with a global URI.",
+    "aliases": [
+        "uuid",
+        "ulid",
+        "hashids",
+        "sqids",
+        "short ids",
+        "globalid"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A Laravel log reader",
     "repository": "https://github.com/rap2hpoutre/laravel-log-viewer",
     "first_party": false,
+    "capabilities": [
+        "log-viewer"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -19,13 +22,15 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-log-viewer",
-            "url": "https://github.com/RanaMoizHaider/laravel-log-viewer",
-            "notes": "Equivalent package, not a direct port. Needs the `daily` log channel, since logs go to stderr by default.",
+            "name": "laravel-log-viewer-rs",
+            "url": "https://github.com/rivervo/laravel-log-viewer-rs",
+            "relation": "similar",
+            "notes": "A port of opcodesio/log-viewer that covers about 85% of this package: browsing files and folders, parsed entries with search, downloads, deleting files, and glob and size limits. Needs the `daily` log channel, since logs go to stderr by default. The page isn't customisable.",
             "alternatives": [
                 {
-                    "name": "laravel-log-viewer-rs",
-                    "url": "https://github.com/rivervo/laravel-log-viewer-rs"
+                    "name": "laravel-log-viewer",
+                    "url": "https://github.com/RanaMoizHaider/laravel-log-viewer",
+                    "relation": "similar"
                 }
             ]
         }

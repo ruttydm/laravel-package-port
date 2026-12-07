@@ -4,6 +4,10 @@
     "description": "The official Laravel Nightwatch package.",
     "repository": "https://github.com/laravel/nightwatch",
     "first_party": true,
+    "capabilities": [
+        "application-monitoring",
+        "error-tracking"
+    ],
     "ports": {
         "go": {
             "status": "ported",

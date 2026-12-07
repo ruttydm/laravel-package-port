@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "deployment",
+    "name": "Deployment and serving",
+    "area": "Infrastructure & Queues",
+    "description": "Run tasks on servers or once after a deploy, serve the app fast, and trust a CDN or load balancer in front of it.",
+    "aliases": [
+        "ssh tasks",
+        "deploy",
+        "envoy",
+        "one-time operations",
+        "octane",
+        "trusted proxies",
+        "cloudflare",
+        "x-forwarded-for"
+    ]
+}

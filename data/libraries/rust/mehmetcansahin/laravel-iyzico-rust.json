@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/mehmetcansahin/laravel-iyzico-rust",
+    "name": "laravel-iyzico",
+    "description": "Iyzico payments for Laravel for Rust: signed API client, 3D Secure, checkout form, stored cards, refunds, verified callbacks and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "webhooks"
+    ]
+}

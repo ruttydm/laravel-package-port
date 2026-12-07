@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-mutlucell-rust",
+    "name": "laravel-mutlucell",
+    "description": "Mutlucell SMS notification channel for Laravel for Rust, with a framework-independent XML gateway client.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

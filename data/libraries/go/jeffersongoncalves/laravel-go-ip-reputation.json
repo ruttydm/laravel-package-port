@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-ip-reputation",
+    "name": "github.com/jeffersongoncalves/laravel-go-ip-reputation",
+    "description": "IP reputation for Laravel for Go: VirusTotal, AbuseIPDB, GreyNoise, OTX, Shodan, IPQualityScore and CrowdSec, cached and inside each free tier.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A kafka driver for laravel",
     "repository": "https://github.com/mateusjunges/laravel-kafka",
     "first_party": false,
+    "capabilities": [
+        "message-queues"
+    ],
     "ports": {
         "rust": {
             "status": "ported",
@@ -14,7 +17,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-kafka",
-                    "url": "https://github.com/q133ss/laravel-rust-kafka"
+                    "url": "https://github.com/q133ss/laravel-rust-kafka",
+                    "relation": "port"
                 }
             ]
         },

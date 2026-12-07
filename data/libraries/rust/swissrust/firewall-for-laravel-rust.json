@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/firewall-for-laravel-rust",
+    "name": "firewall-for-laravel-rust",
+    "description": "A firewall inside your Laravel for Rust application: it recognizes scanners and attacks, bans the addresses they come from, and enforces block lists.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection",
+        "security-audits"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-fal",
+    "name": "laravel-rust-fal",
+    "description": "Privacy-hardened fal.ai async queue client for Laravel for Rust: X-Fal-Store-IO: 0 & lifecycle headers, exponential polling, payload deletion, primary+fallback model chains, offline mock mode, and R2/credits hooks.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration",
+        "image-processing"
+    ]
+}

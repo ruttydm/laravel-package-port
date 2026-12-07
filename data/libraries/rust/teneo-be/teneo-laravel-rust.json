@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/teneo-be/teneo-laravel-rust",
+    "name": "teneo-laravel",
+    "description": "Teneo for Laravel for Rust: send email through the Teneo SMTP relay and receive verified delivery events.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "webhooks"
+    ]
+}

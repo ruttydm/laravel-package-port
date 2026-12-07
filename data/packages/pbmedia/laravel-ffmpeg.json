@@ -4,6 +4,9 @@
     "description": "FFMpeg for Laravel",
     "repository": "https://github.com/protonemedia/laravel-ffmpeg",
     "first_party": false,
+    "capabilities": [
+        "audio-and-video"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

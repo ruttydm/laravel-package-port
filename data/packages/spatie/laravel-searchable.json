@@ -4,6 +4,9 @@
     "description": "Pragmatically search through models and other sources",
     "repository": "https://github.com/spatie/laravel-searchable",
     "first_party": false,
+    "capabilities": [
+        "full-text-search"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "payments",
+    "name": "Payments",
+    "area": "Payments & Commerce",
+    "description": "Take payments through a payment provider.",
+    "aliases": [
+        "payment gateway",
+        "checkout",
+        "paypal",
+        "mollie",
+        "stripe"
+    ]
+}

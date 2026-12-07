@@ -1,0 +1,19 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "bot-protection",
+    "name": "Bot and spam protection",
+    "area": "Security",
+    "description": "Keep bots, spam and vulnerability scanners out with CAPTCHAs, honeypots and blocking.",
+    "aliases": [
+        "captcha",
+        "recaptcha",
+        "turnstile",
+        "hcaptcha",
+        "honeypot",
+        "spam",
+        "disposable email",
+        "waf",
+        "ip blocking",
+        "scanner"
+    ]
+}

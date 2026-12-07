@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "tags",
+    "name": "Tags",
+    "area": "Data & Eloquent",
+    "description": "Attach tags to models and query by them.",
+    "aliases": [
+        "taggable",
+        "tagging",
+        "labels"
+    ]
+}

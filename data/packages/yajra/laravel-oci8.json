@@ -4,6 +4,9 @@
     "description": "Oracle DB driver for Laravel via OCI8",
     "repository": "https://github.com/yajra/laravel-oci8",
     "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/godror/godror",
-                    "url": "https://github.com/godror/godror"
+                    "url": "https://github.com/godror/godror",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

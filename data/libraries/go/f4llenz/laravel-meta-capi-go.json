@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/f4llenz/laravel-meta-capi-go",
+    "name": "github.com/f4llenz/laravel-meta-capi-go",
+    "description": "Meta (Facebook) Conversions API (CAPI) for Laravel for Go: hashed customer data, fbp/fbc capture, queued batch sending with retries, and a test fake.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "rust:github.com/f4llenz/laravel-meta-capi-rust"
+        }
+    ]
+}

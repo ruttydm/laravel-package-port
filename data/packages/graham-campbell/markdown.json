@@ -4,6 +4,9 @@
     "description": "Markdown Is A CommonMark Wrapper For Laravel",
     "repository": "https://github.com/GrahamCampbell/Laravel-Markdown",
     "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

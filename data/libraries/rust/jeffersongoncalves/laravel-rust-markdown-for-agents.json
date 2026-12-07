@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-markdown-for-agents",
+    "name": "laravel-rust-markdown-for-agents",
+    "description": "Serve Markdown to AI agents from Laravel for Rust: Accept negotiation, main-content extraction, front matter, Content-Signal.",
+    "status": "ported",
+    "capabilities": [
+        "templating",
+        "llm-integration"
+    ]
+}

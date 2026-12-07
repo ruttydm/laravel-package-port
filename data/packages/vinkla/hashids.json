@@ -4,6 +4,9 @@
     "description": "A Hashids bridge for Laravel",
     "repository": "https://github.com/vinkla/laravel-hashids",
     "first_party": false,
+    "capabilities": [
+        "unique-ids"
+    ],
     "ports": {
         "go": {
             "status": "in-progress",
@@ -29,7 +32,8 @@
                 },
                 {
                     "name": "laravel-rust-hashids",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-hashids"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-hashids",
+                    "relation": "port"
                 }
             ]
         }

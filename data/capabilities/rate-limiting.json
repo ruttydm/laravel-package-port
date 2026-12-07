@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "rate-limiting",
+    "name": "Rate limiting",
+    "area": "APIs",
+    "description": "Limit how often clients can call a route.",
+    "aliases": [
+        "throttle",
+        "leaky bucket",
+        "rate limit"
+    ]
+}

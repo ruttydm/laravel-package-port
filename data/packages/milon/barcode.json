@@ -4,6 +4,9 @@
     "description": "Barcode generator like Qr Code, PDF417, C39, C39+, C39E, C39E+, C93, S25, S25+, I25, I25+, C128, C128A, C128B, C128C, 2-Digits UPC-Based Extention, 5-Digits UPC-Based Extention, EAN 8, EAN 13, UPC-A, UPC-E, MSI (Variation of Plessey code)",
     "repository": "https://github.com/milon/barcode",
     "first_party": false,
+    "capabilities": [
+        "qr-codes-and-barcodes"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,11 +16,14 @@
             "alternatives": [
                 {
                     "name": "github.com/boombuler/barcode",
-                    "url": "https://github.com/boombuler/barcode"
+                    "url": "https://github.com/boombuler/barcode",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/bowerbird-si/laravel-go-barcode",
-                    "url": "https://github.com/bowerbird-si/laravel-go-barcode"
+                    "url": "https://github.com/bowerbird-si/laravel-go-barcode",
+                    "relation": "port"
                 }
             ]
         },
@@ -29,7 +35,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-barcode",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-barcode"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-barcode",
+                    "relation": "port"
                 }
             ]
         }

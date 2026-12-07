@@ -4,6 +4,9 @@
     "description": "Easy localization for Laravel",
     "repository": "https://github.com/mcamara/laravel-localization",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/nicksnyder/go-i18n",
-                    "url": "https://github.com/nicksnyder/go-i18n"
+                    "url": "https://github.com/nicksnyder/go-i18n",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-i18n",

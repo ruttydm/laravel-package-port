@@ -1,0 +1,807 @@
+{
+    "$schema": "schema/common-packages.schema.json",
+    "packages": {
+        "algolia/algoliasearch-client-php": {
+            "description": "Algolia API client",
+            "rust": {
+                "status": "library",
+                "notes": "There's no maintained Rust client, so call Algolia's REST API with the framework's HTTP client. The framework's search engines are database, Meilisearch, Typesense and Turbopuffer."
+            },
+            "go": {
+                "status": "library",
+                "notes": "Algolia's official Go client. The framework's search engines are database, Meilisearch, Typesense and Turbopuffer.",
+                "libraries": [
+                    {
+                        "name": "github.com/algolia/algoliasearch-client-go",
+                        "url": "https://github.com/algolia/algoliasearch-client-go"
+                    }
+                ]
+            }
+        },
+        "aws/aws-sdk-php": {
+            "description": "AWS SDK",
+            "rust": {
+                "status": "library",
+                "notes": "AWS's official Rust SDK, one crate per service. The framework's S3 disk, SES mailer and SQS queue don't need it.",
+                "libraries": [
+                    {
+                        "name": "aws-sdk-rust",
+                        "url": "https://github.com/awslabs/aws-sdk-rust"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "AWS's official Go SDK. The framework's S3 disk, SES mailer and SQS queue don't need it.",
+                "libraries": [
+                    {
+                        "name": "github.com/aws/aws-sdk-go-v2",
+                        "url": "https://github.com/aws/aws-sdk-go-v2"
+                    }
+                ]
+            }
+        },
+        "doctrine/dbal": {
+            "description": "Database abstraction, once needed to change columns in migrations",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The schema builder renames, changes and drops columns itself."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The schema builder renames, changes and drops columns itself."
+            }
+        },
+        "erusev/parsedown": {
+            "description": "Markdown to HTML",
+            "rust": {
+                "status": "library",
+                "notes": "comrak follows CommonMark and GitHub Flavored Markdown; pulldown-cmark is the lighter choice.",
+                "libraries": [
+                    {
+                        "name": "comrak",
+                        "url": "https://github.com/kivikakk/comrak"
+                    },
+                    {
+                        "name": "pulldown-cmark",
+                        "url": "https://github.com/pulldown-cmark/pulldown-cmark"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "goldmark follows CommonMark and has GitHub Flavored Markdown extensions.",
+                "libraries": [
+                    {
+                        "name": "github.com/yuin/goldmark",
+                        "url": "https://github.com/yuin/goldmark"
+                    }
+                ]
+            }
+        },
+        "fakerphp/faker": {
+            "description": "Fake data for factories and tests",
+            "rust": {
+                "status": "built-in",
+                "notes": "Factory definitions receive a `Faker` (`fake.name()`, `fake.unique().email()`)."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Factory definitions receive a `*factory.Faker` (`fake.Name()`, `fake.Unique().Email()`)."
+            }
+        },
+        "filp/whoops": {
+            "description": "Error pages while developing",
+            "rust": {
+                "status": "built-in",
+                "notes": "With `APP_DEBUG=true`, errors render a page with the error, where it happened, its causes and the request."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "With `APP_DEBUG=true`, errors render a page with the message, source, wrapped errors and request, plus the stack for a panic."
+            }
+        },
+        "friendsofphp/php-cs-fixer": {
+            "description": "Code style fixer",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "guzzlehttp/guzzle": {
+            "description": "HTTP client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on reqwest) has timeouts, retries and test fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
+            }
+        },
+        "http-interop/http-factory-guzzle": {
+            "description": "PSR-17 factories for Guzzle",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
+        "intervention/image": {
+            "description": "Image manipulation",
+            "rust": {
+                "status": "library",
+                "notes": "The image crate decodes, resizes and encodes images.",
+                "libraries": [
+                    {
+                        "name": "image",
+                        "url": "https://github.com/image-rs/image"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "imaging resizes, crops and filters images on top of the standard library's image package.",
+                "libraries": [
+                    {
+                        "name": "github.com/disintegration/imaging",
+                        "url": "https://github.com/disintegration/imaging"
+                    }
+                ]
+            }
+        },
+        "knplabs/github-api": {
+            "description": "GitHub API client",
+            "rust": {
+                "status": "library",
+                "notes": "octocrab is the most used GitHub API client.",
+                "libraries": [
+                    {
+                        "name": "octocrab",
+                        "url": "https://github.com/XAMPPRocky/octocrab"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "go-github is Google's GitHub API client.",
+                "libraries": [
+                    {
+                        "name": "github.com/google/go-github",
+                        "url": "https://github.com/google/go-github"
+                    }
+                ]
+            }
+        },
+        "laravel/chisel": {
+            "description": "Scripts that strip unused code from starter kits",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Chisel powers the PHP starter kits' cleanup scripts. Rust apps don't need it."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Chisel powers the PHP starter kits' cleanup scripts. Go apps don't need it."
+            }
+        },
+        "laravel/nova": {
+            "description": "Admin panel (sold by Laravel, not on Packagist)",
+            "rust": {
+                "status": "library",
+                "notes": "There's no Nova port. Filament's official Rust port is in progress; until then, laravel-rust-admin covers resource tables, forms, actions and a dashboard.",
+                "libraries": [
+                    {
+                        "name": "laravel-rust-admin",
+                        "url": "https://github.com/n7olkachev/laravel-rust-admin"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "There's no Nova port. Filament's official Go port is in progress; until then, Tungsten is a community admin panel rendered with Inertia and React.",
+                "libraries": [
+                    {
+                        "name": "github.com/florinp/tungsten",
+                        "url": "https://github.com/florinp/tungsten"
+                    }
+                ]
+            }
+        },
+        "laravel/pao": {
+            "description": "Agent-friendly output for PHPUnit and Pest",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Pao condenses PHP test output for coding agents. `cargo test` output is already short; add `-q` for one line per test binary."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Pao condenses PHP test output for coding agents. `go test ./...` prints one line per package, and `go test -json` gives agents structured results."
+            }
+        },
+        "laravel/pint": {
+            "description": "Code style fixer",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "league/commonmark": {
+            "description": "Markdown to HTML",
+            "rust": {
+                "status": "library",
+                "notes": "comrak follows CommonMark and GitHub Flavored Markdown; pulldown-cmark is the lighter choice.",
+                "libraries": [
+                    {
+                        "name": "comrak",
+                        "url": "https://github.com/kivikakk/comrak"
+                    },
+                    {
+                        "name": "pulldown-cmark",
+                        "url": "https://github.com/pulldown-cmark/pulldown-cmark"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "goldmark follows CommonMark and has GitHub Flavored Markdown extensions.",
+                "libraries": [
+                    {
+                        "name": "github.com/yuin/goldmark",
+                        "url": "https://github.com/yuin/goldmark"
+                    }
+                ]
+            }
+        },
+        "league/csv": {
+            "description": "Read and write CSV",
+            "rust": {
+                "status": "library",
+                "notes": "The csv crate reads and writes CSV with serde.",
+                "libraries": [
+                    {
+                        "name": "csv",
+                        "url": "https://github.com/BurntSushi/rust-csv"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "Go's standard library `encoding/csv` reads and writes CSV.",
+                "libraries": [
+                    {
+                        "name": "encoding/csv",
+                        "url": "https://pkg.go.dev/encoding/csv"
+                    }
+                ]
+            }
+        },
+        "league/flysystem-aws-s3-v3": {
+            "description": "S3 storage for Laravel's filesystem",
+            "rust": {
+                "status": "built-in",
+                "notes": "Turn on the `s3` Cargo feature for an `s3` disk that works with S3, R2, Spaces and MinIO."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Setting `AWS_BUCKET` adds an `s3` disk that works with S3, R2, Spaces and MinIO, with no AWS SDK to install."
+            }
+        },
+        "league/html-to-markdown": {
+            "description": "HTML to Markdown",
+            "rust": {
+                "status": "library",
+                "notes": "htmd converts HTML to Markdown.",
+                "libraries": [
+                    {
+                        "name": "htmd",
+                        "url": "https://github.com/letmutex/htmd"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "html-to-markdown converts HTML to Markdown.",
+                "libraries": [
+                    {
+                        "name": "github.com/JohannesKaufmann/html-to-markdown",
+                        "url": "https://github.com/JohannesKaufmann/html-to-markdown"
+                    }
+                ]
+            }
+        },
+        "livewire/flux-pro": {
+            "description": "Flux's paid components (not on Packagist)",
+            "rust": {
+                "status": "library",
+                "notes": "Flux for React, the official port of Flux, includes Table, Toast and OTP input. It doesn't list the date picker, calendar, chart, editor or command palette yet.",
+                "libraries": [
+                    {
+                        "name": "Flux for React",
+                        "url": "https://fluxui.dev/react/docs/installation"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "Flux for React, the official port of Flux, includes Table, Toast and OTP input. It doesn't list the date picker, calendar, chart, editor or command palette yet.",
+                "libraries": [
+                    {
+                        "name": "Flux for React",
+                        "url": "https://fluxui.dev/react/docs/installation"
+                    }
+                ]
+            }
+        },
+        "meilisearch/meilisearch-php": {
+            "description": "Meilisearch API client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's search has a Meilisearch engine: set `SEARCH_ENGINE=meilisearch`."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's search has a Meilisearch engine: set `SEARCH_ENGINE=meilisearch`."
+            }
+        },
+        "mnapoli/front-yaml": {
+            "description": "Markdown with YAML front matter",
+            "rust": {
+                "status": "library",
+                "notes": "gray_matter splits front matter from the body; pair it with comrak for the Markdown.",
+                "libraries": [
+                    {
+                        "name": "gray_matter",
+                        "url": "https://github.com/yuchanns/gray-matter-rs"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "frontmatter splits front matter from the body; pair it with goldmark for the Markdown.",
+                "libraries": [
+                    {
+                        "name": "github.com/adrg/frontmatter",
+                        "url": "https://github.com/adrg/frontmatter"
+                    }
+                ]
+            }
+        },
+        "mockery/mockery": {
+            "description": "Mock objects for tests",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The framework fakes its own services (HTTP client, storage, mail, queues) and `app.swap` replaces your own in a test. For other traits, `mockall` is the common crate."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The framework fakes its own services (HTTP client, storage, mail, queues), and a test may replace your own services. Go code usually fakes an interface with a small type of its own."
+            }
+        },
+        "monolog/monolog": {
+            "description": "Logging",
+            "rust": {
+                "status": "built-in",
+                "notes": "Logging channels on the `tracing` crate, to stderr or daily files, as text or JSON."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Logging channels on `log/slog`, to stderr or daily files, as text or JSON."
+            }
+        },
+        "nesbot/carbon": {
+            "description": "Dates and times",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework re-exports the Jiff date and time library as `laravel::time`."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Dates are the standard library's `time` values, with framework helpers for formatting and arithmetic."
+            }
+        },
+        "nunomaduro/collision": {
+            "description": "Readable errors in the terminal and test output",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "`cargo test` prints each failure, and panics show the file and line."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "`go test` shows each request a failing test sent and each error the app reported."
+            }
+        },
+        "pestphp/pest": {
+            "description": "Testing framework",
+            "rust": {
+                "status": "built-in",
+                "notes": "Write tests with `#[laravel::test]` and run them with `cargo test`. The framework's test client sends requests through your app and has assertions and fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Run tests with `go test`. The framework's test client sends requests through your app and has assertions and fakes."
+            }
+        },
+        "pestphp/pest-plugin-drift": {
+            "description": "Converts PHPUnit tests to Pest",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust has one test runner, `cargo test`, so there's nothing to convert."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go has one test runner, `go test`, so there's nothing to convert."
+            }
+        },
+        "php-http/discovery": {
+            "description": "Finds an installed PSR-18 HTTP client",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
+        "php-http/guzzle7-adapter": {
+            "description": "PSR-18 adapter for Guzzle 7",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
+        "phpstan/phpstan": {
+            "description": "Static analysis",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The Rust compiler checks types on every build, and `cargo clippy` adds lints."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The Go compiler checks types on every build, and `go vet` adds checks. golangci-lint bundles more."
+            }
+        },
+        "phpunit/phpunit": {
+            "description": "Testing framework",
+            "rust": {
+                "status": "built-in",
+                "notes": "Write tests with `#[laravel::test]` and run them with `cargo test`. The framework's test client sends requests through your app and has assertions and fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Run tests with `go test`. The framework's test client sends requests through your app and has assertions and fakes."
+            }
+        },
+        "predis/predis": {
+            "description": "Redis client",
+            "rust": {
+                "status": "built-in",
+                "notes": "Named Redis connections on the `redis` crate, also used by cache, sessions and queues."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Named Redis connections with a go-redis client, also used by cache, sessions and queues."
+            }
+        },
+        "ramsey/uuid": {
+            "description": "UUIDs",
+            "rust": {
+                "status": "built-in",
+                "notes": "`laravel::str::Uuid`, and model `Uuid` columns get a version 7 UUID on create."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Model `uuid.UUID` fields (and strings tagged `uuid` or `ulid`) get an ID on create."
+            }
+        },
+        "rector/rector": {
+            "description": "Automated refactoring and upgrades",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "`cargo fix` and `cargo clippy --fix` apply automated fixes, and new apps ship an `upgrading-laravel-rust` agent skill for framework upgrades."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "`go fix` and gopls's modernize checks apply automated rewrites, and new apps ship an `upgrading-laravel-go` agent skill for framework upgrades."
+            }
+        },
+        "simplepie/simplepie": {
+            "description": "Read RSS and Atom feeds",
+            "rust": {
+                "status": "library",
+                "notes": "feed-rs parses RSS, Atom and JSON Feed.",
+                "libraries": [
+                    {
+                        "name": "feed-rs",
+                        "url": "https://github.com/feed-rs/feed-rs"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "gofeed parses RSS, Atom and JSON Feed.",
+                "libraries": [
+                    {
+                        "name": "github.com/mmcdole/gofeed",
+                        "url": "https://github.com/mmcdole/gofeed"
+                    }
+                ]
+            }
+        },
+        "squizlabs/php_codesniffer": {
+            "description": "Code style checker",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "stripe/stripe-php": {
+            "description": "Stripe API client",
+            "rust": {
+                "status": "library",
+                "notes": "async-stripe is the community Stripe client; Stripe has no official Rust SDK.",
+                "libraries": [
+                    {
+                        "name": "async-stripe",
+                        "url": "https://github.com/arlyon/async-stripe"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "Stripe's official Go SDK.",
+                "libraries": [
+                    {
+                        "name": "github.com/stripe/stripe-go",
+                        "url": "https://github.com/stripe/stripe-go"
+                    }
+                ]
+            }
+        },
+        "symfony/dom-crawler": {
+            "description": "Query HTML documents",
+            "rust": {
+                "status": "library",
+                "notes": "scraper parses HTML and queries it with CSS selectors.",
+                "libraries": [
+                    {
+                        "name": "scraper",
+                        "url": "https://github.com/rust-scraper/scraper"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "goquery queries HTML with a jQuery-like API.",
+                "libraries": [
+                    {
+                        "name": "github.com/PuerkitoBio/goquery",
+                        "url": "https://github.com/PuerkitoBio/goquery"
+                    }
+                ]
+            }
+        },
+        "symfony/html-sanitizer": {
+            "description": "Sanitize untrusted HTML",
+            "rust": {
+                "status": "library",
+                "notes": "ammonia is an allowlist-based HTML sanitizer.",
+                "libraries": [
+                    {
+                        "name": "ammonia",
+                        "url": "https://github.com/rust-ammonia/ammonia"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "bluemonday is an allowlist-based HTML sanitizer.",
+                "libraries": [
+                    {
+                        "name": "github.com/microcosm-cc/bluemonday",
+                        "url": "https://github.com/microcosm-cc/bluemonday"
+                    }
+                ]
+            }
+        },
+        "symfony/http-client": {
+            "description": "HTTP client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on reqwest) has timeouts, retries and test fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
+            }
+        },
+        "symfony/mailgun-mailer": {
+            "description": "Mailgun mail transport",
+            "rust": {
+                "status": "library",
+                "notes": "The framework ships Resend and SES mailers. For Mailgun, write a mail transport around the mailgun-rs crate.",
+                "libraries": [
+                    {
+                        "name": "mailgun-rs",
+                        "url": "https://github.com/dongri/mailgun-rs"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "The framework ships Resend and SES mailers. For Mailgun, write a mail transport around Mailgun's official Go client.",
+                "libraries": [
+                    {
+                        "name": "github.com/mailgun/mailgun-go",
+                        "url": "https://github.com/mailgun/mailgun-go"
+                    }
+                ]
+            }
+        },
+        "symfony/mime": {
+            "description": "Builds email messages",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's mail module builds messages, views and attachments."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's `mail` package builds messages, views and attachments."
+            }
+        },
+        "symfony/postmark-mailer": {
+            "description": "Postmark mail transport",
+            "rust": {
+                "status": "library",
+                "notes": "The framework ships Resend and SES mailers. For Postmark, write a mail transport around the postmark crate.",
+                "libraries": [
+                    {
+                        "name": "postmark",
+                        "url": "https://github.com/pastjean/postmark-rs"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "The framework ships Resend and SES mailers. For Postmark, write a mail transport around this client.",
+                "libraries": [
+                    {
+                        "name": "github.com/mrz1836/postmark",
+                        "url": "https://github.com/mrz1836/postmark"
+                    }
+                ]
+            }
+        },
+        "symfony/thanks": {
+            "description": "Composer plugin that stars your dependencies on GitHub",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "A Composer convenience with nothing to port."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "A Composer convenience with nothing to port."
+            }
+        },
+        "symfony/var-dumper": {
+            "description": "dump() and dd() for debugging",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Use Rust's `dbg!` macro, or `tracing` to log a value."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Print a value with `fmt.Printf(\"%+v\\n\", value)`, or log it with `slog`."
+            }
+        },
+        "tempest/highlight": {
+            "description": "Syntax highlighting",
+            "rust": {
+                "status": "library",
+                "notes": "syntect highlights code with Sublime Text grammars.",
+                "libraries": [
+                    {
+                        "name": "syntect",
+                        "url": "https://github.com/trishume/syntect"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "chroma highlights code to HTML or the terminal.",
+                "libraries": [
+                    {
+                        "name": "github.com/alecthomas/chroma",
+                        "url": "https://github.com/alecthomas/chroma"
+                    }
+                ]
+            }
+        },
+        "tightenco/duster": {
+            "description": "Runs Pint, PHP-CS-Fixer, PHPCS and TLint together",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "typesense/typesense-php": {
+            "description": "Typesense API client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's search has a Typesense engine: set `SEARCH_ENGINE=typesense`."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's search has a Typesense engine: set `SEARCH_ENGINE=typesense`."
+            }
+        },
+        "vimeo/psalm": {
+            "description": "Static analysis",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The Rust compiler checks types on every build, and `cargo clippy` adds lints."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The Go compiler checks types on every build, and `go vet` adds checks. golangci-lint bundles more."
+            }
+        },
+        "vlucas/phpdotenv": {
+            "description": ".env files",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework reads `.env` at startup."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework reads `.env` at startup and copies it into the process environment."
+            }
+        },
+        "wamania/php-stemmer": {
+            "description": "Word stemming",
+            "rust": {
+                "status": "library",
+                "notes": "rust-stemmers has Snowball stemmers for many languages.",
+                "libraries": [
+                    {
+                        "name": "rust-stemmers",
+                        "url": "https://github.com/CurrySoftware/rust-stemmers"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "snowball has Snowball stemmers for English and several other languages.",
+                "libraries": [
+                    {
+                        "name": "github.com/kljensen/snowball",
+                        "url": "https://github.com/kljensen/snowball"
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-g2",
+    "name": "github.com/jeffersongoncalves/laravel-go-g2",
+    "description": "G2 data API client for Laravel for Go: reviews, products, reports, competitors, categories and buyer-intent tracking.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

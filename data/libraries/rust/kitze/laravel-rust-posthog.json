@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-posthog",
+    "name": "laravel-rust-posthog",
+    "description": "Host-agnostic PostHog integration for Laravel for Rust: server-side capture/batch/exceptions, cached feature flags, $device_id linking, consent-aware client config, and opt-in first-party proxy.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "feature-flags"
+    ]
+}

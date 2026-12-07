@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-github-client",
+    "name": "github.com/jeffersongoncalves/laravel-go-github-client",
+    "description": "Small GitHub client for Laravel for Go: tri-state repo status, branches, N.x version branches, raw files and manifests, rate-limit aware.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

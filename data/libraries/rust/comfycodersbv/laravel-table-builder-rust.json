@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/comfycodersbv/laravel-table-builder-rust",
+    "name": "tranquil-tools-table-builder",
+    "description": "Sortable, searchable and filterable tables for Laravel for Rust, rendered by the tranquil-tools Vue table builder.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components",
+        "filtering-and-sorting"
+    ]
+}

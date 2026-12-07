@@ -4,5 +4,8 @@
     "description": "A fluent html builder",
     "repository": "https://github.com/spatie/laravel-html",
     "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
     "ports": {}
 }

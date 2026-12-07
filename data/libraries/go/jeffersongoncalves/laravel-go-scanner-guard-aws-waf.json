@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf",
+    "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf",
+    "description": "AWS WAF denylist sink for Laravel for Go Scanner Guard: replaces WAF IP sets with the bans, for CloudFront, ALB or API Gateway.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-scanner-guard"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-markdown-for-agents",
+    "name": "github.com/jeffersongoncalves/laravel-go-markdown-for-agents",
+    "description": "Serve Markdown to AI agents in Laravel for Go: HTML responses become text/markdown when Accept prefers it, with front matter and Content-Signal.",
+    "status": "ported",
+    "capabilities": [
+        "templating",
+        "llm-integration"
+    ]
+}

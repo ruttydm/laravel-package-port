@@ -4,6 +4,9 @@
     "description": "Mollie API client wrapper for Laravel & Mollie Connect provider for Laravel Socialite",
     "repository": "https://github.com/mollie/laravel-mollie",
     "first_party": false,
+    "capabilities": [
+        "payments"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/VictorAvelar/mollie-api-go/v4",
-                    "url": "https://github.com/VictorAvelar/mollie-api-go"
+                    "url": "https://github.com/VictorAvelar/mollie-api-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -25,11 +30,15 @@
             "alternatives": [
                 {
                     "name": "mollie-rs",
-                    "url": "https://github.com/SuitsFinance/mollie-rs"
+                    "url": "https://github.com/SuitsFinance/mollie-rs",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "mollie",
-                    "url": "https://github.com/brainpodnl/mollie-api-rust"
+                    "url": "https://github.com/brainpodnl/mollie-api-rust",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

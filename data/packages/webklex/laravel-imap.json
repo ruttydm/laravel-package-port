@@ -4,6 +4,9 @@
     "description": "Laravel IMAP client",
     "repository": "https://github.com/Webklex/laravel-imap",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -12,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "github.com/emersion/go-imap/v2",
-                    "url": "https://github.com/emersion/go-imap"
+                    "url": "https://github.com/emersion/go-imap",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -22,11 +27,15 @@
             "alternatives": [
                 {
                     "name": "async-imap",
-                    "url": "https://github.com/async-email/async-imap"
+                    "url": "https://github.com/async-email/async-imap",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "imap",
-                    "url": "https://github.com/jonhoo/rust-imap"
+                    "url": "https://github.com/jonhoo/rust-imap",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

@@ -4,6 +4,9 @@
     "description": "Prologue Alerts is a package that handles global site messages.",
     "repository": "https://github.com/prologuephp/alerts",
     "first_party": false,
+    "capabilities": [
+        "flash-messages"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

@@ -1,0 +1,20 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "validation",
+    "name": "Validation",
+    "area": "Data & Eloquent",
+    "description": "Validate input and models, including formats such as phone numbers, card numbers and national IDs.",
+    "aliases": [
+        "validator",
+        "rules",
+        "validating",
+        "credit card",
+        "rut",
+        "codice fiscale",
+        "tax id"
+    ],
+    "built_in": {
+        "go": "Validation rules live on structs through a `Rules` method; call `r.Validate` in handlers.",
+        "rust": "Fill structs derive `Validate` and are validated before `create!`/`insert` write."
+    }
+}

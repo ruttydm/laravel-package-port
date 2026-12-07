@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-auth-guard",
+    "name": "github.com/kitze/laravel-go-auth-guard",
+    "description": "Auth security primitives for Laravel for Go: trusted-proxy RealClientIP, open-redirect-proof SafeRedirect, ResendCooldown, TrustedOrigins, and PII redaction.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "redirects"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Manipulate images with an expressive API",
     "repository": "https://github.com/spatie/image",
     "first_party": false,
+    "capabilities": [
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,11 +17,15 @@
             "alternatives": [
                 {
                     "name": "github.com/davidbyttow/govips/v2",
-                    "url": "https://github.com/davidbyttow/govips"
+                    "url": "https://github.com/davidbyttow/govips",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/h2non/bimg",
-                    "url": "https://github.com/h2non/bimg"
+                    "url": "https://github.com/h2non/bimg",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

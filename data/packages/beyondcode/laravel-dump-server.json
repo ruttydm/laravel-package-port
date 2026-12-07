@@ -4,5 +4,8 @@
     "description": "Symfony Var-Dump Server for Laravel",
     "repository": "https://github.com/beyondcode/laravel-dump-server",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {}
 }

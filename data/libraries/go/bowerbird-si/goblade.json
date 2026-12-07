@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/goblade",
+    "name": "github.com/bowerbird-si/goblade",
+    "description": "Blade templates for Laravel for Go: Blade's markup and directives, Laravel's helpers, Go-first expressions.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

@@ -4,5 +4,8 @@
     "description": "Export Laravel metrics to Prometheus",
     "repository": "https://github.com/spatie/laravel-prometheus",
     "first_party": false,
+    "capabilities": [
+        "tracing"
+    ],
     "ports": {}
 }

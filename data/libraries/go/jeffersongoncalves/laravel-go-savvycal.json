@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-savvycal",
+    "name": "github.com/jeffersongoncalves/laravel-go-savvycal",
+    "description": "SavvyCal API client for Laravel for Go: scheduling links, slots, events and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "api-clients"
+    ]
+}

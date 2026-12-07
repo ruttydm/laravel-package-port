@@ -4,6 +4,9 @@
     "description": "Laravel components that take care of one specific task",
     "repository": "https://github.com/lorisleiva/laravel-actions",
     "first_party": false,
+    "capabilities": [
+        "application-architecture"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

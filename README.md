@@ -10,17 +10,31 @@ There is no database. Everything lives in flat files in [`data/`](data) so anyon
 data/
 ├── languages.json          # The language columns (Rust, Go, …)
 ├── stats.json              # Packagist downloads and stars (generated, don't edit by hand)
-├── schema/
-│   └── package.schema.json # JSON schema for editor autocomplete and validation
+├── library-stats.json      # Rust/Go releases, framework versions, parity (generated)
+├── reviewers.json          # Who may mark a library as verified
+├── schema/                 # JSON schemas for editor autocomplete and validation
+├── capabilities/
+│   └── {slug}.json         # Needs such as roles-and-permissions, grouped by area
+├── libraries/
+│   └── {language}/{owner}/{slug}.json   # Rust/Go libraries that aren't just a port entry, such as native ones
 └── packages/
-    └── {vendor}/{package}.json   # One file per package, with its ports
+    └── {vendor}/{package}.json   # One file per PHP package, with its ports and capabilities
 ```
 
 - **Rows** are packages in `data/packages/`.
 - **Columns** are languages in `data/languages.json`.
 - **Cells** are the `ports` entries in each package file. A missing entry means "needs port".
 
-The full dataset is also available as JSON at `/packages.json`.
+The site has two views:
+
+- **Package directory** (`/`, the home page): for someone building in Rust or Go, a search across every package by name, by the PHP package it replaces, or by what it does (capabilities are listed below the search bar), the most popular packages per language, including native ones with no PHP original, with trust signals (official, verified, latest release, framework version, parity).
+- **Package port status** (`/ports`): every PHP package and whether it has a Rust or Go port, with coverage across the top 200. Paste a composer.json to see the closest Rust or Go package for each dependency.
+
+For people and agents:
+
+- **JSON API** at `/api/v1`: packages, capabilities, libraries, `resolve?package=spatie/laravel-permission&language=go`, and `POST composer-plan?language=go` with a composer.json body. Read-only.
+- **MCP server** at `/mcp` (HTTP; setup on `/agents`), with the tools `search_catalog`, `find_equivalent`, `get_capability`, `get_library` and `plan_composer_migration`.
+- The original flat dump is still at `/packages.json`.
 
 ## Contributing
 

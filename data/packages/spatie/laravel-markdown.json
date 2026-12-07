@@ -4,6 +4,9 @@
     "description": "A highly configurable markdown renderer and Blade component for Laravel",
     "repository": "https://github.com/spatie/laravel-markdown",
     "first_party": false,
+    "capabilities": [
+        "templating"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/yuin/goldmark/v2",
-                    "url": "https://github.com/yuin/goldmark"
+                    "url": "https://github.com/yuin/goldmark",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-markdown",

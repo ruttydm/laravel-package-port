@@ -4,5 +4,9 @@
     "description": "This package uses daterangepciker library to filter date by a range or predefined date ranges (Today , Yesterday ...etc)",
     "repository": "https://github.com/malzariey/filament-daterangepicker-filter",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
     "ports": {}
 }

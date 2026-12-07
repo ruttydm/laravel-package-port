@@ -4,6 +4,9 @@
     "description": "Query caching for Laravel",
     "repository": "https://github.com/dwightwatson/rememberable",
     "first_party": false,
+    "capabilities": [
+        "query-caching"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

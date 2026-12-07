@@ -4,6 +4,9 @@
     "description": "The Pest Laravel Plugin",
     "repository": "https://github.com/pestphp/pest-plugin-laravel",
     "first_party": false,
+    "capabilities": [
+        "testing"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

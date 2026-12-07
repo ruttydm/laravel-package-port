@@ -4,6 +4,9 @@
     "description": "Create PDFs in Laravel apps",
     "repository": "https://github.com/spatie/laravel-pdf",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -26,7 +31,8 @@
             "alternatives": [
                 {
                     "name": "laravel-pdf",
-                    "url": "https://github.com/rivervo/laravel-pdf"
+                    "url": "https://github.com/rivervo/laravel-pdf",
+                    "relation": "port"
                 }
             ]
         }

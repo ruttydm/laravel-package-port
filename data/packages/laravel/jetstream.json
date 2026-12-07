@@ -4,6 +4,11 @@
     "description": "Tailwind scaffolding for the Laravel framework.",
     "repository": "https://github.com/laravel/jetstream",
     "first_party": true,
+    "capabilities": [
+        "authentication",
+        "two-factor-authentication",
+        "api-tokens"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

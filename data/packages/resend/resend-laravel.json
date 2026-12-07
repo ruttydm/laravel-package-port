@@ -4,15 +4,19 @@
     "description": "Resend for Laravel",
     "repository": "https://github.com/resend/resend-laravel",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. Laravel for Go's built-in `resend` mailer (`MAIL_MAILER=resend`) only sends mail. kitze's `laravel-go-resend` adds a client for sending and batch sending, signed webhooks with typed email events and a mail transport, but not the rest of the Resend API. jeffersongoncalves's `laravel-go-resend` is a Resend API client that ports jeffersongoncalves/laravel-resend, not this package. `github.com/resend/resend-go` is Resend's general-purpose Go SDK, not a Laravel package.",
+            "status": "ported",
+            "name": "github.com/resend/resend-go/v4",
+            "url": "https://github.com/resend/resend-go",
+            "official": true,
+            "relation": "similar",
+            "general_purpose": true,
+            "notes": "Resend's official Go SDK for the whole Resend API. For sending mail, Laravel for Go has a built-in `resend` mailer (`MAIL_MAILER=resend`). kitze's laravel-go-resend adds signed webhooks with typed events.",
             "alternatives": [
-                {
-                    "name": "github.com/resend/resend-go/v4",
-                    "url": "https://github.com/resend/resend-go"
-                },
                 {
                     "name": "laravel-go-resend",
                     "url": "https://github.com/kitze/laravel-go-resend"

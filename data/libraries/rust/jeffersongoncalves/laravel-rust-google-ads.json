@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-google-ads",
+    "name": "laravel-rust-google-ads",
+    "description": "Google Ads REST client for Laravel for Rust: GAQL search, performance reports, pause/enable campaigns, budgets.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

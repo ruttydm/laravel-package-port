@@ -4,6 +4,9 @@
     "description": "JSON Web Token Authentication for Laravel and Lumen",
     "repository": "https://github.com/tymondesigns/jwt-auth",
     "first_party": false,
+    "capabilities": [
+        "api-tokens"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/golang-jwt/jwt",
-                    "url": "https://github.com/golang-jwt/jwt"
+                    "url": "https://github.com/golang-jwt/jwt",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -24,7 +29,8 @@
             "alternatives": [
                 {
                     "name": "jwt-laravel-rust",
-                    "url": "https://github.com/yusufalper/jwt-laravel-rust"
+                    "url": "https://github.com/yusufalper/jwt-laravel-rust",
+                    "relation": "port"
                 }
             ]
         }

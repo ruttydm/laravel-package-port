@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "feature-flags",
+    "name": "Feature flags",
+    "area": "Infrastructure & Queues",
+    "description": "Roll features out gradually or to chosen users.",
+    "aliases": [
+        "feature toggles",
+        "pennant",
+        "a/b testing",
+        "rollout"
+    ],
+    "built_in": {
+        "go": "Feature flags ship with Laravel for Go.",
+        "rust": "Feature flags ship with Laravel for Rust."
+    }
+}

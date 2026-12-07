@@ -1,0 +1,19 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "dates-and-calendars",
+    "name": "Dates, calendars and scheduling",
+    "area": "Localization",
+    "description": "Work with date ranges, holidays, opening hours, local calendars, bookings and add-to-calendar links.",
+    "aliases": [
+        "periods",
+        "holidays",
+        "opening hours",
+        "business hours",
+        "hijri",
+        "thai date",
+        "ical",
+        "ics",
+        "booking",
+        "availability"
+    ]
+}

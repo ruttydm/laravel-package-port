@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "chat-notifications",
+    "name": "Slack, Discord and Telegram messages",
+    "area": "Messaging & Notifications",
+    "description": "Send messages and alerts to chat apps, and build chat bots.",
+    "aliases": [
+        "slack",
+        "discord",
+        "telegram",
+        "chat bot",
+        "chat notifications"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-posthog",
+    "name": "laravel-rust-posthog",
+    "description": "PostHog client for Laravel for Rust: capture, identify, feature flags, persons, HogQL and insights.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "feature-flags"
+    ]
+}

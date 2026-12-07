@@ -4,6 +4,9 @@
     "description": "Laravel wrapper around OAuth 1 & OAuth 2 libraries.",
     "repository": "https://github.com/laravel/socialite",
     "first_party": true,
+    "capabilities": [
+        "social-login"
+    ],
     "ports": {
         "go": {
             "status": "built-in",
@@ -19,11 +22,13 @@
             "alternatives": [
                 {
                     "name": "laravel-socialite-providers",
-                    "url": "https://github.com/rivervo/laravel-socialite-providers"
+                    "url": "https://github.com/rivervo/laravel-socialite-providers",
+                    "relation": "plugin"
                 },
                 {
                     "name": "laravel-socialite",
-                    "url": "https://github.com/aproxtimedev/laravel-socialite-rust"
+                    "url": "https://github.com/aproxtimedev/laravel-socialite-rust",
+                    "relation": "port"
                 }
             ]
         }

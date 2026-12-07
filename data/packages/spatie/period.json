@@ -4,6 +4,9 @@
     "description": "Complex period comparisons",
     "repository": "https://github.com/spatie/period",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "ported",

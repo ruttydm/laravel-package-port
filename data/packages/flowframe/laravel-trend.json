@@ -4,6 +4,9 @@
     "description": "Easily generate model trends",
     "repository": "https://github.com/Flowframe/laravel-trend",
     "first_party": false,
+    "capabilities": [
+        "trends"
+    ],
     "ports": {
         "go": {
             "status": "ported",

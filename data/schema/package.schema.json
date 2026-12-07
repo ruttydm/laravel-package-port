@@ -2,38 +2,72 @@
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "title": "Laravel package port status",
     "type": "object",
-    "required": ["name", "description", "repository", "ports"],
+    "required": [
+        "name",
+        "description",
+        "repository",
+        "ports"
+    ],
     "additionalProperties": false,
     "properties": {
-        "$schema": { "type": "string" },
+        "$schema": {
+            "type": "string"
+        },
         "name": {
             "description": "The Composer package name. Must match the file path: data/packages/{vendor}/{package}.json",
             "type": "string",
             "pattern": "^[a-z0-9]([_.-]?[a-z0-9]+)*/[a-z0-9](([_.]|-{1,2})?[a-z0-9]+)*$"
         },
-        "description": { "type": "string" },
-        "repository": { "type": "string", "format": "uri" },
+        "description": {
+            "type": "string"
+        },
+        "repository": {
+            "type": "string",
+            "format": "uri"
+        },
         "first_party": {
             "description": "Maintained by the Laravel team (laravel/*, livewire/*, inertiajs/*)",
             "type": "boolean",
             "default": false
         },
-        "abandoned": { "type": "boolean", "default": false },
+        "abandoned": {
+            "type": "boolean",
+            "default": false
+        },
         "ports": {
             "description": "Keyed by language key from data/languages.json. Languages left out are treated as needing a port.",
             "type": "object",
-            "additionalProperties": { "$ref": "#/$defs/port" }
+            "additionalProperties": {
+                "$ref": "#/$defs/port"
+            }
+        },
+        "capabilities": {
+            "description": "Capability slugs from data/capabilities/, such as \"roles-and-permissions\". Ports and similar packages inherit them.",
+            "type": "array",
+            "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "uniqueItems": true
         }
     },
     "$defs": {
         "port": {
             "type": "object",
-            "required": ["status"],
+            "required": [
+                "status"
+            ],
             "additionalProperties": false,
             "properties": {
                 "status": {
                     "type": "string",
-                    "enum": ["ported", "in-progress", "built-in", "not-applicable", "needs-port"]
+                    "enum": [
+                        "ported",
+                        "in-progress",
+                        "built-in",
+                        "not-applicable",
+                        "needs-port"
+                    ]
                 },
                 "name": {
                     "description": "Name of the port, e.g. its crate or Go module name",
@@ -49,24 +83,66 @@
                     "type": "boolean",
                     "default": false
                 },
-                "notes": { "type": "string" },
+                "relation": {
+                    "description": "port (the default) when it ports this package; similar when it replaces it without being a port, such as a service's own Go SDK",
+                    "enum": ["port", "similar"],
+                    "default": "port"
+                },
+                "general_purpose": {
+                    "description": "true for a library not built for Laravel for Rust or Go",
+                    "type": "boolean",
+                    "default": false
+                },
+                "notes": {
+                    "type": "string"
+                },
                 "alternatives": {
-                    "description": "Other ports of the same package, listed under the main one",
+                    "description": "Other ports of, and packages similar to, this package, listed under the main one. Set \"relation\" on each.",
                     "type": "array",
                     "items": {
                         "type": "object",
-                        "required": ["name", "url"],
+                        "required": [
+                            "name",
+                            "url"
+                        ],
                         "additionalProperties": false,
                         "properties": {
-                            "name": { "type": "string" },
-                            "url": { "type": "string", "format": "uri" },
+                            "name": {
+                                "type": "string"
+                            },
+                            "url": {
+                                "type": "string",
+                                "format": "uri"
+                            },
                             "official": {
                                 "description": "true when the package's original author made this port. Leave it out for community ports.",
                                 "type": "boolean",
                                 "default": false
+                            },
+                            "relation": {
+                                "description": "port: a direct port that isn't the main entry. similar: covers the same need but isn't a port (the default). plugin: an add-on for a port of this package.",
+                                "type": "string",
+                                "enum": [
+                                    "port",
+                                    "similar",
+                                    "plugin"
+                                ]
+                            },
+                            "general_purpose": {
+                                "description": "true for a library that isn't built for Laravel for Rust or Go, such as casbin.",
+                                "type": "boolean",
+                                "default": false
+                            },
+                            "wire_compatible": {
+                                "description": "What it shares with the PHP package so both can run side by side, e.g. \"Same activity_log table and JSON properties\".",
+                                "type": "string"
                             }
                         }
                     }
+                },
+                "wire_compatible": {
+                    "description": "What it shares with the PHP package so both can run side by side, e.g. \"Same activity_log table and JSON properties\".",
+                    "type": "string"
                 }
             }
         }

@@ -4,6 +4,9 @@
     "description": "Add schemaless attributes to Eloquent models",
     "repository": "https://github.com/spatie/laravel-schemaless-attributes",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

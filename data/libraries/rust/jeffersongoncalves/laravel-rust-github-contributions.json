@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-github-contributions",
+    "name": "laravel-rust-github-contributions",
+    "description": "GitHub contribution calendar for Laravel for Rust: GraphQL to heatmap levels, cached, never throws.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

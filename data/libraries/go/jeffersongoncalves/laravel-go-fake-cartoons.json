@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-fake-cartoons",
+    "name": "github.com/jeffersongoncalves/laravel-go-fake-cartoons",
+    "description": "Cartoon company names (Planet Express, Krusty Krab, ACME...) for Laravel for Go model factories.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ]
+}

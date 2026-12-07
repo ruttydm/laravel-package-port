@@ -4,6 +4,9 @@
     "description": "An HTML Purifier / Sanitizer for Laravel",
     "repository": "https://github.com/stevebauman/purify",
     "first_party": false,
+    "capabilities": [
+        "xss-protection"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/microcosm-cc/bluemonday",
-                    "url": "https://github.com/microcosm-cc/bluemonday"
+                    "url": "https://github.com/microcosm-cc/bluemonday",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/purifier",
@@ -24,11 +29,14 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-purifier",
-            "url": "https://github.com/ozkanozcan/laravel-purifier-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "status": "needs-port",
+            "notes": "No direct port yet. `laravel-purifier` covers the same need but isn't a port of this package.",
             "alternatives": [
+                {
+                    "name": "laravel-purifier",
+                    "url": "https://github.com/ozkanozcan/laravel-purifier-rust",
+                    "relation": "similar"
+                },
                 {
                     "name": "laravel-rust-html-sanitizer",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer"

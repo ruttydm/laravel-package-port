@@ -4,6 +4,9 @@
     "description": "Crawl all internal links found on a website",
     "repository": "https://github.com/spatie/crawler",
     "first_party": false,
+    "capabilities": [
+        "web-crawling"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/gocolly/colly/v2",
-                    "url": "https://github.com/gocolly/colly"
+                    "url": "https://github.com/gocolly/colly",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

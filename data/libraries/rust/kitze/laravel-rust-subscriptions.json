@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-subscriptions",
+    "name": "laravel-rust-subscriptions",
+    "description": "Resilient recurring SaaS subscription entitlements, checkout reservation TTLs, outage grace periods, shared-org customer sync, and atomic multi-window account quotas for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "feature-flags"
+    ]
+}

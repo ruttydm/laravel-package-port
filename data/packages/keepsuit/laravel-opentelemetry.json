@@ -4,5 +4,8 @@
     "description": "OpenTelemetry integration for laravel",
     "repository": "https://github.com/keepsuit/laravel-opentelemetry",
     "first_party": false,
+    "capabilities": [
+        "tracing"
+    ],
     "ports": {}
 }

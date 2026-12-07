@@ -4,16 +4,22 @@
     "description": "This library adds a 'sendgrid' mail driver to Laravel.",
     "repository": "https://github.com/s-ichikawa/laravel-sendgrid-driver",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/sendgrid",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/sendgrid",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection.",
+            "relation": "similar",
+            "notes": "Adds a `sendgrid` mailer to the framework's mail, with the API key and endpoint from the environment, full message mapping, extra payload fields, `send_at` and dynamic templates. Covers about 95%.",
             "alternatives": [
                 {
                     "name": "github.com/sendgrid/sendgrid-go",
-                    "url": "https://github.com/sendgrid/sendgrid-go"
+                    "url": "https://github.com/sendgrid/sendgrid-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-sendgrid",
@@ -25,7 +31,8 @@
             "status": "ported",
             "name": "laravel-sendgrid",
             "url": "https://github.com/ozkanozcan/laravel-sendgrid-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "relation": "similar",
+            "notes": "Adds a `sendgrid` mail transport, with the API key and endpoint from the environment, full message mapping, extra payload fields, `send_at` and dynamic templates. Covers about 95%.",
             "alternatives": [
                 {
                     "name": "laravel-rust-sendgrid",

@@ -4,6 +4,9 @@
     "description": "Official Lettermint driver for Laravel",
     "repository": "https://github.com/lettermint/lettermint-laravel",
     "first_party": false,
+    "capabilities": [
+        "email"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

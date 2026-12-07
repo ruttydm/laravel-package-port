@@ -4,5 +4,8 @@
     "description": "Service for chunked upload with several js providers",
     "repository": "https://github.com/pionl/laravel-chunk-upload",
     "first_party": false,
+    "capabilities": [
+        "file-uploads"
+    ],
     "ports": {}
 }

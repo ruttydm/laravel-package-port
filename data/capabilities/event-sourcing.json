@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "event-sourcing",
+    "name": "Event sourcing",
+    "area": "Data & Eloquent",
+    "description": "Store changes as events and build state from them with projectors and aggregates.",
+    "aliases": [
+        "events",
+        "cqrs",
+        "aggregates",
+        "projectors"
+    ]
+}

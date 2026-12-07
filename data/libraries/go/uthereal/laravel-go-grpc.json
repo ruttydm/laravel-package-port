@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/uthereal/laravel-go-grpc",
+    "name": "github.com/uthereal/laravel-go-grpc",
+    "description": "Serve gRPC, gRPC-Web, and ConnectRPC in Laravel for Go, powered by Buf and Connect.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis"
+    ]
+}

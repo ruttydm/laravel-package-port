@@ -1,0 +1,22 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "advanced-queries",
+    "name": "Advanced queries and relationships",
+    "area": "Data & Eloquent",
+    "description": "Write joins, CTEs and database-specific SQL, and define relationships the ORM lacks, such as composite keys, deep has-many-through, JSON keys and single table inheritance.",
+    "aliases": [
+        "joins",
+        "cte",
+        "with recursive",
+        "postgresql",
+        "composite keys",
+        "has many deep",
+        "belongs to through",
+        "json relations",
+        "json columns",
+        "schemaless attributes",
+        "single table inheritance",
+        "sti",
+        "compoships"
+    ]
+}

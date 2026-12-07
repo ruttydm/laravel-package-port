@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-customer-io",
+    "name": "laravel-rust-customer-io",
+    "description": "Customer.io client for Laravel for Rust: Track API (identify, events) and App API (campaigns, transactional email).",
+    "status": "ported",
+    "capabilities": [
+        "newsletters",
+        "email"
+    ]
+}

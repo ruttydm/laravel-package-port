@@ -4,6 +4,9 @@
     "description": "Simple QrCode is a QR code generator made for Laravel.",
     "repository": "https://github.com/SimpleSoftwareIO/simple-qrcode",
     "first_party": false,
+    "capabilities": [
+        "qr-codes-and-barcodes"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
-                    "url": "https://github.com/yeqown/go-qrcode"
+                    "url": "https://github.com/yeqown/go-qrcode",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/qrcode",
@@ -27,17 +32,18 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-qrcode",
-            "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "name": "laravel-rust-qrcode",
+            "url": "https://github.com/bowerbird-si/laravel-rust-qrcode",
+            "notes": "Bowerbird community port v0.1.1 (alpha) on Laravel for Rust 0.2, checked against 83 PHP fixtures. Its parity matrix lists SVG, PNG and EPS output, sizes, colors, error correction, the data helpers and email embedding as covered or diverged; module styles, eye styles, gradients and logo merges are planned.",
             "alternatives": [
+                {
+                    "name": "laravel-qrcode",
+                    "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
+                    "relation": "similar"
+                },
                 {
                     "name": "linkxtr-qrcode",
                     "url": "https://github.com/Linkxtr/linkxtr-qrcode"
-                },
-                {
-                    "name": "laravel-rust-qrcode",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-qrcode"
                 }
             ]
         }

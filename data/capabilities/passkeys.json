@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "passkeys",
+    "name": "Passkeys",
+    "area": "Auth",
+    "description": "Let users log in with passkeys instead of passwords.",
+    "aliases": [
+        "webauthn",
+        "fido2",
+        "passwordless",
+        "security keys"
+    ]
+}

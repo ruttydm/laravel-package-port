@@ -4,6 +4,9 @@
     "description": "A Laravel package for creating shortened URLs for your web apps.",
     "repository": "https://github.com/ash-jc-allen/short-url",
     "first_party": false,
+    "capabilities": [
+        "redirects"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

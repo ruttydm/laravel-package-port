@@ -4,6 +4,9 @@
     "description": "Send a message to Slack",
     "repository": "https://github.com/spatie/laravel-slack-alerts",
     "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "invoicing",
+    "name": "Invoicing and accounting",
+    "area": "Payments & Commerce",
+    "description": "Issue invoices and keep double-entry ledgers.",
+    "aliases": [
+        "invoices",
+        "billing",
+        "receipts",
+        "ledger",
+        "double entry",
+        "bookkeeping",
+        "ifrs"
+    ]
+}

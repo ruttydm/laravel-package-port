@@ -9,12 +9,36 @@
             "name": "popular-rs",
             "url": "https://github.com/acme/popular-rs",
             "official": true,
-            "alternatives": [{ "name": "popular-community", "url": "https://github.com/someone/popular-community" }]
+            "alternatives": [
+                {
+                    "name": "popular-community",
+                    "url": "https://github.com/someone/popular-community"
+                },
+                {
+                    "name": "auth-crate",
+                    "url": "https://github.com/other/auth-crate",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
         },
         "go": {
             "status": "in-progress",
             "url": "https://github.com/someone/popular-go",
-            "alternatives": [{ "name": "popular-go-sdk", "url": "https://github.com/acme/popular-go-sdk", "official": true }]
+            "alternatives": [
+                {
+                    "name": "popular-go-sdk",
+                    "url": "https://github.com/acme/popular-go-sdk",
+                    "official": true
+                },
+                {
+                    "name": "github.com/someone/go-kit/auth",
+                    "url": "https://github.com/someone/go-kit/tree/main/auth/"
+                }
+            ]
         }
-    }
+    },
+    "capabilities": [
+        "authentication"
+    ]
 }

@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "trends",
+    "name": "Trends and aggregates",
+    "area": "Data & Eloquent",
+    "description": "Count or sum records per day, week or month for charts.",
+    "aliases": [
+        "charts",
+        "time series",
+        "statistics",
+        "reporting"
+    ]
+}

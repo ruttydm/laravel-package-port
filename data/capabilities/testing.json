@@ -1,0 +1,18 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "testing",
+    "name": "Testing helpers",
+    "area": "Developer Tools & Testing",
+    "description": "Helpers and fakes for writing tests.",
+    "aliases": [
+        "tests",
+        "pest",
+        "phpunit",
+        "fakes",
+        "assertions"
+    ],
+    "built_in": {
+        "rust": "Write tests with `#[laravel::test]` and run them with `cargo test`; the framework's test client, assertions and fakes cover HTTP, the database, mail, queues and storage.",
+        "go": "Run tests with `go test`; the framework's test client, assertions and fakes cover HTTP, the database, mail, queues and storage."
+    }
+}

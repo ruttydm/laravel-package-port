@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/dev-waheed/laravel-shopkit",
+    "name": "laravel-shopkit",
+    "description": "Build Shopify apps in Rust: session-token auth, expiring tokens, webhooks, billing and every extension type for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks",
+        "subscription-billing"
+    ]
+}

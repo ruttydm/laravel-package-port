@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "web-analytics",
+    "name": "Web analytics",
+    "area": "SEO & Content",
+    "description": "Track or read visitor, conversion and revenue analytics.",
+    "aliases": [
+        "google analytics",
+        "analytics",
+        "tracking",
+        "funnel"
+    ]
+}

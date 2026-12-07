@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-convertkit",
+    "name": "laravel-rust-convertkit",
+    "description": "ConvertKit (Kit) API v3 client for Laravel for Rust: subscribers, forms, sequences, tags and broadcasts.",
+    "status": "ported",
+    "capabilities": [
+        "newsletters",
+        "api-clients"
+    ]
+}

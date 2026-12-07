@@ -5,6 +5,9 @@
     "repository": "https://github.com/beyondcode/laravel-websockets",
     "first_party": false,
     "abandoned": true,
+    "capabilities": [
+        "websockets"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

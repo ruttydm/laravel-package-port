@@ -4,6 +4,9 @@
     "description": "Retrieve a user's location by their IP Address",
     "repository": "https://github.com/stevebauman/location",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/oschwald/geoip2-golang/v2",
-                    "url": "https://github.com/oschwald/geoip2-golang"
+                    "url": "https://github.com/oschwald/geoip2-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/geoip",
@@ -23,11 +28,14 @@
             "status": "ported",
             "name": "laravel-geoip",
             "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "relation": "similar",
+            "notes": "Covers about 78%: the request's location, lookups by IP, MaxMind database and web service, ipinfo and ip-api drivers, fallbacks, custom drivers, locales and an update command. Not covered: the other four drivers, `fake()` and sharing the database through a disk.",
             "alternatives": [
                 {
                     "name": "maxminddb",
-                    "url": "https://github.com/oschwald/maxminddb-rust"
+                    "url": "https://github.com/oschwald/maxminddb-rust",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

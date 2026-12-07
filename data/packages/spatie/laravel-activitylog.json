@@ -4,6 +4,9 @@
     "description": "A very simple activity logger to monitor the users of your website or application",
     "repository": "https://github.com/spatie/laravel-activitylog",
     "first_party": false,
+    "capabilities": [
+        "activity-log"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -26,7 +29,8 @@
             "alternatives": [
                 {
                     "name": "laravel-activitylog",
-                    "url": "https://github.com/rivervo/laravel-activitylog"
+                    "url": "https://github.com/rivervo/laravel-activitylog",
+                    "relation": "port"
                 }
             ]
         }

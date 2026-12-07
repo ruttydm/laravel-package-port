@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-github-contributions",
+    "name": "github.com/jeffersongoncalves/laravel-go-github-contributions",
+    "description": "GitHub contribution calendar for Laravel for Go: one GraphQL call mapped to column-major levels 0-4 for a heatmap, cached per login.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

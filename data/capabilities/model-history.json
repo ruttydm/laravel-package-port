@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "model-history",
+    "name": "History, drafts and soft deletes",
+    "area": "Data & Eloquent",
+    "description": "Keep the history of a record's changes, save drafts, and soft-delete rows with cascades.",
+    "aliases": [
+        "revisions",
+        "versioning",
+        "drafts",
+        "revisionable",
+        "soft deletes",
+        "cascade soft deletes",
+        "trash",
+        "restore"
+    ]
+}

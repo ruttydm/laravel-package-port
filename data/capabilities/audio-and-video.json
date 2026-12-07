@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "audio-and-video",
+    "name": "Audio and video processing",
+    "area": "Files & Media",
+    "description": "Convert, trim and stream audio and video files.",
+    "aliases": [
+        "ffmpeg",
+        "video",
+        "transcoding",
+        "hls"
+    ]
+}

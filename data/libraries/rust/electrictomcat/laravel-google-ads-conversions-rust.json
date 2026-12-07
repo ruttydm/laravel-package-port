@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/electrictomcat/laravel-google-ads-conversions-rust",
+    "name": "laravel-google-ads-conversions",
+    "description": "Drop-in offline conversion tracking for Laravel for Rust: captures GCLIDs, GBRAIDs, and WBRAIDs from ad clicks, buffers conversions in cache, and uploads them to the Google Data Manager & Google Ads APIs.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ]
+}

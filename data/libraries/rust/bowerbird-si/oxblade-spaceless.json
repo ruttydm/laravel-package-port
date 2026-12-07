@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-spaceless",
+    "name": "oxblade-spaceless",
+    "description": "Rust port of hedronium/spaceless-blade: remove whitespace between HTML tags with the @spaceless directive for oxblade.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

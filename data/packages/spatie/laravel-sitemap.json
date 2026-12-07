@@ -4,6 +4,9 @@
     "description": "Create and generate sitemaps with ease",
     "repository": "https://github.com/spatie/laravel-sitemap",
     "first_party": false,
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -26,7 +29,8 @@
             "alternatives": [
                 {
                     "name": "laravel-sitemap",
-                    "url": "https://github.com/rivervo/laravel-sitemap"
+                    "url": "https://github.com/rivervo/laravel-sitemap",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-sitemaps",

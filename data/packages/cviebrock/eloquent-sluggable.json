@@ -4,12 +4,16 @@
     "description": "Easy creation of slugs for your Eloquent models in Laravel",
     "repository": "https://github.com/cviebrock/eloquent-sluggable",
     "first_party": false,
+    "capabilities": [
+        "slugs"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/slug",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/slug",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
+            "relation": "similar",
+            "notes": "Covers about 80%: slugs on create from one or more fields, unique suffixes, scoped uniqueness, the separator, length and reserved-word options, and slug previews. Not covered: several slug columns per model, slugging events and custom suffix callbacks."
         },
         "rust": {
             "status": "ported",

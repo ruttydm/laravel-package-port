@@ -4,6 +4,9 @@
     "description": "Generate TypeScript representations of your Laravel actions and routes.",
     "repository": "https://github.com/laravel/wayfinder",
     "first_party": true,
+    "capabilities": [
+        "javascript-integration"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,17 +16,19 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-rust-typegen",
-            "url": "https://github.com/ivanfuhr/laravel-rust-typegen",
-            "notes": "Generates TypeScript types and route functions; not a direct port.",
+            "name": "laravel-rust-wayfinder",
+            "url": "https://github.com/bastianhenneberg/laravel-rust-wayfinder",
+            "relation": "similar",
+            "notes": "Adapted from the Wayfinder draft for Laravel for Rust, with the same import paths and `{ url, method }` shape. Covers about 85%: per-handler functions, verb methods, parameters, `query`/`mergeQuery`, `.form` and a generate command with `--check`. Not covered: named-route modules, model objects as parameters, several routes per handler and regenerating from Vite.",
             "alternatives": [
+                {
+                    "name": "laravel-rust-typegen",
+                    "url": "https://github.com/ivanfuhr/laravel-rust-typegen",
+                    "relation": "similar"
+                },
                 {
                     "name": "laravel-rust-typescript-bridge",
                     "url": "https://github.com/n7olkachev/laravel-rust-typescript-bridge"
-                },
-                {
-                    "name": "laravel-rust-wayfinder",
-                    "url": "https://github.com/bastianhenneberg/laravel-rust-wayfinder"
                 }
             ]
         }

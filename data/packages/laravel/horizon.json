@@ -4,6 +4,10 @@
     "description": "Dashboard and code-driven configuration for Laravel queues.",
     "repository": "https://github.com/laravel/horizon",
     "first_party": true,
+    "capabilities": [
+        "message-queues",
+        "application-monitoring"
+    ],
     "ports": {
         "go": {
             "status": "ported",

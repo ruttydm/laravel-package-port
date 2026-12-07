@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-national-ids-rust",
+    "name": "laravel-national-ids",
+    "description": "National ID, tax ID and company registry number validation (TR, BR, ES, IT, FR, DE and more) for Laravel for Rust: offline checksum and format checks, validation rule and masking.",
+    "status": "ported",
+    "capabilities": [
+        "validation"
+    ]
+}

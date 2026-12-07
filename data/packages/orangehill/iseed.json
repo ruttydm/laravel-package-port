@@ -4,6 +4,9 @@
     "description": "Generate a new Laravel database seed file based on data from the existing database table.",
     "repository": "https://github.com/orangehill/iseed",
     "first_party": false,
+    "capabilities": [
+        "database-reverse-engineering"
+    ],
     "ports": {
         "go": {
             "status": "ported",

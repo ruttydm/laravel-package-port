@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-mailgun-rust",
+    "name": "laravel-mailgun",
+    "description": "Mailgun mail transport for Laravel for Rust, with a framework-independent Mailgun send API client.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

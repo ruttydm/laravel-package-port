@@ -4,5 +4,8 @@
     "description": "Just better defaults for your Laravel projects.",
     "repository": "https://github.com/nunomaduro/essentials",
     "first_party": false,
+    "capabilities": [
+        "application-architecture"
+    ],
     "ports": {}
 }

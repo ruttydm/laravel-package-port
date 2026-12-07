@@ -4,6 +4,10 @@
     "description": "Adds phone number functionality to Laravel based on Google's libphonenumber API.",
     "repository": "https://github.com/Propaganistas/Laravel-Phone",
     "first_party": false,
+    "capabilities": [
+        "phone-numbers-and-addresses",
+        "validation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,19 +17,24 @@
             "alternatives": [
                 {
                     "name": "github.com/nyaruka/phonenumbers/v2",
-                    "url": "https://github.com/nyaruka/phonenumbers"
+                    "url": "https://github.com/nyaruka/phonenumbers",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/orhan17/laravel-phone-go",
-                    "url": "https://github.com/orhan17/laravel-phone-go"
+                    "url": "https://github.com/orhan17/laravel-phone-go",
+                    "relation": "port"
                 },
                 {
                     "name": "github.com/bowerbird-si/laravel-go-phone",
-                    "url": "https://github.com/bowerbird-si/laravel-go-phone"
+                    "url": "https://github.com/bowerbird-si/laravel-go-phone",
+                    "relation": "port"
                 },
                 {
                     "name": "github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
-                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules"
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "relation": "similar"
                 }
             ]
         },
@@ -36,7 +45,8 @@
             "alternatives": [
                 {
                     "name": "laravel-rust-phone",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-phone"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-phone",
+                    "relation": "port"
                 }
             ]
         }

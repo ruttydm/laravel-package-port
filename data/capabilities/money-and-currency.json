@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "money-and-currency",
+    "name": "Money and currency",
+    "area": "Payments & Commerce",
+    "description": "Store, format and convert money amounts.",
+    "aliases": [
+        "money",
+        "currency",
+        "decimal",
+        "exchange rates"
+    ]
+}

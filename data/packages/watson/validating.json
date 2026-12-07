@@ -4,6 +4,9 @@
     "description": "Eloquent model validating trait.",
     "repository": "https://github.com/dwightwatson/validating",
     "first_party": false,
+    "capabilities": [
+        "validation"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

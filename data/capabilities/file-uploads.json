@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "file-uploads",
+    "name": "File uploads and attachments",
+    "area": "Files & Media",
+    "description": "Accept large or chunked uploads, manage uploaded files, and attach files to records.",
+    "aliases": [
+        "chunked upload",
+        "resumable upload",
+        "file manager",
+        "media library",
+        "attachments",
+        "active storage"
+    ]
+}

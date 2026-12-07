@@ -1,0 +1,6 @@
+{
+    "language": "rust",
+    "url": "https://github.com/someone/unreleased-auth",
+    "name": "unreleased-auth",
+    "capabilities": ["authentication"]
+}

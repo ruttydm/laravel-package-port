@@ -4,16 +4,22 @@
     "description": "Provides Twilio notification channel for Laravel",
     "repository": "https://github.com/laravel-notification-channels/twilio",
     "first_party": false,
+    "capabilities": [
+        "sms"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection.",
+            "relation": "similar",
+            "notes": "Covers about 95%: a `twilio` notification channel for SMS, MMS, content templates, WhatsApp and calls, the same environment variables, ignored error codes and notifiable routing. Its README says it hasn't been tried against a live Twilio account.",
             "alternatives": [
                 {
                     "name": "github.com/twilio/twilio-go",
-                    "url": "https://github.com/twilio/twilio-go"
+                    "url": "https://github.com/twilio/twilio-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

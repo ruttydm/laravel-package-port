@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/axvilab/laravel-comments-rs",
+    "name": "laravel-comments",
+    "description": "Comments for Laravel for Rust models: threads on laravel-nestedset, moderation, reactions, mentions, events.",
+    "status": "ported",
+    "capabilities": [
+        "trees-and-hierarchies"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/axvilab/laravel-nestedset-rs"
+        }
+    ]
+}

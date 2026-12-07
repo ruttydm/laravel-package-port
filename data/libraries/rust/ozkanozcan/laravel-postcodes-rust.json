@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-postcodes-rust",
+    "name": "laravel-postcodes",
+    "description": "Postal code validation, formatting and an optional GeoNames lookup for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses",
+        "validation"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-mail-kit",
+    "name": "laravel-rust-mail-kit",
+    "description": "Async SMTP transport, local-dev /_mail preview inbox, and branded transactional HTML/text email templates for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "local-development"
+    ]
+}

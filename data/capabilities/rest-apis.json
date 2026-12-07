@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "rest-apis",
+    "name": "REST APIs and resources",
+    "area": "APIs",
+    "description": "Build REST or JSON:API endpoints and shape models into consistent responses.",
+    "aliases": [
+        "json:api",
+        "jsonapi",
+        "rest",
+        "crud api",
+        "transformers",
+        "resources",
+        "serializers",
+        "fractal"
+    ]
+}

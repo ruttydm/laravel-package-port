@@ -4,6 +4,10 @@
     "description": "Disposable email validator",
     "repository": "https://github.com/Propaganistas/Laravel-Disposable-Email",
     "first_party": false,
+    "capabilities": [
+        "bot-protection",
+        "validation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,11 +17,14 @@
             "alternatives": [
                 {
                     "name": "github.com/AfterShip/email-verifier",
-                    "url": "https://github.com/AfterShip/email-verifier"
+                    "url": "https://github.com/AfterShip/email-verifier",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/bowerbird-si/laravel-go-disposable-domains",
-                    "url": "https://github.com/bowerbird-si/laravel-go-disposable-domains"
+                    "url": "https://github.com/bowerbird-si/laravel-go-disposable-domains",
+                    "relation": "port"
                 }
             ]
         },
@@ -32,7 +39,8 @@
                 },
                 {
                     "name": "laravel-rust-disposable-domains",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-disposable-domains"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-disposable-domains",
+                    "relation": "port"
                 }
             ]
         }

@@ -4,6 +4,9 @@
     "description": "Simple, extensible and powerful enumeration implementation for Laravel.",
     "repository": "https://github.com/BenSampo/laravel-enum",
     "first_party": false,
+    "capabilities": [
+        "enums-and-states"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

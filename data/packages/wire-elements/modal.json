@@ -4,6 +4,10 @@
     "description": "Laravel Livewire modal component",
     "repository": "https://github.com/wire-elements/modal",
     "first_party": false,
+    "capabilities": [
+        "ui-components",
+        "reactive-components"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

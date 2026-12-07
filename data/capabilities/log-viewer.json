@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "log-viewer",
+    "name": "Log viewing",
+    "area": "Observability & Debugging",
+    "description": "Browse, search and tail application logs.",
+    "aliases": [
+        "logs",
+        "tail",
+        "pail",
+        "log viewer"
+    ],
+    "built_in": {
+        "go": "Logs go to stderr by default and stream in your terminal under `laravel dev`.",
+        "rust": "Logs go to stderr by default and stream in your terminal under `laravel dev`."
+    }
+}

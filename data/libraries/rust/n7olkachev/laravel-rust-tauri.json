@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/n7olkachev/laravel-rust-tauri",
+    "name": "laravel-rust-tauri",
+    "description": "Build native macOS, Windows, and Linux desktop apps with Laravel for Rust and Tauri v2 — single Rust binary, OS WebView, zero Electron.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

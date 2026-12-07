@@ -4,6 +4,9 @@
     "description": "The Unofficial Telegram Bot API PHP SDK",
     "repository": "https://github.com/irazasyed/telegram-bot-sdk",
     "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,11 +16,15 @@
             "alternatives": [
                 {
                     "name": "github.com/go-telegram/bot",
-                    "url": "https://github.com/go-telegram/bot"
+                    "url": "https://github.com/go-telegram/bot",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/mymmrac/telego",
-                    "url": "https://github.com/mymmrac/telego"
+                    "url": "https://github.com/mymmrac/telego",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/pepperfm/laravel-telegraph-go",
@@ -33,11 +40,15 @@
             "alternatives": [
                 {
                     "name": "teloxide",
-                    "url": "https://github.com/teloxide/teloxide"
+                    "url": "https://github.com/teloxide/teloxide",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "frankenstein",
-                    "url": "https://github.com/ayrat555/frankenstein"
+                    "url": "https://github.com/ayrat555/frankenstein",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-telegraph",

@@ -4,6 +4,9 @@
     "description": "Laravel wrapper for PHP GraphQL",
     "repository": "https://github.com/rebing/graphql-laravel",
     "first_party": false,
+    "capabilities": [
+        "graphql"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,11 +14,15 @@
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
-                    "url": "https://github.com/99designs/gqlgen"
+                    "url": "https://github.com/99designs/gqlgen",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/graph-gophers/graphql-go",
-                    "url": "https://github.com/graph-gophers/graphql-go"
+                    "url": "https://github.com/graph-gophers/graphql-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -25,11 +32,15 @@
             "alternatives": [
                 {
                     "name": "async-graphql",
-                    "url": "https://github.com/async-graphql/async-graphql"
+                    "url": "https://github.com/async-graphql/async-graphql",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "juniper",
-                    "url": "https://github.com/graphql-rust/juniper"
+                    "url": "https://github.com/graphql-rust/juniper",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

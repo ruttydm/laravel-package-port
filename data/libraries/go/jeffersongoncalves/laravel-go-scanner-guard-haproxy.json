@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy",
+    "name": "github.com/jeffersongoncalves/laravel-go-scanner-guard-haproxy",
+    "description": "HAProxy denylist sink for Laravel for Go Scanner Guard: writes banned IPs to an ACL file and reloads HAProxy.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-scanner-guard"
+        }
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Make your Laravel app usable by multiple tenants",
     "repository": "https://github.com/spatie/laravel-multitenancy",
     "first_party": false,
+    "capabilities": [
+        "multi-tenancy"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

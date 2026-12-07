@@ -4,6 +4,9 @@
     "description": "Manage Mailcoach, MailChimp, MailerLite and Brevo newsletters in Laravel",
     "repository": "https://github.com/spatie/laravel-newsletter",
     "first_party": false,
+    "capabilities": [
+        "newsletters"
+    ],
     "ports": {
         "go": {
             "status": "ported",

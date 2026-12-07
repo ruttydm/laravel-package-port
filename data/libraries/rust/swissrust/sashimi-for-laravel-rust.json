@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/sashimi-for-laravel-rust",
+    "name": "sashimi-for-laravel-rust",
+    "description": "Models without a database for Laravel for Rust: rows that live in your code or in a JSON or CSV file, typed, indexed, and in memory.",
+    "status": "ported",
+    "capabilities": [
+        "data-objects"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "calebporzio/sushi"
+        }
+    ]
+}

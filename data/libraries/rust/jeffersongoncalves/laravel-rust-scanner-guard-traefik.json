@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik",
+    "name": "laravel-rust-scanner-guard-traefik",
+    "description": "Traefik integration for laravel-rust-scanner-guard: banned IPs as a denyip middleware, through the file or the HTTP provider.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-scanner-guard"
+        }
+    ]
+}

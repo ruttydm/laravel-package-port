@@ -4,6 +4,9 @@
     "description": "A fluent builder Schema.org types and ld+json generator",
     "repository": "https://github.com/spatie/schema-org",
     "first_party": false,
+    "capabilities": [
+        "seo-meta-tags"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/edulazaro/lararand-rust",
+    "name": "lararand",
+    "description": "Randomness for Laravel for Rust with the source as a config line: quantum vacuum noise from the ANU, atmospheric noise from random.org, or the system CSPRNG, chained with fallbacks.",
+    "status": "ported",
+    "capabilities": [
+        "unique-ids"
+    ]
+}

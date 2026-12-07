@@ -4,6 +4,9 @@
     "description": "Laravel localization package",
     "repository": "https://github.com/edulazaro/laratext",
     "first_party": false,
+    "capabilities": [
+        "translations"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

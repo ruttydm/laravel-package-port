@@ -4,6 +4,9 @@
     "description": "A beautiful error page for Laravel applications.",
     "repository": "https://github.com/spatie/laravel-ignition",
     "first_party": false,
+    "capabilities": [
+        "error-pages"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

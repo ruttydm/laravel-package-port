@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/uthereal/scheme-generator-laravel-go",
+    "name": "github.com/uthereal/scheme-generator-laravel-go",
+    "description": "Laravel for Go integration for Scheme (PostgreSQL codegen and runtime adapter).",
+    "status": "ported",
+    "capabilities": [
+        "database-reverse-engineering",
+        "advanced-queries"
+    ]
+}

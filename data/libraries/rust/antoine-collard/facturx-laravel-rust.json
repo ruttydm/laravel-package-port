@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/antoine-collard/facturx-laravel-rust",
+    "name": "facturx-laravel-rust",
+    "description": "French e-invoicing for Laravel for Rust: Factur-X / ZUGFeRD PDF/A-3 e-invoices checked against EN 16931 and the official French rules (FNFE-MPE FR CTC), with credit notes, deposits, gap-free numbering and validation of received invoices.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "pdf-generation"
+    ]
+}

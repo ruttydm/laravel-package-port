@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-segment",
+    "name": "laravel-rust-segment",
+    "description": "Segment client for Laravel for Rust: track, identify, page, batch and Profile API traits/events.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

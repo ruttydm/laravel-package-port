@@ -1,0 +1,6 @@
+{
+    "slug": "queues",
+    "name": "Queues",
+    "area": "Infrastructure",
+    "description": "Run jobs in the background."
+}

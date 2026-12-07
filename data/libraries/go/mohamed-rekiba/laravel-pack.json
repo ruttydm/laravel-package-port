@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mohamed-rekiba/laravel-pack",
+    "name": "github.com/mohamed-rekiba/laravel-pack",
+    "description": "Build a Laravel for Go or Laravel for Rust app into one binary or a desktop app, and pack it for Linux, Windows, and macOS from one config file.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

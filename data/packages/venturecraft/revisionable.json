@@ -4,6 +4,9 @@
     "description": "Keep a revision history for your models without thinking, created as a package for use with Laravel",
     "repository": "https://github.com/VentureCraft/revisionable",
     "first_party": false,
+    "capabilities": [
+        "model-history"
+    ],
     "ports": {
         "go": {
             "status": "ported",

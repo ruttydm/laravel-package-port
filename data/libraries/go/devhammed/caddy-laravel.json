@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/devhammed/caddy-laravel",
+    "name": "github.com/devhammed/caddy-laravel",
+    "description": "A Caddy HTTP handler for serving Laravel for Go applications.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

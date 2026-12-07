@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/devfaysal/laravel-bangladesh-geocode-rust",
+    "name": "laravel-bangladesh-geocode",
+    "description": ".",
+    "status": "ported",
+    "capabilities": [
+        "geolocation",
+        "phone-numbers-and-addresses"
+    ]
+}

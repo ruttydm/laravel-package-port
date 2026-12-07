@@ -1,0 +1,12 @@
+{
+    "language": "go",
+    "url": "https://github.com/someone/go-kit/tree/main/auth",
+    "name": "github.com/someone/go-kit/auth",
+    "description": "Native login for Laravel for Go.",
+    "capabilities": ["authentication"],
+    "relations": [
+        { "type": "similar-to", "target": "acme/popular" },
+        { "type": "wire-compatible-with", "target": "acme/popular", "notes": "Same users table" }
+    ],
+    "verified": [{ "by": "Reviewer", "on": "2026-12-01", "notes": "Ran the README example" }]
+}

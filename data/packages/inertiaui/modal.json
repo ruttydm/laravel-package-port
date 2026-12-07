@@ -4,6 +4,9 @@
     "description": "Modals and slideovers for Laravel + Inertia.js",
     "repository": "https://github.com/inertiaui/modal",
     "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "ported",

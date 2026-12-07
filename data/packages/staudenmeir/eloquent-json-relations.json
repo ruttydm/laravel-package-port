@@ -4,6 +4,9 @@
     "description": "Laravel Eloquent relationships with JSON keys",
     "repository": "https://github.com/staudenmeir/eloquent-json-relations",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "rust": {
             "status": "needs-port",

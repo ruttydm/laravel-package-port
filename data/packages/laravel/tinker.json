@@ -4,6 +4,9 @@
     "description": "Powerful REPL for the Laravel framework.",
     "repository": "https://github.com/laravel/tinker",
     "first_party": true,
+    "capabilities": [
+        "console-commands"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

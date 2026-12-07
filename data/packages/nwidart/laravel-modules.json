@@ -4,6 +4,9 @@
     "description": "Laravel Module management",
     "repository": "https://github.com/nWidart/laravel-modules",
     "first_party": false,
+    "capabilities": [
+        "application-architecture"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

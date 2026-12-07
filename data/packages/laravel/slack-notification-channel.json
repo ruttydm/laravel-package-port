@@ -4,6 +4,9 @@
     "description": "Slack Notification Channel for laravel.",
     "repository": "https://github.com/laravel/slack-notification-channel",
     "first_party": true,
+    "capabilities": [
+        "chat-notifications"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

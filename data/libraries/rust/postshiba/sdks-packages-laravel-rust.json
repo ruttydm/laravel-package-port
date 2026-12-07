@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/postshiba/sdks/tree/main/packages/laravel-rust",
+    "name": "postshiba-laravel",
+    "description": "PostShiba mail driver for Laravel for Rust, with API calls and verified delivery webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "webhooks"
+    ]
+}

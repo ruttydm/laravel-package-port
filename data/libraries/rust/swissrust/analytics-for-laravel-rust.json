@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/analytics-for-laravel-rust",
+    "name": "analytics-for-laravel-rust",
+    "description": "Self-hosted, privacy-friendly web analytics for Laravel for Rust: counted on the server without cookies, with real-user speed, events, goals, funnels, a dashboard, and tools for AI agents.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

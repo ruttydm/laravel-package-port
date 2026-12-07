@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics",
+    "name": "laravel-rust-adobe-analytics",
+    "description": "Adobe Analytics 2.0 API client for Laravel for Rust: report suites, dimensions, metrics, segments and reports, with cached OAuth server-to-server tokens.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ]
+}

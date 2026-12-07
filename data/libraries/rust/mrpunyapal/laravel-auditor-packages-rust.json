@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/mrpunyapal/laravel-auditor/tree/main/packages/rust",
+    "name": "laravel-auditor",
+    "description": "Evidence-first structural auditing of Laravel for Rust applications for AI coding agents.",
+    "status": "ported",
+    "capabilities": [
+        "static-analysis",
+        "ai-coding-assistants"
+    ]
+}

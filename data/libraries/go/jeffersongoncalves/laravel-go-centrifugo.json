@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-centrifugo",
+    "name": "github.com/jeffersongoncalves/laravel-go-centrifugo",
+    "description": "Centrifugo client for Laravel for Go: broadcast through the server API and sign HS256 connection/subscription JWTs.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ]
+}

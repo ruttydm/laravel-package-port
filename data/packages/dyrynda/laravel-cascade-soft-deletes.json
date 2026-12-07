@@ -4,5 +4,8 @@
     "description": "Cascading deletes for Eloquent models that implement soft deletes",
     "repository": "https://github.com/michaeldyrynda/laravel-cascade-soft-deletes",
     "first_party": false,
+    "capabilities": [
+        "model-history"
+    ],
     "ports": {}
 }

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-centrifugo",
+    "name": "laravel-rust-centrifugo",
+    "description": "Centrifugo client for Laravel for Rust: server API broadcasts and HS256 connection and subscription tokens.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ]
+}

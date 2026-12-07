@@ -4,6 +4,9 @@
     "description": "A Laravel library for Salesforce",
     "repository": "https://github.com/omniphx/forrest",
     "first_party": false,
+    "capabilities": [
+        "api-clients"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,11 +14,14 @@
             "alternatives": [
                 {
                     "name": "github.com/k-capehart/go-salesforce/v3",
-                    "url": "https://github.com/k-capehart/go-salesforce"
+                    "url": "https://github.com/k-capehart/go-salesforce",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-salesforce",
-                    "url": "https://github.com/jeffersongoncalves/laravel-go-salesforce"
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-salesforce",
+                    "relation": "similar"
                 }
             ]
         },
@@ -25,11 +31,15 @@
             "alternatives": [
                 {
                     "name": "salesforce_core",
-                    "url": "https://github.com/connve/salesforce-rs"
+                    "url": "https://github.com/connve/salesforce-rs",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "salesforce-client",
-                    "url": "https://github.com/Alkaness/salesforce-client"
+                    "url": "https://github.com/Alkaness/salesforce-client",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-rust-salesforce",

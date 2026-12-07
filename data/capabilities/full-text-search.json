@@ -1,0 +1,20 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "full-text-search",
+    "name": "Full-text search",
+    "area": "Search",
+    "description": "Search your models or your site's pages by text, with engines such as Meilisearch, Typesense or the database.",
+    "aliases": [
+        "search",
+        "scout",
+        "meilisearch",
+        "typesense",
+        "algolia",
+        "elasticsearch",
+        "site search"
+    ],
+    "built_in": {
+        "go": "Full-text and semantic search over models ships with Laravel for Go, with database, Meilisearch, Typesense and Turbopuffer engines.",
+        "rust": "Full-text search over models ships with Laravel for Rust."
+    }
+}

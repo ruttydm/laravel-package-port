@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "screenshots",
+    "name": "Screenshots",
+    "area": "Documents & Export",
+    "description": "Render a web page or HTML to an image with a headless browser.",
+    "aliases": [
+        "headless chrome",
+        "puppeteer",
+        "browsershot",
+        "html to image"
+    ]
+}

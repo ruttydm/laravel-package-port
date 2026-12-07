@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "security-audits",
+    "name": "Security audits",
+    "area": "Security",
+    "description": "Check dependencies and configuration for known vulnerabilities before you deploy.",
+    "aliases": [
+        "vulnerability scan",
+        "composer audit",
+        "cargo audit",
+        "govulncheck",
+        "ci security"
+    ]
+}

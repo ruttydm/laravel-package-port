@@ -4,6 +4,10 @@
     "description": "Laravel SDK for Bento",
     "repository": "https://github.com/bentonow/bento-laravel-sdk",
     "first_party": false,
+    "capabilities": [
+        "newsletters",
+        "email"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

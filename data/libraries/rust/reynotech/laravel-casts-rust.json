@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/reynotech/laravel-casts-rust",
+    "name": "laravel-casts",
+    "description": "Eloquent-style attribute casts for Laravel for Rust models: DateCast and DateTimeCast in PHP date formats.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

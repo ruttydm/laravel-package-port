@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-created-by",
+    "name": "laravel-rust-created-by",
+    "description": "Track which user created, updated, deleted or restored a model in Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log",
+        "model-history"
+    ]
+}

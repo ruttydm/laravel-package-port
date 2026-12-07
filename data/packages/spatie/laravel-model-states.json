@@ -4,6 +4,9 @@
     "description": "State support for Eloquent models",
     "repository": "https://github.com/spatie/laravel-model-states",
     "first_party": false,
+    "capabilities": [
+        "enums-and-states"
+    ],
     "ports": {
         "go": {
             "status": "ported",

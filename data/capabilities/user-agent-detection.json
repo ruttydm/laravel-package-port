@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "user-agent-detection",
+    "name": "Browser and device detection",
+    "area": "Frontend & UI",
+    "description": "Tell which browser, OS and device type a request comes from.",
+    "aliases": [
+        "user agent",
+        "mobile detect",
+        "device detection"
+    ]
+}

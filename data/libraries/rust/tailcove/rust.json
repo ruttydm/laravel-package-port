@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/tailcove/rust",
+    "name": "tailcove",
+    "description": "Send Rust logs to Tailcove: a tracing layer, with a service provider for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "log-viewer",
+        "application-monitoring"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Automatic multi-tenancy for your Laravel application.",
     "repository": "https://github.com/archtechx/tenancy",
     "first_party": false,
+    "capabilities": [
+        "multi-tenancy"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -36,7 +39,8 @@
                 },
                 {
                     "name": "laravel-tenancy",
-                    "url": "https://github.com/rivervo/laravel-tenancy"
+                    "url": "https://github.com/rivervo/laravel-tenancy",
+                    "relation": "port"
                 },
                 {
                     "name": "tenancy-laravel-rust",

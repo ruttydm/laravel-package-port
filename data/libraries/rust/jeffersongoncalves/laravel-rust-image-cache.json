@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-image-cache",
+    "name": "laravel-rust-image-cache",
+    "description": "SSRF-safe fetch-and-persist cache for remote images on a Laravel for Rust disk: images only, content-addressed blobs, negative cache, prune.",
+    "status": "ported",
+    "capabilities": [
+        "image-processing",
+        "file-storage"
+    ]
+}

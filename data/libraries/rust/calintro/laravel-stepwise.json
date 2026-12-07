@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/calintro/laravel-stepwise",
+    "name": "laravel-stepwise",
+    "description": "The operational console for Laravel for Rust Durable Workflows.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring",
+        "admin-panels"
+    ]
+}

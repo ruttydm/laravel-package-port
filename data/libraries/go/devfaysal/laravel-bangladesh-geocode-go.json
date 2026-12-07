@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/devfaysal/laravel-bangladesh-geocode-go",
+    "name": "github.com/devfaysal/laravel-bangladesh-geocode-go",
+    "description": "Bangladesh divisions, districts, upazilas and post offices for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation",
+        "phone-numbers-and-addresses"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "rust:github.com/devfaysal/laravel-bangladesh-geocode-rust"
+        }
+    ]
+}

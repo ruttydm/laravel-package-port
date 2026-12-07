@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/theanupambista/laravel-rust-notification-channels",
+    "name": "laravel-rust-notification-channels",
+    "description": "Extra notification channels for Laravel for Rust, starting with Discord webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "sms",
+    "name": "SMS",
+    "area": "Messaging & Notifications",
+    "description": "Send text messages.",
+    "aliases": [
+        "text messages",
+        "twilio",
+        "vonage",
+        "nexmo"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/axvilab/laravel-maintenance-rs",
+    "name": "laravel-maintenance",
+    "description": "Database-driven maintenance mode for Laravel for Rust: IP whitelist, bypass tokens, scheduled end, 503 page.",
+    "status": "ported",
+    "capabilities": [
+        "error-pages",
+        "deployment"
+    ]
+}

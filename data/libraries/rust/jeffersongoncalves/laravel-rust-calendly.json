@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-calendly",
+    "name": "laravel-rust-calendly",
+    "description": "Calendly API v2 client for Laravel for Rust: event types, scheduled events and invitees, cancellations, availability, busy times, webhooks and organization members.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "api-clients"
+    ]
+}

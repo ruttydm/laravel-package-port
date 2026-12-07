@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "multi-tenancy",
+    "name": "Multi-tenancy",
+    "area": "Infrastructure & Queues",
+    "description": "Serve several customers from one app, with separate data per tenant.",
+    "aliases": [
+        "tenants",
+        "saas",
+        "multi tenant",
+        "subdomains"
+    ]
+}

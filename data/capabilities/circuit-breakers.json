@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "circuit-breakers",
+    "name": "Circuit breakers",
+    "area": "Infrastructure & Queues",
+    "description": "Stop calling a failing service until it recovers.",
+    "aliases": [
+        "circuit breaker",
+        "resilience",
+        "fault tolerance"
+    ]
+}

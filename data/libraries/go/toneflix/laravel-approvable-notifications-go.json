@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/toneflix/laravel-approvable-notifications-go",
+    "name": "github.com/toneflix/laravel-approvable-notifications-go",
+    "description": "Laravel for Go port of toneflix/laravel-approvable-notifications.",
+    "status": "ported",
+    "capabilities": [
+        "model-history"
+    ]
+}

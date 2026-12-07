@@ -4,6 +4,9 @@
     "description": "Use passkeys in your Laravel app",
     "repository": "https://github.com/spatie/laravel-passkeys",
     "first_party": false,
+    "capabilities": [
+        "passkeys"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

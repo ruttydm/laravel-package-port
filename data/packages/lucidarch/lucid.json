@@ -4,6 +4,9 @@
     "description": "An architecture for scalable software.",
     "repository": "https://github.com/lucidarch/lucid",
     "first_party": false,
+    "capabilities": [
+        "application-architecture"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

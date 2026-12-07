@@ -4,6 +4,10 @@
     "description": "Easy AdminLTE v4 integration with Laravel",
     "repository": "https://github.com/JeroenNoten/Laravel-AdminLTE",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

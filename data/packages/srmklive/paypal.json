@@ -4,6 +4,10 @@
     "description": "PayPal REST API client for Laravel and standalone PHP.",
     "repository": "https://github.com/blendbyte/laravel-paypal",
     "first_party": false,
+    "capabilities": [
+        "payments",
+        "subscription-billing"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/plutov/paypal/v4",
-                    "url": "https://github.com/plutov/paypal"
+                    "url": "https://github.com/plutov/paypal",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

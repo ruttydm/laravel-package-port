@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "oauth-server",
+    "name": "OAuth server",
+    "area": "Auth",
+    "description": "Run your own OAuth2 server so other apps can get access tokens for your users.",
+    "aliases": [
+        "oauth2",
+        "passport",
+        "authorization server",
+        "openid connect",
+        "client credentials"
+    ]
+}

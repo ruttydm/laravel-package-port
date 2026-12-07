@@ -4,6 +4,9 @@
     "description": "Log notifications sent by your Laravel app",
     "repository": "https://github.com/spatie/laravel-notification-log",
     "first_party": false,
+    "capabilities": [
+        "activity-log"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

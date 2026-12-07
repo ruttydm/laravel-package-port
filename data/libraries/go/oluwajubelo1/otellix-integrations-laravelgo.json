@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/oluwajubelo1/otellix/tree/main/integrations/laravelgo",
+    "name": "github.com/oluwajubelo1/otellix/integrations/laravelgo",
+    "description": "OpenTelemetry LLM cost tracking and per-user budgets for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "llm-integration",
+        "tracing"
+    ]
+}

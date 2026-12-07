@@ -4,6 +4,9 @@
     "description": "Receive webhooks in Laravel apps",
     "repository": "https://github.com/spatie/laravel-webhook-client",
     "first_party": false,
+    "capabilities": [
+        "webhooks"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -26,7 +29,8 @@
             "alternatives": [
                 {
                     "name": "laravel-webhook-client",
-                    "url": "https://github.com/rivervo/laravel-webhook-client"
+                    "url": "https://github.com/rivervo/laravel-webhook-client",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-webhook-signatures",

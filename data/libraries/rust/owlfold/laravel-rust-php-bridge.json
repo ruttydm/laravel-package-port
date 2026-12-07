@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/owlfold/laravel-rust-php-bridge",
+    "name": "owlfold-laravel-php-session",
+    "description": "Run Laravel for Rust next to a PHP Laravel app: read PHP's session, cookies and serialize() format (owlfold-laravel-* crates).",
+    "status": "ported",
+    "capabilities": [
+        "application-architecture"
+    ]
+}

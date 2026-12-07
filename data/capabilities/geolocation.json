@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "geolocation",
+    "name": "Geolocation and spatial data",
+    "area": "Localization",
+    "description": "Geocode addresses, locate visitors by IP, and store and query spatial data.",
+    "aliases": [
+        "geocoder",
+        "geoip",
+        "maxmind",
+        "location",
+        "postgis",
+        "spatial",
+        "gis"
+    ]
+}

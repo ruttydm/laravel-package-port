@@ -4,6 +4,9 @@
     "description": "Permission handling for Laravel 12 and up",
     "repository": "https://github.com/spatie/laravel-permission",
     "first_party": false,
+    "capabilities": [
+        "roles-and-permissions"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/casbin/casbin/v3",
-                    "url": "https://github.com/apache/casbin"
+                    "url": "https://github.com/apache/casbin",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/Vitorpignataro/laravel-go-permission",
@@ -34,7 +39,8 @@
             "alternatives": [
                 {
                     "name": "laravel-permission",
-                    "url": "https://github.com/rivervo/laravel-permission"
+                    "url": "https://github.com/rivervo/laravel-permission",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-permission-role-rust",

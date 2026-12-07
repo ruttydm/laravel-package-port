@@ -4,6 +4,9 @@
     "description": "Package for handling column sorting in Laravel 11-13",
     "repository": "https://github.com/Kyslik/column-sortable",
     "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
     "ports": {
         "go": {
             "status": "ported",

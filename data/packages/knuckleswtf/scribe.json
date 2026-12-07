@@ -4,6 +4,9 @@
     "description": "Generate API documentation for humans from your Laravel codebase.✍",
     "repository": "https://github.com/knuckleswtf/scribe",
     "first_party": false,
+    "capabilities": [
+        "api-documentation"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -11,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/swaggo/swag",
-                    "url": "https://github.com/swaggo/swag"
+                    "url": "https://github.com/swaggo/swag",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

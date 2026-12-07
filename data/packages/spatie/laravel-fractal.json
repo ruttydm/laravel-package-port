@@ -4,6 +4,9 @@
     "description": "An easy to use Fractal integration for Laravel applications",
     "repository": "https://github.com/spatie/laravel-fractal",
     "first_party": false,
+    "capabilities": [
+        "rest-apis"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

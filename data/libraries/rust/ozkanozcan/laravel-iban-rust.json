@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-iban-rust",
+    "name": "laravel-iban",
+    "description": "IBAN and BIC/SWIFT validation, formatting and SEPA checks for Laravel for Rust: validation rules, config and a template filter.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "payments"
+    ]
+}

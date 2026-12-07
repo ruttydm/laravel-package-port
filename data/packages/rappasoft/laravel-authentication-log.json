@@ -4,6 +4,9 @@
     "description": "Log user authentication details and send new device notifications.",
     "repository": "https://github.com/rappasoft/laravel-authentication-log",
     "first_party": false,
+    "capabilities": [
+        "activity-log"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",
@@ -15,11 +18,15 @@
                 },
                 {
                     "name": "github.com/oschwald/geoip2-golang/v2",
-                    "url": "https://github.com/oschwald/geoip2-golang"
+                    "url": "https://github.com/oschwald/geoip2-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ua-parser/uap-go",
-                    "url": "https://github.com/ua-parser/uap-go"
+                    "url": "https://github.com/ua-parser/uap-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -33,11 +40,15 @@
                 },
                 {
                     "name": "maxminddb",
-                    "url": "https://github.com/oschwald/maxminddb-rust"
+                    "url": "https://github.com/oschwald/maxminddb-rust",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "ua-parser",
-                    "url": "https://github.com/ua-parser/uap-rust"
+                    "url": "https://github.com/ua-parser/uap-rust",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         }

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-zapsign",
+    "name": "laravel-rust-zapsign",
+    "description": "ZapSign e-signature client for Laravel for Rust: documents, templates, signers, batch signing and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "slug": "authentication",
+    "name": "Authentication",
+    "area": "Auth",
+    "description": "Log users in.",
+    "aliases": ["login"],
+    "built_in": { "go": "Go's framework ships with session login." }
+}

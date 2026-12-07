@@ -4,6 +4,9 @@
     "description": "A flexible, performant, and developer-friendly schedule management system for Laravel",
     "repository": "https://github.com/ludoguenet/laravel-zap",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

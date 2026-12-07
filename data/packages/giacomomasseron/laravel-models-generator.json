@@ -4,6 +4,9 @@
     "description": "Generate Laravel models from an existing database",
     "repository": "https://github.com/giacomomasseron/laravel-models-generator",
     "first_party": false,
+    "capabilities": [
+        "database-reverse-engineering"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

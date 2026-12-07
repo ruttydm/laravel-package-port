@@ -4,6 +4,9 @@
     "description": "A Laravel package for multilingual models",
     "repository": "https://github.com/Astrotomic/laravel-translatable",
     "first_party": false,
+    "capabilities": [
+        "translatable-models"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

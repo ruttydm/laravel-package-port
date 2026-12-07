@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/oxblade-matice",
+    "name": "oxblade-matice",
+    "description": "Rust port of genl/matice: Laravel translations for JavaScript, from an @translations directive for oxblade or a generated file.",
+    "status": "in-progress",
+    "capabilities": [
+        "translations",
+        "javascript-integration"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/bowerbird-si/oxblade"
+        }
+    ]
+}

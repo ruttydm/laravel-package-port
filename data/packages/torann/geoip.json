@@ -4,6 +4,9 @@
     "description": "Support for multiple Geographical Location services.",
     "repository": "https://github.com/Torann/laravel-geoip",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/oschwald/geoip2-golang/v2",
-                    "url": "https://github.com/oschwald/geoip2-golang"
+                    "url": "https://github.com/oschwald/geoip2-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/geoip",
@@ -25,7 +30,8 @@
             "status": "ported",
             "name": "laravel-geoip",
             "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
-            "notes": "Equivalent package, not a direct port."
+            "relation": "similar",
+            "notes": "Modelled on this package, with the same location fields and default location. Covers about 82%: lookups, MaxMind and ip-api, custom drivers, caching, currency, locales, failure logging and `geoip:update`. Not covered: ipgeolocation, ipdata, ipfinder and `geoip:clear`."
         }
     }
 }

@@ -4,6 +4,9 @@
     "description": "A class to easily query the properties of an ssl certificate",
     "repository": "https://github.com/spatie/ssl-certificate",
     "first_party": false,
+    "capabilities": [
+        "health-checks"
+    ],
     "ports": {
         "go": {
             "status": "ported",

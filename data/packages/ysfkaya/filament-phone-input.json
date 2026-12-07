@@ -4,5 +4,10 @@
     "description": "A phone input component for Laravel Filament",
     "repository": "https://github.com/ysfkaya/filament-phone-input",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "ui-components",
+        "phone-numbers-and-addresses"
+    ],
     "ports": {}
 }

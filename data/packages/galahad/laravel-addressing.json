@@ -4,6 +4,9 @@
     "description": "Laravel package providing addressing functionality",
     "repository": "https://github.com/glhd/laravel-addressing",
     "first_party": false,
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

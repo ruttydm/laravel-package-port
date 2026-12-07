@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-cookie-consent",
+    "name": "laravel-rust-cookie-consent",
+    "description": "GDPR / ePrivacy cookie consent engine for Laravel for Rust: encrypted consent cookies, policy versioning, EU/EEA geo detection, Sec-GPC support, Inertia-ready endpoints, and typed events.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

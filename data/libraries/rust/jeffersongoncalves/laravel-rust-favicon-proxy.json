@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy",
+    "name": "laravel-rust-favicon-proxy",
+    "description": "Same-origin favicon proxy for Laravel for Rust: raster-only, size-capped, cached hits and misses, transparent fallback.",
+    "status": "ported",
+    "capabilities": [
+        "image-processing"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "Minimal Laravel authentication scaffolding with Blade and Tailwind.",
     "repository": "https://github.com/laravel/breeze",
     "first_party": true,
+    "capabilities": [
+        "authentication"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

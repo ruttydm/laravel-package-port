@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-iban",
+    "name": "github.com/bowerbird-si/laravel-go-iban",
+    "description": "Go port of globalcitizen/php-iban: IBAN validation, formatting, parsing, national checksums and country registry for Go and Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "payments"
+    ]
+}

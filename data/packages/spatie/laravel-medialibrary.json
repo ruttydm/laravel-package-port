@@ -4,6 +4,10 @@
     "description": "Associate files with Eloquent models",
     "repository": "https://github.com/spatie/laravel-medialibrary",
     "first_party": false,
+    "capabilities": [
+        "file-uploads",
+        "image-processing"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -20,7 +24,8 @@
             "alternatives": [
                 {
                     "name": "laravel-medialibrary",
-                    "url": "https://github.com/rivervo/laravel-medialibrary"
+                    "url": "https://github.com/rivervo/laravel-medialibrary",
+                    "relation": "port"
                 }
             ]
         }

@@ -4,6 +4,9 @@
     "description": "Laravel Eloquent BelongsToThrough relationships",
     "repository": "https://github.com/staudenmeir/belongs-to-through",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

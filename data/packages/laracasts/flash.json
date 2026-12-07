@@ -4,6 +4,9 @@
     "description": "Easy flash notifications",
     "repository": "https://github.com/laracasts/flash",
     "first_party": false,
+    "capabilities": [
+        "flash-messages"
+    ],
     "ports": {
         "go": {
             "status": "ported",

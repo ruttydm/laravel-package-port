@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "translations",
+    "name": "Translations and localized routes",
+    "area": "Localization",
+    "description": "Load and manage translated strings, put the locale in URLs, and transliterate text.",
+    "aliases": [
+        "i18n",
+        "localization",
+        "lang files",
+        "gettext",
+        "locale prefix",
+        "language detection",
+        "pinyin"
+    ]
+}

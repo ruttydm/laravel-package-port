@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "enums-and-states",
+    "name": "Enums and state machines",
+    "area": "Data & Eloquent",
+    "description": "Define enumerations with labels and casts, and model states with allowed transitions.",
+    "aliases": [
+        "enum",
+        "model states",
+        "state machine",
+        "workflow",
+        "transitions",
+        "fsm"
+    ]
+}

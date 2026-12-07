@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "query-caching",
+    "name": "Query caching",
+    "area": "Data & Eloquent",
+    "description": "Cache the results of database queries.",
+    "aliases": [
+        "remember",
+        "cache queries",
+        "rememberable"
+    ],
+    "built_in": {
+        "go": "Wrap any query in `cache.Remember` to cache its results.",
+        "rust": "Wrap any query in `cache::remember` to cache its results."
+    }
+}

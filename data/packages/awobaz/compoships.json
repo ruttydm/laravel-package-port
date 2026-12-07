@@ -4,6 +4,9 @@
     "description": "Laravel relationships with support for composite/multiple keys",
     "repository": "https://github.com/topclaudy/compoships",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "go": {
             "status": "needs-port",

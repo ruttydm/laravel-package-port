@@ -4,6 +4,10 @@
     "description": "The official UI component library for Livewire.",
     "repository": "https://github.com/livewire/flux",
     "first_party": true,
+    "capabilities": [
+        "ui-components",
+        "reactive-components"
+    ],
     "ports": {
         "go": {
             "status": "ported",

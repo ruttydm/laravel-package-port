@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/lairport/lairport/tree/main/crates/laravel",
+    "name": "lairport-laravel",
+    "description": "The Laravel for Rust side of Lairport, which ships native iOS, Android and desktop apps for Laravel for Rust and Inertia.",
+    "status": "ported",
+    "capabilities": [
+        "deployment",
+        "single-page-apps"
+    ]
+}

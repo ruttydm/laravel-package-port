@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-help-desk",
+    "name": "github.com/jeffersongoncalves/laravel-go-help-desk",
+    "description": "Help desk and ticketing for Laravel for Go: departments, comments, attachments, watchers, history and SLA policies.",
+    "status": "ported",
+    "capabilities": [
+        "support-tickets"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "coderflex/laravel-ticket"
+        }
+    ]
+}

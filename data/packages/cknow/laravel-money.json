@@ -4,6 +4,9 @@
     "description": "Laravel Money",
     "repository": "https://github.com/cknow/laravel-money",
     "first_party": false,
+    "capabilities": [
+        "money-and-currency"
+    ],
     "ports": {
         "rust": {
             "status": "needs-port",

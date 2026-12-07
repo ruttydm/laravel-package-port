@@ -16,6 +16,7 @@ test('the status page lists every package with a column per language', function 
         ->assertSee('https://github.com/acme/popular-rs')
         ->assertSee('popular-rs')
         ->assertSee('https://github.com/someone/popular-community')
+        ->assertSeeInOrder(['auth-crate', '(general-purpose)'])
         ->assertSee('Rustavel ships with queues.')
         ->assertSee('Needs port')
         ->assertSee('https://github.com/acme/ports/edit/main/data/packages/acme/popular.json');
@@ -75,4 +76,11 @@ test('the real catalog renders', function () {
     $this->get(route('ports.index'))
         ->assertOk()
         ->assertSee('laravel/horizon');
+});
+
+test('expanded rows link to the capabilities of a package', function () {
+    $this->get(route('ports.index'))
+        ->assertOk()
+        ->assertSee(route('directory.index', ['capability' => 'authentication']), false)
+        ->assertSee('Authentication');
 });

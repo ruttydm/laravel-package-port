@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/ai-bots-for-laravel-rust",
+    "name": "ai-bots-for-laravel-rust",
+    "description": "Recognizes the crawlers of AI companies in your Laravel for Rust application, and lets you decide: log them, block the ones that train models, or tell them in robots.txt.",
+    "status": "ported",
+    "capabilities": [
+        "bot-protection",
+        "user-agent-detection"
+    ]
+}

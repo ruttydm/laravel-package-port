@@ -4,6 +4,9 @@
     "description": "Easily create, use and destroy temporary directories",
     "repository": "https://github.com/spatie/temporary-directory",
     "first_party": false,
+    "capabilities": [
+        "file-storage"
+    ],
     "ports": {
         "go": {
             "status": "ported",

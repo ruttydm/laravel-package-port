@@ -4,6 +4,9 @@
     "description": "A package to easily make use of Heroicons in your Laravel Blade views.",
     "repository": "https://github.com/driesvints/blade-heroicons",
     "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

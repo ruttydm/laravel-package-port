@@ -4,6 +4,9 @@
     "description": "Monitor scheduled tasks in a Laravel app",
     "repository": "https://github.com/spatie/laravel-schedule-monitor",
     "first_party": false,
+    "capabilities": [
+        "health-checks"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -20,7 +23,8 @@
             "alternatives": [
                 {
                     "name": "laravel-schedule-monitor",
-                    "url": "https://github.com/rivervo/laravel-schedule-monitor"
+                    "url": "https://github.com/rivervo/laravel-schedule-monitor",
+                    "relation": "port"
                 }
             ]
         }

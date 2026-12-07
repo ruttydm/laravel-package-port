@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/teneo-be/smtp-for-laravel",
+    "name": "smtp-for-laravel",
+    "description": "SMTP mail transport for Laravel for Rust. Send email through any SMTP server.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

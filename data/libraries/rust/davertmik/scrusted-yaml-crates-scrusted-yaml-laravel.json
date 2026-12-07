@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/davertmik/scrusted-yaml/tree/main/crates/scrusted-yaml-laravel",
+    "name": "scrusted-yaml-laravel",
+    "description": "YAML rule files for Laravel for Rust, reloaded live in development and compiled into the binary for production.",
+    "status": "ported",
+    "capabilities": [
+        "app-settings",
+        "validation"
+    ]
+}

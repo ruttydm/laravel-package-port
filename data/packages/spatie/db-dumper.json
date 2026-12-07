@@ -4,6 +4,9 @@
     "description": "Dump databases",
     "repository": "https://github.com/spatie/db-dumper",
     "first_party": false,
+    "capabilities": [
+        "backups"
+    ],
     "ports": {
         "go": {
             "status": "ported",

@@ -4,6 +4,9 @@
     "description": "Calculate public holidays",
     "repository": "https://github.com/spatie/holidays",
     "first_party": false,
+    "capabilities": [
+        "dates-and-calendars"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/rickar/cal/v2",
-                    "url": "https://github.com/rickar/cal"
+                    "url": "https://github.com/rickar/cal",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/holidays",

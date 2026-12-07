@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-polar",
+    "name": "github.com/kitze/laravel-go-polar",
+    "description": "Polar v1 billing API client (checkouts, subscriptions, orders, meters, license keys) and verified Standard Webhooks HMAC-SHA256 handler for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "webhooks"
+    ]
+}

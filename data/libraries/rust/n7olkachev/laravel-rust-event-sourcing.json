@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/n7olkachev/laravel-rust-event-sourcing",
+    "name": "laravel-rust-event-sourcing",
+    "description": "Event sourcing and CQRS for Laravel for Rust: pure aggregate roots, SQL/in-memory event store, transactional & queued projections, reactors, snapshots, upcasting, and deterministic replay.",
+    "status": "ported",
+    "capabilities": [
+        "event-sourcing"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-event-sourcing"
+        }
+    ]
+}

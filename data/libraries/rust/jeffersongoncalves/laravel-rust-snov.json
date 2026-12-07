@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-snov",
+    "name": "laravel-rust-snov",
+    "description": "Snov.io API client (domain search, email finder/verifier, prospects, campaigns) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

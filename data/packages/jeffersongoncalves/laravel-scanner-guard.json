@@ -4,6 +4,9 @@
     "description": "Detect and ban vulnerability-scanner traffic on Laravel apps, with optional ASN-level blocking via laravel-visitor-fingerprint",
     "repository": "https://github.com/jeffersongoncalves/laravel-scanner-guard",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

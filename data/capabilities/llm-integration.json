@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "llm-integration",
+    "name": "LLM integration",
+    "area": "AI",
+    "description": "Call large language models for text, structured output, tools and embeddings.",
+    "aliases": [
+        "ai",
+        "openai",
+        "anthropic",
+        "llm",
+        "chatgpt",
+        "embeddings",
+        "agents"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A simple, lightweight library for managing feature flags.",
     "repository": "https://github.com/laravel/pennant",
     "first_party": true,
+    "capabilities": [
+        "feature-flags"
+    ],
     "ports": {
         "go": {
             "status": "built-in",

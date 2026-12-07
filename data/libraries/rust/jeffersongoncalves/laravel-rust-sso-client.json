@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-sso-client",
+    "name": "laravel-rust-sso-client",
+    "description": "SSO client for Laravel for Rust: OAuth2 authorization code + PKCE, RS256/JWKS or signed userinfo verification, single logout webhook.",
+    "status": "ported",
+    "capabilities": [
+        "social-login",
+        "authentication"
+    ]
+}

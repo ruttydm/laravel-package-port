@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-brevo",
+    "name": "laravel-rust-brevo",
+    "description": "Brevo (Sendinblue) API v3 client for Laravel for Rust: account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "newsletters",
+        "sms"
+    ]
+}

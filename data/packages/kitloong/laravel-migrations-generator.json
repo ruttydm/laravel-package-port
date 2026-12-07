@@ -4,6 +4,9 @@
     "description": "Generates Laravel Migrations from an existing database",
     "repository": "https://github.com/kitloong/laravel-migrations-generator",
     "first_party": false,
+    "capabilities": [
+        "database-reverse-engineering"
+    ],
     "ports": {
         "go": {
             "status": "ported",

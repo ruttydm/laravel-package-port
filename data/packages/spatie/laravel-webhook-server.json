@@ -4,6 +4,9 @@
     "description": "Send webhooks in Laravel apps",
     "repository": "https://github.com/spatie/laravel-webhook-server",
     "first_party": false,
+    "capabilities": [
+        "webhooks"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -20,7 +23,8 @@
             "alternatives": [
                 {
                     "name": "laravel-webhook-server",
-                    "url": "https://github.com/rivervo/laravel-webhook-server"
+                    "url": "https://github.com/rivervo/laravel-webhook-server",
+                    "relation": "port"
                 }
             ]
         }

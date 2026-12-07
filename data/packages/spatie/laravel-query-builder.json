@@ -4,6 +4,9 @@
     "description": "Easily build Eloquent queries from API requests",
     "repository": "https://github.com/spatie/laravel-query-builder",
     "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -20,7 +23,8 @@
             "alternatives": [
                 {
                     "name": "laravel-query-builder",
-                    "url": "https://github.com/rivervo/laravel-query-builder"
+                    "url": "https://github.com/rivervo/laravel-query-builder",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-query-builder",

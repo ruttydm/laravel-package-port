@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mrpunyapal/laravel-auditor/tree/main/packages/go",
+    "name": "github.com/MrPunyapal/laravel-auditor/packages/go",
+    "description": "Evidence-first structural auditing of Laravel for Go applications for AI coding agents.",
+    "status": "ported",
+    "capabilities": [
+        "static-analysis",
+        "ai-coding-assistants"
+    ]
+}

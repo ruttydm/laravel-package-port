@@ -4,6 +4,9 @@
     "description": "Redirect missing pages in your Laravel application",
     "repository": "https://github.com/spatie/laravel-missing-page-redirector",
     "first_party": false,
+    "capabilities": [
+        "redirects"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

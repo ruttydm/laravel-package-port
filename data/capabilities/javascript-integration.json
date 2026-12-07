@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "javascript-integration",
+    "name": "Routes, types and data in JavaScript",
+    "area": "Frontend & UI",
+    "description": "Use server routes, types and values from frontend code.",
+    "aliases": [
+        "ziggy",
+        "wayfinder",
+        "named routes",
+        "typescript",
+        "type generation",
+        "js variables",
+        "share data"
+    ]
+}

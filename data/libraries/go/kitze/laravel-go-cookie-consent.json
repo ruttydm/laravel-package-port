@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-cookie-consent",
+    "name": "github.com/kitze/laravel-go-cookie-consent",
+    "description": "GDPR and ePrivacy cookie consent engine for Laravel for Go: cookieless-until-opt-in middleware, Sec-GPC support, HMAC-signed cookies, and consent endpoints.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-betterauth",
+    "name": "github.com/kitze/laravel-go-betterauth",
+    "description": "Zero-lockout Better Auth migration & compatibility for Laravel for Go: byte-exact Node scrypt + lazy bcrypt upgrade, signed session cookies, and JSON importer.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

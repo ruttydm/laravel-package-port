@@ -4,6 +4,9 @@
     "description": "Laravel integration for webpatser/uuid - High-performance drop-in UUID replacements (15% faster than Ramsey). Provides Str macros, HasUuids trait, facades, and casts. RFC 4122/9562 compliant.",
     "repository": "https://github.com/webpatser/laravel-uuid",
     "first_party": false,
+    "capabilities": [
+        "unique-ids"
+    ],
     "ports": {
         "go": {
             "status": "ported",

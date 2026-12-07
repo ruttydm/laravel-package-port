@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kirchdev/laravel-rust-lexware-office",
+    "name": "laravel-rust-lexware-office",
+    "description": "Lexware Office (formerly lexoffice) API client for Laravel for Rust: typed resources, rate limiting, retries, and verified webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "api-clients"
+    ]
+}

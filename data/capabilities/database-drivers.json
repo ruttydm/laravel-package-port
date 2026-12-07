@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "database-drivers",
+    "name": "Database drivers",
+    "area": "Data & Eloquent",
+    "description": "Use data sources the framework does not support out of the box, such as MongoDB, Oracle or a hard-coded array.",
+    "aliases": [
+        "mongodb",
+        "oracle",
+        "nosql",
+        "odm",
+        "sushi",
+        "array driver",
+        "in-memory models"
+    ]
+}

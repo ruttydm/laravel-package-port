@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-content",
+    "name": "github.com/kitze/laravel-go-content",
+    "description": "Zero-latency embedded Markdown and YAML frontmatter content engine for Laravel for Go: Goldmark GFM, TOC anchors, search, and RSS 2.0 / Atom 1.0 feeds.",
+    "status": "ported",
+    "capabilities": [
+        "templating",
+        "sitemaps-and-feeds"
+    ]
+}

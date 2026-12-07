@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-ogm",
+    "name": "laravel-rust-ogm",
+    "description": "Generate and validate Belgian structured payment references (OGM/VCS) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "validation",
+        "payments"
+    ]
+}

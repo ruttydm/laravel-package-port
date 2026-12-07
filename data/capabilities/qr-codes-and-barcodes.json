@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "qr-codes-and-barcodes",
+    "name": "QR codes and barcodes",
+    "area": "Documents & Export",
+    "description": "Generate QR codes and barcodes such as EAN, UPC and Code 128.",
+    "aliases": [
+        "qrcode",
+        "qr",
+        "barcode",
+        "ean",
+        "upc",
+        "code128",
+        "pdf417"
+    ]
+}

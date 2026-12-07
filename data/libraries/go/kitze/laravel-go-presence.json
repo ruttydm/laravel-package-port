@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-presence",
+    "name": "github.com/kitze/laravel-go-presence",
+    "description": "Goroutine-native SSE presence and typing indicator hub for Laravel for Go: online/away/offline windows, channel/DM typing, and automatic TTL eviction.",
+    "status": "ported",
+    "capabilities": [
+        "websockets"
+    ]
+}

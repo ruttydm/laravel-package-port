@@ -4,6 +4,9 @@
     "description": "Laravel 5/6/7/8/9/10/11/12 Captcha Package",
     "repository": "https://github.com/mewebstudio/captcha",
     "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -17,7 +20,9 @@
                 },
                 {
                     "name": "github.com/mojocn/base64Captcha",
-                    "url": "https://github.com/mojocn/base64Captcha"
+                    "url": "https://github.com/mojocn/base64Captcha",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -29,7 +34,9 @@
             "alternatives": [
                 {
                     "name": "captcha",
-                    "url": "https://github.com/daniel-e/captcha"
+                    "url": "https://github.com/daniel-e/captcha",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-captcha",

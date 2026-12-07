@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "two-factor-authentication",
+    "name": "Two-factor authentication",
+    "area": "Auth",
+    "description": "Ask for a second factor, such as an authenticator app code, when users log in.",
+    "aliases": [
+        "2fa",
+        "mfa",
+        "totp",
+        "google authenticator",
+        "recovery codes"
+    ]
+}

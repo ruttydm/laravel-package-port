@@ -1,0 +1,21 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "authentication",
+    "name": "Login and registration",
+    "area": "Auth",
+    "description": "Let users register, log in, verify their email and reset their password, or trust an identity provider to log them in.",
+    "aliases": [
+        "auth",
+        "login",
+        "register",
+        "password reset",
+        "email verification",
+        "starter kit",
+        "scaffolding",
+        "breeze",
+        "jetstream",
+        "fortify",
+        "sso",
+        "zero trust"
+    ]
+}

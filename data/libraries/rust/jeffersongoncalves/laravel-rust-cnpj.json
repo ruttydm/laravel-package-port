@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-cnpj",
+    "name": "laravel-rust-cnpj",
+    "description": "Brazilian CNPJ for Laravel for Rust: numeric and alphanumeric validation, formatting, Minha Receita lookup.",
+    "status": "ported",
+    "capabilities": [
+        "validation"
+    ]
+}

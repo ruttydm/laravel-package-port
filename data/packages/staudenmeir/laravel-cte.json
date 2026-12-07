@@ -4,6 +4,9 @@
     "description": "Laravel queries with common table expressions",
     "repository": "https://github.com/staudenmeir/laravel-cte",
     "first_party": false,
+    "capabilities": [
+        "advanced-queries"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

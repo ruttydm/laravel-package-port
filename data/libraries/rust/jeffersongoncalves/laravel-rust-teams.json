@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-teams",
+    "name": "laravel-rust-teams",
+    "description": "Teams for Laravel for Rust: personal teams, memberships, invitations and a current team per user.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy"
+    ]
+}

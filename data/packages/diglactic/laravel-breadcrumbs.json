@@ -4,18 +4,29 @@
     "description": "A simple Laravel-style way to create breadcrumbs.",
     "repository": "https://github.com/diglactic/laravel-breadcrumbs",
     "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection."
+            "relation": "similar",
+            "notes": "Covers about 80%: named breadcrumbs with parents, parameters, crumbs without URLs, custom data and rendering for the current route, with Bootstrap 5, Tailwind and JSON-LD templates. Not covered: route-model binding of parameters, before/after callbacks, macros and the other five template styles."
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-breadcrumbs",
-            "url": "https://github.com/ozkanozcan/laravel-breadcrumbs-rust",
-            "notes": "Equivalent package, not a direct port."
+            "status": "in-progress",
+            "name": "oxblade-breadcrumbs",
+            "url": "https://github.com/bowerbird-si/oxblade-breadcrumbs",
+            "notes": "Direct port of diglactic/laravel-breadcrumbs 10.1.0, tested against PHP-generated fixtures; not released yet.",
+            "alternatives": [
+                {
+                    "name": "laravel-breadcrumbs",
+                    "url": "https://github.com/ozkanozcan/laravel-breadcrumbs-rust",
+                    "relation": "similar"
+                }
+            ]
         }
     }
 }

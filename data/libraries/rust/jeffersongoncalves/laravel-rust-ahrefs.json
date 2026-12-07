@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-ahrefs",
+    "name": "laravel-rust-ahrefs",
+    "description": "Ahrefs API v3 client for Laravel for Rust: domain rating, backlinks, referring domains, organic keywords, top pages, keyword overview and suggestions, SERP overview.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "api-clients"
+    ]
+}

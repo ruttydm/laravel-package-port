@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "data-objects",
+    "name": "Data objects and collections",
+    "area": "Data & Eloquent",
+    "description": "Define typed data objects that validate input and shape output, and work with collections of data.",
+    "aliases": [
+        "dto",
+        "data transfer objects",
+        "laravel data",
+        "value objects",
+        "collections",
+        "macros"
+    ]
+}

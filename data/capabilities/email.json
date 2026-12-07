@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "email",
+    "name": "Email",
+    "area": "Messaging & Notifications",
+    "description": "Send transactional email through a provider's API, and read messages from a mailbox.",
+    "aliases": [
+        "mail driver",
+        "smtp",
+        "resend",
+        "sendgrid",
+        "transactional email",
+        "microsoft graph",
+        "imap",
+        "inbox"
+    ]
+}

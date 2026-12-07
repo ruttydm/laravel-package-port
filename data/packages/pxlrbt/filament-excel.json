@@ -4,5 +4,9 @@
     "description": "Supercharged Excel exports for Filament Resources",
     "repository": "https://github.com/pxlrbt/filament-excel",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "excel-import-export"
+    ],
     "ports": {}
 }

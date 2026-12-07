@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/putheakhem/chhankitek-rust",
+    "name": "chhankitek",
+    "description": "Khmer lunar calendar (Chhankitek) dates for Laravel for Rust, with MiniJinja filters.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

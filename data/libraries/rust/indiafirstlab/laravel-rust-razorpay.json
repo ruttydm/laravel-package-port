@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/indiafirstlab/laravel-rust-razorpay",
+    "name": "laravel-rust-razorpay",
+    "description": "Razorpay SDK For Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

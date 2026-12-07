@@ -4,6 +4,9 @@
     "description": "Codice fiscale validation for php/laravel",
     "repository": "https://github.com/robertogallea/laravel-codicefiscale",
     "first_party": false,
+    "capabilities": [
+        "validation"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

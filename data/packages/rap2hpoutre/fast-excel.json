@@ -4,6 +4,9 @@
     "description": "Fast Excel import/export for Laravel",
     "repository": "https://github.com/rap2hpoutre/fast-excel",
     "first_party": false,
+    "capabilities": [
+        "excel-import-export"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -12,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",
-                    "url": "https://github.com/qax-os/excelize"
+                    "url": "https://github.com/qax-os/excelize",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",

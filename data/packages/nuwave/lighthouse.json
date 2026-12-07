@@ -4,6 +4,9 @@
     "description": "A framework for serving GraphQL from Laravel",
     "repository": "https://github.com/nuwave/lighthouse",
     "first_party": false,
+    "capabilities": [
+        "graphql"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
-                    "url": "https://github.com/99designs/gqlgen"
+                    "url": "https://github.com/99designs/gqlgen",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

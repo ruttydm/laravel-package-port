@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-mail-kit",
+    "name": "github.com/kitze/laravel-go-mail-kit",
+    "description": "Unified Mailer interface, SMTP/Log/Failover transports, local-dev /_mail preview inbox, and branded HTML/text email templates for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "local-development"
+    ]
+}

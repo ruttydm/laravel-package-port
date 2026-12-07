@@ -4,6 +4,10 @@
     "description": "A site search engine",
     "repository": "https://github.com/spatie/laravel-site-search",
     "first_party": false,
+    "capabilities": [
+        "full-text-search",
+        "web-crawling"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

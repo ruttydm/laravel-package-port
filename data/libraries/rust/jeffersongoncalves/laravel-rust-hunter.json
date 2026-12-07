@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-hunter",
+    "name": "laravel-rust-hunter",
+    "description": "Hunter.io API v2 client for Laravel for Rust: domain search, email finder and verifier, email count, account, leads, leads lists and campaigns.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "email"
+    ]
+}

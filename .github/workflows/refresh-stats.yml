@@ -25,11 +25,16 @@ jobs:
       - run: composer install --no-interaction --prefer-dist
       - run: cp .env.example .env && php artisan key:generate
       - run: php artisan ports:refresh-stats
+      - run: php artisan ports:refresh-library-stats
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: peter-evans/create-pull-request@v7
         with:
           branch: chore/refresh-stats
-          commit-message: Refresh Packagist stats
-          title: Refresh Packagist stats
-          body: Weekly refresh of download and star counts in `data/stats.json`.
-          add-paths: data/stats.json
+          commit-message: Refresh Packagist and library stats
+          title: Refresh Packagist and library stats
+          body: Weekly refresh of download and star counts in `data/stats.json`, and of Rust and Go release, framework version and parity details in `data/library-stats.json`.
+          add-paths: |
+            data/stats.json
+            data/library-stats.json

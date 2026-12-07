@@ -4,6 +4,9 @@
     "description": "The Laravel adapter for Inertia.js.",
     "repository": "https://github.com/inertiajs/inertia-laravel",
     "first_party": true,
+    "capabilities": [
+        "single-page-apps"
+    ],
     "ports": {
         "go": {
             "status": "built-in",
@@ -20,7 +23,8 @@
                 {
                     "name": "inertia-laravel-rust",
                     "url": "https://github.com/inertiajs/inertia-laravel-rust",
-                    "official": true
+                    "official": true,
+                    "relation": "port"
                 }
             ]
         }

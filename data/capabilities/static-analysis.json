@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "static-analysis",
+    "name": "Static analysis and IDE support",
+    "area": "Developer Tools & Testing",
+    "description": "Find bugs without running code, and help editors autocomplete framework code.",
+    "aliases": [
+        "phpstan",
+        "larastan",
+        "psalm",
+        "linting",
+        "type checking",
+        "ide helper",
+        "autocomplete"
+    ]
+}

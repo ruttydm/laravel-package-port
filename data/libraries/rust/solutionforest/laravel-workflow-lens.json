@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/solutionforest/laravel-workflow-lens",
+    "name": "laravel-workflow-lens",
+    "description": "Horizon-style dashboard for Laravel for Rust durable workflows.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring",
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/horizon"
+        }
+    ]
+}

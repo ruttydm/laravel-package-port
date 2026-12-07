@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/durable-workflow/sdk-go/tree/main/integrations/laravel",
+    "name": "go.durable-workflow.com/sdk/integrations/laravel",
+    "description": "Connects a Laravel for Go application to Durable Workflow Server through the Go SDK.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

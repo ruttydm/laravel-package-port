@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/bexio-for-laravel-rust",
+    "name": "bexio-for-laravel-rust",
+    "description": "The whole bexio API for Laravel for Rust applications: contacts, invoices, quotes, orders, accounting, banking, projects, payroll, and files, typed, with OAuth, rate limiting, and pagination.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "api-clients"
+    ]
+}

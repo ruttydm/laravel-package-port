@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kirchdev/laravel-go-lexware-office",
+    "name": "github.com/kirchDev/laravel-go-lexware-office",
+    "description": "Lexware Office (formerly lexoffice) API client for Laravel for Go: typed resources, rate limiting, retries, and verified webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "api-clients"
+    ]
+}

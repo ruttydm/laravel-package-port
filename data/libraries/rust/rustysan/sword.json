@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/rustysan/sword",
+    "name": "rustysan-sword",
+    "description": "Blade-inspired HTML templates for Rust, with an optional Laravel for Rust adapter. Translates .sword.html to MiniJinja with typed components, @auth/@can directives, stacks and fragments, and a development-only @dump.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "rust:github.com/flat-duck/sword"
+        }
+    ]
+}

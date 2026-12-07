@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "admin-panels",
+    "name": "Admin panels",
+    "area": "Frontend & UI",
+    "description": "Build back-office screens to manage your data.",
+    "aliases": [
+        "admin",
+        "dashboard",
+        "backoffice",
+        "crud",
+        "filament",
+        "nova"
+    ]
+}

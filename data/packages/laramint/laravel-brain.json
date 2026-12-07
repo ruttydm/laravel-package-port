@@ -4,6 +4,9 @@
     "description": "Visualize your Laravel request lifecycle as an interactive graph",
     "repository": "https://github.com/laramint/laravel-brain",
     "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

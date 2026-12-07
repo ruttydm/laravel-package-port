@@ -4,6 +4,10 @@
     "description": "Backend controllers and scaffolding for Laravel authentication.",
     "repository": "https://github.com/laravel/fortify",
     "first_party": true,
+    "capabilities": [
+        "authentication",
+        "two-factor-authentication"
+    ],
     "ports": {
         "go": {
             "status": "ported",

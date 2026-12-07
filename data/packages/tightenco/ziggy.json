@@ -4,6 +4,9 @@
     "description": "Use your Laravel named routes in JavaScript.",
     "repository": "https://github.com/tighten/ziggy",
     "first_party": false,
+    "capabilities": [
+        "javascript-integration"
+    ],
     "ports": {
         "go": {
             "status": "ported",

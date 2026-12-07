@@ -4,6 +4,9 @@
     "description": "Larastan - Discover bugs in your code without running it. A phpstan/phpstan extension for Laravel",
     "repository": "https://github.com/larastan/larastan",
     "first_party": false,
+    "capabilities": [
+        "static-analysis"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

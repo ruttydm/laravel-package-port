@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ozkanozcan/laravel-postmark-rust",
+    "name": "laravel-postmark",
+    "description": "Postmark mail transport for Laravel for Rust, with a framework-independent Postmark email API client.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}

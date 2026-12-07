@@ -4,6 +4,9 @@
     "description": "Geocoder Service Provider for Laravel",
     "repository": "https://github.com/geocoder-php/GeocoderLaravel",
     "first_party": false,
+    "capabilities": [
+        "geolocation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/codingsince1985/geo-golang",
-                    "url": "https://github.com/codingsince1985/geo-golang"
+                    "url": "https://github.com/codingsince1985/geo-golang",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

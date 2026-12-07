@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/shadowbane/laravel-go-phpsession",
+    "name": "github.com/shadowbane/laravel-go-phpsession",
+    "description": "Share Laravel sessions, logins and remember-me between a PHP Laravel app and Laravel for Go (go.laravel.com).",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "application-architecture"
+    ]
+}

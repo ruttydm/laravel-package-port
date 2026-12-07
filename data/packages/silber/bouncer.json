@@ -4,6 +4,9 @@
     "description": "Eloquent roles and abilities.",
     "repository": "https://github.com/JosephSilber/bouncer",
     "first_party": false,
+    "capabilities": [
+        "roles-and-permissions"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -21,7 +24,9 @@
                 },
                 {
                     "name": "github.com/casbin/casbin/v3",
-                    "url": "https://github.com/apache/casbin"
+                    "url": "https://github.com/apache/casbin",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

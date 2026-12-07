@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-ai-credits",
+    "name": "laravel-rust-ai-credits",
+    "description": "Atomic AI credit accounts, double-spend-proof reservations, idempotent grants/clawbacks, and fenced at-least-once meter outbox for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "llm-integration"
+    ]
+}

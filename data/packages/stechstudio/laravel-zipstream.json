@@ -4,5 +4,8 @@
     "description": "A fast and simple streaming zip file downloader for Laravel.",
     "repository": "https://github.com/stechstudio/laravel-zipstream",
     "first_party": false,
+    "capabilities": [
+        "file-storage"
+    ],
     "ports": {}
 }

@@ -1,0 +1,14 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "phone-numbers-and-addresses",
+    "name": "Phone numbers and addresses",
+    "area": "Localization",
+    "description": "Parse, validate and format phone numbers and postal addresses for any country.",
+    "aliases": [
+        "libphonenumber",
+        "e164",
+        "address",
+        "countries",
+        "postal codes"
+    ]
+}

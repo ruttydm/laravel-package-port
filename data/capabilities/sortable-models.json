@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "sortable-models",
+    "name": "Sortable models",
+    "area": "Data & Eloquent",
+    "description": "Keep a manual order on rows and move them up and down.",
+    "aliases": [
+        "order column",
+        "drag and drop order",
+        "position"
+    ]
+}

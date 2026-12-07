@@ -4,5 +4,10 @@
     "description": "A custom package for Filament with login flow, profile and teams support.",
     "repository": "https://github.com/Jacobtims/filament-breezy",
     "first_party": false,
+    "capabilities": [
+        "admin-panels",
+        "authentication",
+        "two-factor-authentication"
+    ],
     "ports": {}
 }

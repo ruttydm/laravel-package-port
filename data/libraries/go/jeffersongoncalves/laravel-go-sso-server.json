@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-sso-server",
+    "name": "github.com/jeffersongoncalves/laravel-go-sso-server",
+    "description": "SSO server (identity provider) for Laravel for Go: OAuth2 authorization code + PKCE, RS256 tokens with rotating JWKS keys, signed userinfo and single logout webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "oauth-server"
+    ]
+}

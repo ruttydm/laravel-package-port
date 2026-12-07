@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "progressive-web-apps",
+    "name": "Progressive web apps",
+    "area": "Frontend & UI",
+    "description": "Add a web manifest and service worker so the app can be installed.",
+    "aliases": [
+        "pwa",
+        "service worker",
+        "manifest",
+        "offline"
+    ]
+}

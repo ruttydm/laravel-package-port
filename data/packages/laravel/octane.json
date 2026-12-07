@@ -4,6 +4,9 @@
     "description": "Supercharge your Laravel application's performance.",
     "repository": "https://github.com/laravel/octane",
     "first_party": true,
+    "capabilities": [
+        "deployment"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

@@ -1,0 +1,36 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "dbt/odbc-driver",
+    "description": "ODBC Driver for Laravel 12+",
+    "repository": "https://github.com/DeBoerTool/odbc-driver",
+    "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No database driver yet. alexbrainman/odbc is the common Go ODBC driver for database/sql.",
+            "alternatives": [
+                {
+                    "name": "github.com/alexbrainman/odbc",
+                    "url": "https://github.com/alexbrainman/odbc",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No database driver yet. odbc-api is the maintained Rust ODBC binding to build one on.",
+            "alternatives": [
+                {
+                    "name": "odbc-api",
+                    "url": "https://github.com/pacman82/odbc-api",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
+        }
+    }
+}

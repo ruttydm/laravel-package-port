@@ -4,6 +4,9 @@
     "description": "A DOMPDF Wrapper for Laravel",
     "repository": "https://github.com/barryvdh/laravel-dompdf",
     "first_party": false,
+    "capabilities": [
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -29,7 +34,8 @@
                 },
                 {
                     "name": "laravel-rust-pdf",
-                    "url": "https://github.com/bowerbird-si/laravel-rust-pdf"
+                    "url": "https://github.com/bowerbird-si/laravel-rust-pdf",
+                    "relation": "port"
                 }
             ]
         }

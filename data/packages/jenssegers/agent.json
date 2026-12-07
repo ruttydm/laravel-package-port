@@ -4,6 +4,9 @@
     "description": "Desktop/mobile user agent parser with support for Laravel, based on Mobiledetect",
     "repository": "https://github.com/jenssegers/agent",
     "first_party": false,
+    "capabilities": [
+        "user-agent-detection"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -12,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "github.com/ua-parser/uap-go",
-                    "url": "https://github.com/ua-parser/uap-go"
+                    "url": "https://github.com/ua-parser/uap-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
@@ -28,7 +33,8 @@
             "status": "ported",
             "name": "laravel-user-agent-rust",
             "url": "https://github.com/mischasigtermans/laravel-user-agent-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "relation": "similar",
+            "notes": "Covers about 90% with the same method names: `is()`, mobile, tablet, phone and desktop checks, browser, platform, device, robots, versions and languages. Not covered: `match()` with a custom regex.",
             "alternatives": [
                 {
                     "name": "laravel-rust-visitor-fingerprint",

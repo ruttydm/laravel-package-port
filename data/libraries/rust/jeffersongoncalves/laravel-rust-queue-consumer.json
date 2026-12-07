@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-queue-consumer",
+    "name": "laravel-rust-queue-consumer",
+    "description": "Queue driver for Laravel for Rust that hands jobs to a queue hub over HTTP; the hub runs each job back through queue:work.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

@@ -4,6 +4,9 @@
     "description": "A deterministic Laravel security gate for CI and deployment pipelines",
     "repository": "https://github.com/dgtlss/warden",
     "first_party": false,
+    "capabilities": [
+        "security-audits"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

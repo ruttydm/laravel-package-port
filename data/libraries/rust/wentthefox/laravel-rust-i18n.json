@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/wentthefox/laravel-rust-i18n",
+    "name": "laravel-rust-i18n",
+    "description": "ICU MessageFormat localization for Laravel for Rust: a Rust crate, an npm package for Vue and React, and a converter for Laravel PHP lang files.",
+    "status": "ported",
+    "capabilities": [
+        "translations",
+        "javascript-integration"
+    ]
+}

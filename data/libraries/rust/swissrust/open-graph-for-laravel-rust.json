@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/swissrust/open-graph-for-laravel-rust",
+    "name": "open-graph-for-laravel-rust",
+    "description": "Link previews for Laravel for Rust applications: reads a page's Open Graph data safely, with protection against requests to your internal network.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "web-crawling"
+    ]
+}

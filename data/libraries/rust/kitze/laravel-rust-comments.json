@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-comments",
+    "name": "laravel-rust-comments",
+    "description": "Threaded comments, emoji reactions, reports, moderation, and rate limits for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "trees-and-hierarchies"
+    ]
+}

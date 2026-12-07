@@ -4,6 +4,10 @@
     "description": "Convert a webpage to an image or pdf using headless Chrome",
     "repository": "https://github.com/spatie/browsershot",
     "first_party": false,
+    "capabilities": [
+        "screenshots",
+        "pdf-generation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,11 +18,15 @@
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
-                    "url": "https://github.com/chromedp/chromedp"
+                    "url": "https://github.com/chromedp/chromedp",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/go-rod/rod",
-                    "url": "https://github.com/go-rod/rod"
+                    "url": "https://github.com/go-rod/rod",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

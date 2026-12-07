@@ -1,0 +1,15 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "templating",
+    "name": "Templates, HTML and Markdown",
+    "area": "Frontend & UI",
+    "description": "Render views with a template engine, build HTML in code, or render Markdown.",
+    "aliases": [
+        "twig",
+        "blade",
+        "html builder",
+        "views",
+        "markdown",
+        "commonmark"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "sitemaps-and-feeds",
+    "name": "Sitemaps and feeds",
+    "area": "SEO & Content",
+    "description": "Generate XML sitemaps and RSS or Atom feeds.",
+    "aliases": [
+        "sitemap.xml",
+        "rss",
+        "atom",
+        "feed"
+    ]
+}

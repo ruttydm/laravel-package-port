@@ -4,6 +4,10 @@
     "description": "Validate credit card number, expiration date, cvc",
     "repository": "https://github.com/laravel-validation-rules/credit-card",
     "first_party": false,
+    "capabilities": [
+        "validation",
+        "payments"
+    ],
     "ports": {
         "rust": {
             "status": "ported",
@@ -19,7 +23,8 @@
             "alternatives": [
                 {
                     "name": "github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
-                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules"
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "relation": "similar"
                 }
             ]
         }

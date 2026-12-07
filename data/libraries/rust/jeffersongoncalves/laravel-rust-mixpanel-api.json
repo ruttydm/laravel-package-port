@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-mixpanel-api",
+    "name": "laravel-rust-mixpanel-api",
+    "description": "Mixpanel API client for Laravel for Rust: track events, profiles, insights, funnels, retention and raw export.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ]
+}

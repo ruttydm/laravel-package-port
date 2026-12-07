@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-betterauth-migrate",
+    "name": "laravel-rust-betterauth-migrate",
+    "description": "Zero-lockout migration toolkit from Better Auth to Laravel for Rust: byte-exact scrypt-to-bcrypt dual login, API key/mobile hash compatibility, and user importers.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "api-tokens"
+    ]
+}

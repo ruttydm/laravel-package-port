@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-autentique",
+    "name": "laravel-rust-autentique",
+    "description": "Autentique e-signature GraphQL client for Laravel for Rust: documents, signers, links, folders and signed webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

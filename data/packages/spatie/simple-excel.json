@@ -4,6 +4,9 @@
     "description": "Read and write simple Excel and CSV files",
     "repository": "https://github.com/spatie/simple-excel",
     "first_party": false,
+    "capabilities": [
+        "excel-import-export"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -14,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",
-                    "url": "https://github.com/qax-os/excelize"
+                    "url": "https://github.com/qax-os/excelize",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },

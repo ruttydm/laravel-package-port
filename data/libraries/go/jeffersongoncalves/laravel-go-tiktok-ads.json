@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-tiktok-ads",
+    "name": "github.com/jeffersongoncalves/laravel-go-tiktok-ads",
+    "description": "TikTok Marketing API client for Laravel for Go: campaigns, ad groups, integrated reports and custom audiences.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

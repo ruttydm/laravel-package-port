@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "activity-log",
+    "name": "Activity and audit log",
+    "area": "Data & Eloquent",
+    "description": "Record who did what in your app, including logins and sent notifications.",
+    "aliases": [
+        "audit log",
+        "audit trail",
+        "auditing",
+        "user activity",
+        "login history",
+        "authentication log",
+        "notification log"
+    ]
+}

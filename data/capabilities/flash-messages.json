@@ -1,0 +1,17 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "flash-messages",
+    "name": "Flash messages and toasts",
+    "area": "Frontend & UI",
+    "description": "Show one-time alerts and toasts after a redirect.",
+    "aliases": [
+        "flash",
+        "alerts",
+        "toasts",
+        "notifications"
+    ],
+    "built_in": {
+        "go": "Session flash data covers this. Flash any value, such as a list of alerts, and share it with Inertia pages.",
+        "rust": "Session flash data (`session.flash(...)` or `with(...)` on a redirect) covers this, and can be shared with Inertia pages."
+    }
+}

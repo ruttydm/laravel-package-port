@@ -4,6 +4,9 @@
     "description": "Rapidly build MCP servers for your Laravel applications.",
     "repository": "https://github.com/laravel/mcp",
     "first_party": true,
+    "capabilities": [
+        "mcp-servers"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,15 +16,20 @@
             "alternatives": [
                 {
                     "name": "laravel-go-mcp",
-                    "url": "https://github.com/itsmirik/laravel-go-mcp"
+                    "url": "https://github.com/itsmirik/laravel-go-mcp",
+                    "relation": "port"
                 },
                 {
                     "name": "github.com/modelcontextprotocol/go-sdk",
-                    "url": "https://github.com/modelcontextprotocol/go-sdk"
+                    "url": "https://github.com/modelcontextprotocol/go-sdk",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/mark3labs/mcp-go",
-                    "url": "https://github.com/mark3labs/mcp-go"
+                    "url": "https://github.com/mark3labs/mcp-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-mcp-oauth",

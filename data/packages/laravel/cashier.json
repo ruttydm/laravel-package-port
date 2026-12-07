@@ -4,6 +4,10 @@
     "description": "Laravel Cashier provides an expressive, fluent interface to Stripe's subscription billing services.",
     "repository": "https://github.com/laravel/cashier-stripe",
     "first_party": true,
+    "capabilities": [
+        "subscription-billing",
+        "payments"
+    ],
     "ports": {
         "go": {
             "status": "ported",
@@ -13,11 +17,14 @@
             "alternatives": [
                 {
                     "name": "github.com/stripe/stripe-go",
-                    "url": "https://github.com/stripe/stripe-go"
+                    "url": "https://github.com/stripe/stripe-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-stripe",
-                    "url": "https://github.com/jeffersongoncalves/laravel-go-stripe"
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-stripe",
+                    "relation": "similar"
                 }
             ]
         },

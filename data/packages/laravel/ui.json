@@ -4,6 +4,9 @@
     "description": "Laravel UI utilities and presets.",
     "repository": "https://github.com/laravel/ui",
     "first_party": true,
+    "capabilities": [
+        "authentication"
+    ],
     "ports": {
         "go": {
             "status": "not-applicable",

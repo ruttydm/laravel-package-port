@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-sponsors",
+    "name": "github.com/kitze/laravel-go-sponsors",
+    "description": "Reusable sponsor slot engine for Laravel for Go: atomic FIFO spotlight queue, lifetime locks, daily-shuffled grid slots, Polar activation, and remote feeds.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

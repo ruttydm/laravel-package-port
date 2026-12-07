@@ -4,16 +4,22 @@
     "description": "Automatic generation of API documentation for Laravel applications.",
     "repository": "https://github.com/dedoc/scramble",
     "first_party": false,
+    "capabilities": [
+        "api-documentation"
+    ],
     "ports": {
         "go": {
             "status": "ported",
             "name": "laravel-go-openapi",
             "url": "https://github.com/webville-dev/laravel-go-openapi",
-            "notes": "Equivalent package, not a direct port. Infers OpenAPI 3.1 docs from routes, form structs, rules and response types, served with Scalar or Swagger UI.",
+            "relation": "similar",
+            "notes": "Covers about 90%: OpenAPI 3.1 inferred from routes, form structs, rules and response types with no annotations, error responses, security schemes, Scalar or Swagger UI, an export and check command, and `//openapi:` overrides. Docs are on by default rather than local-only.",
             "alternatives": [
                 {
                     "name": "github.com/swaggo/swag",
-                    "url": "https://github.com/swaggo/swag"
+                    "url": "https://github.com/swaggo/swag",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/Nermin314/lgo-openapi",

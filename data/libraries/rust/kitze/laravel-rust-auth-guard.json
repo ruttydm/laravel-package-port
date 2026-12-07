@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitze/laravel-rust-auth-guard",
+    "name": "laravel-rust-auth-guard",
+    "description": "Auth security primitives for Laravel for Rust: trusted-proxy-aware RealClientIp extractor, open-redirect-proof SafeRedirect, 60s/5-per-hour ResendCooldown, wildcard TrustedOrigins, and secret/PII error & tracing redaction.",
+    "status": "ported",
+    "capabilities": [
+        "authentication",
+        "rate-limiting"
+    ]
+}

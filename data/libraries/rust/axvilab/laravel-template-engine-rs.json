@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/axvilab/laravel-template-engine-rs",
+    "name": "laravel-template-engine",
+    "description": "Templates for emails, documents and notifications that your team edits, stored in the database.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "templating"
+    ]
+}

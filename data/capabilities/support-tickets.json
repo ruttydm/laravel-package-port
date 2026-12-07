@@ -1,0 +1,12 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "support-tickets",
+    "name": "Support tickets",
+    "area": "Messaging & Notifications",
+    "description": "Track customer support tickets with labels, categories and messages.",
+    "aliases": [
+        "helpdesk",
+        "tickets",
+        "customer support"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "application-architecture",
+    "name": "Application architecture",
+    "area": "Developer Tools & Testing",
+    "description": "Organize code into actions, modules or repositories, and set stricter defaults.",
+    "aliases": [
+        "actions",
+        "modules",
+        "repository pattern",
+        "ddd",
+        "structure",
+        "strict mode",
+        "defaults"
+    ]
+}

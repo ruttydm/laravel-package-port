@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors",
+    "name": "laravel-rust-lgpd-vendors",
+    "description": "LGPD vendor register for Laravel for Rust: processors, DPAs, international transfers, periodic reviews and offboarding.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}
