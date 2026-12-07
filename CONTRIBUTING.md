@@ -77,6 +77,7 @@ If a package has several ports, list the extras under `alternatives`. The main e
 - When the original author has a port, it is always the main entry, even if it is still `in-progress` and a community port is more complete.
 - Otherwise, the main entry is the most complete direct port (see below).
 - When a better port appears, promote it and move the previous main entry into `alternatives`. When the main entry falls behind, or turns out not to port this package, demote it the same way. A pull request that does this should explain why the new main entry is the better choice.
+- A community port only replaces another community port as the main entry when it is clearly more complete: it has several substantial features of the package that the current main entry lacks, and keeps up with it on almost everything else. Catching up, or pulling ahead by one command or feature, isn't enough; on a close call the current main entry stays. We check each feature in the code of a tagged release, so comparison tables in pull requests help us review but don't decide it.
 - Never remove a port, and never replace an official main entry with a community port.
 
 ```json
