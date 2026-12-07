@@ -1,0 +1,36 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "fedeisas/laravel-mail-css-inliner",
+    "description": "Inline the CSS of your HTML emails using Laravel",
+    "repository": "https://github.com/fedeisas/laravel-mail-css-inliner",
+    "first_party": false,
+    "capabilities": [
+        "email"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. go-premailer inlines CSS into HTML; call it on outgoing mail yourself.",
+            "alternatives": [
+                {
+                    "name": "github.com/vanng822/go-premailer",
+                    "url": "https://github.com/vanng822/go-premailer",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. The css-inline crate inlines CSS into HTML; call it on outgoing mail yourself.",
+            "alternatives": [
+                {
+                    "name": "css-inline",
+                    "url": "https://github.com/Stranger6667/css-inline",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-login-link",
+    "description": "Quickly login to your local environment",
+    "repository": "https://github.com/spatie/laravel-login-link",
+    "first_party": false,
+    "capabilities": [
+        "authentication",
+        "local-development"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port"
+        },
+        "rust": {
+            "status": "needs-port"
+        }
+    }
+}

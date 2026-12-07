@@ -26,6 +26,11 @@
             "monthly_downloads": 283078,
             "stars": 152
         },
+        "asantibanez/livewire-charts": {
+            "total_downloads": 1141058,
+            "monthly_downloads": 26183,
+            "stars": 897
+        },
         "ashallendesign/short-url": {
             "total_downloads": 3273750,
             "monthly_downloads": 206354,
@@ -156,6 +161,11 @@
             "monthly_downloads": 2004500,
             "stars": 2932
         },
+        "dbt/odbc-driver": {
+            "total_downloads": 216878,
+            "monthly_downloads": 10428,
+            "stars": 30
+        },
         "dedoc/scramble": {
             "total_downloads": 23893197,
             "monthly_downloads": 3547538,
@@ -195,6 +205,11 @@
             "total_downloads": 303634,
             "monthly_downloads": 29541,
             "stars": 203
+        },
+        "fedeisas/laravel-mail-css-inliner": {
+            "total_downloads": 5414565,
+            "monthly_downloads": 147135,
+            "stars": 592
         },
         "filament/filament": {
             "total_downloads": 55088346,
@@ -421,6 +436,11 @@
             "monthly_downloads": 2826023,
             "stars": 3058
         },
+        "laravel/browser-kit-testing": {
+            "total_downloads": 10897490,
+            "monthly_downloads": 166834,
+            "stars": 515
+        },
         "laravel/cashier": {
             "total_downloads": 41982675,
             "monthly_downloads": 3101093,
@@ -445,6 +465,16 @@
             "total_downloads": 83373370,
             "monthly_downloads": 8675745,
             "stars": 1761
+        },
+        "laravel/head": {
+            "total_downloads": 331746,
+            "monthly_downloads": 108294,
+            "stars": 126
+        },
+        "laravel/helpers": {
+            "total_downloads": 71980798,
+            "monthly_downloads": 1951529,
+            "stars": 810
         },
         "laravel/horizon": {
             "total_downloads": 130041808,
@@ -1056,6 +1086,11 @@
             "monthly_downloads": 373742,
             "stars": 1307
         },
+        "spatie/laravel-login-link": {
+            "total_downloads": 2262560,
+            "monthly_downloads": 203973,
+            "stars": 463
+        },
         "spatie/laravel-mailcoach-mailer": {
             "total_downloads": 606997,
             "monthly_downloads": 46464,
@@ -1185,6 +1220,11 @@
             "total_downloads": 4294599,
             "monthly_downloads": 281281,
             "stars": 334
+        },
+        "spatie/laravel-slack-slash-command": {
+            "total_downloads": 933891,
+            "monthly_downloads": 55618,
+            "stars": 254
         },
         "spatie/laravel-sluggable": {
             "total_downloads": 16567388,
@@ -1365,6 +1405,11 @@
             "total_downloads": 57881584,
             "monthly_downloads": 1429453,
             "stars": 11472
+        },
+        "ultrono/laravel-sitemap": {
+            "total_downloads": 555799,
+            "monthly_downloads": 20945,
+            "stars": 36
         },
         "unisharp/laravel-filemanager": {
             "total_downloads": 3910671,

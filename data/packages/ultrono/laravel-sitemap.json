@@ -1,0 +1,34 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "ultrono/laravel-sitemap",
+    "description": "Sitemap generator for Laravel 11, 12 and 13",
+    "repository": "https://github.com/ultrono/laravel-sitemap",
+    "first_party": false,
+    "capabilities": [
+        "sitemaps-and-feeds"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No port of this package's API. Spatie's official laravel-sitemap port also generates XML sitemaps and sitemap indexes.",
+            "alternatives": [
+                {
+                    "name": "github.com/spatie/laravel-sitemap-go",
+                    "url": "https://github.com/spatie/laravel-sitemap-go",
+                    "relation": "similar"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No port of this package's API. Spatie's official laravel-sitemap port also generates XML sitemaps and sitemap indexes.",
+            "alternatives": [
+                {
+                    "name": "spatie-laravel-sitemap",
+                    "url": "https://github.com/spatie/laravel-sitemap-rust",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
+}

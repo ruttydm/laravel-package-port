@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "asantibanez/livewire-charts",
+    "description": "Livewire Charts",
+    "repository": "https://github.com/asantibanez/livewire-charts",
+    "first_party": false,
+    "capabilities": [
+        "ui-components",
+        "reactive-components"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No port yet, though Livewire itself has a Go port it could build on."
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No port yet, though Livewire itself has a Rust port it could build on."
+        }
+    }
+}

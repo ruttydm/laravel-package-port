@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel/helpers",
+    "description": "Provides backwards compatibility for helpers in the latest Laravel release.",
+    "repository": "https://github.com/laravel/helpers",
+    "first_party": true,
+    "capabilities": [
+        "code-upgrades"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Keeps the global array_* and str_* helpers that Laravel 5.8 removed working for old code. Rust and Go apps have no older code that calls them."
+        },
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Keeps the global array_* and str_* helpers that Laravel 5.8 removed working for old code. Rust and Go apps have no older code that calls them."
+        }
+    }
+}

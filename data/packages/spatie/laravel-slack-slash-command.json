@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-slack-slash-command",
+    "description": "Make a Laravel app respond to a slash command from Slack",
+    "repository": "https://github.com/spatie/laravel-slack-slash-command",
+    "first_party": false,
+    "capabilities": [
+        "chat-notifications",
+        "webhooks"
+    ],
+    "ports": {
+        "go": {
+            "status": "needs-port"
+        },
+        "rust": {
+            "status": "needs-port"
+        }
+    }
+}

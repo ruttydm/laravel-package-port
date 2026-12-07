@@ -180,6 +180,51 @@
                 ]
             }
         },
+        "laravel/chisel": {
+            "description": "Scripts that strip unused code from starter kits",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Chisel powers the PHP starter kits' cleanup scripts. Rust apps don't need it."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Chisel powers the PHP starter kits' cleanup scripts. Go apps don't need it."
+            }
+        },
+        "laravel/nova": {
+            "description": "Admin panel (sold by Laravel, not on Packagist)",
+            "rust": {
+                "status": "library",
+                "notes": "There's no Nova port. Filament's official Rust port is in progress; until then, laravel-rust-admin covers resource tables, forms, actions and a dashboard.",
+                "libraries": [
+                    {
+                        "name": "laravel-rust-admin",
+                        "url": "https://github.com/n7olkachev/laravel-rust-admin"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "There's no Nova port. Filament's official Go port is in progress; until then, Tungsten is a community admin panel rendered with Inertia and React.",
+                "libraries": [
+                    {
+                        "name": "github.com/florinp/tungsten",
+                        "url": "https://github.com/florinp/tungsten"
+                    }
+                ]
+            }
+        },
+        "laravel/pao": {
+            "description": "Agent-friendly output for PHPUnit and Pest",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Pao condenses PHP test output for coding agents. `cargo test` output is already short; add `-q` for one line per test binary."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Pao condenses PHP test output for coding agents. `go test ./...` prints one line per package, and `go test -json` gives agents structured results."
+            }
+        },
         "laravel/pint": {
             "description": "Code style fixer",
             "rust": {
@@ -271,6 +316,29 @@
                     {
                         "name": "github.com/JohannesKaufmann/html-to-markdown",
                         "url": "https://github.com/JohannesKaufmann/html-to-markdown"
+                    }
+                ]
+            }
+        },
+        "livewire/flux-pro": {
+            "description": "Flux's paid components (not on Packagist)",
+            "rust": {
+                "status": "library",
+                "notes": "Flux for React, the official port of Flux, includes Table, Toast and OTP input. It doesn't list the date picker, calendar, chart, editor or command palette yet.",
+                "libraries": [
+                    {
+                        "name": "Flux for React",
+                        "url": "https://fluxui.dev/react/docs/installation"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "Flux for React, the official port of Flux, includes Table, Toast and OTP input. It doesn't list the date picker, calendar, chart, editor or command palette yet.",
+                "libraries": [
+                    {
+                        "name": "Flux for React",
+                        "url": "https://fluxui.dev/react/docs/installation"
                     }
                 ]
             }
