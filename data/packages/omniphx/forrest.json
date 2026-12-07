@@ -7,11 +7,15 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/k-capehart/go-salesforce/v3` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs.",
+            "notes": "No Laravel port yet. `github.com/k-capehart/go-salesforce/v3` is a general-purpose library, not a Laravel package. A young community SDK for Salesforce's REST APIs. laravel-go-salesforce is a Laravel for Go Salesforce client (SOQL, SOSL and sObject CRUD) that ports jeffersongoncalves/laravel-salesforce, not Forrest.",
             "alternatives": [
                 {
                     "name": "github.com/k-capehart/go-salesforce/v3",
                     "url": "https://github.com/k-capehart/go-salesforce"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-salesforce",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-salesforce"
                 }
             ]
         },

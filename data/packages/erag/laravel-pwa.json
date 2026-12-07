@@ -20,11 +20,15 @@
         },
         "go": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. laravel-go-pwa-service-worker serves a service worker with offline fallback, but no manifest or install prompt.",
+            "notes": "No Laravel port yet. laravel-go-pwa-service-worker serves a service worker with offline fallback, and laravel-go-pwa-favicon serves a web app manifest with icons, but neither has an install prompt or the package's single setup.",
             "alternatives": [
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-pwa-service-worker",
                     "url": "https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-pwa-favicon",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-pwa-favicon"
                 }
             ]
         }

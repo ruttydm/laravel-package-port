@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/stripe/stripe-go",
                     "url": "https://github.com/stripe/stripe-go"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-stripe",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-stripe"
                 }
             ]
         },
