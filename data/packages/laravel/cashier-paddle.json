@@ -18,7 +18,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-cashier-paddle",
-            "url": "https://github.com/rivervo/laravel-cashier-paddle"
+            "url": "https://github.com/rivervo/laravel-cashier-paddle",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-paddle",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-paddle"
+                }
+            ]
         }
     }
 }

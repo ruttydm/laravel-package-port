@@ -12,8 +12,10 @@
             "notes": "Records requests, queries, cache, commands, scheduled tasks, jobs, exceptions, logs, mail, notifications, outgoing requests and users, and ships them through the Nightwatch agent."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "OpenTelemetry tracing is built in, but there is no Nightwatch agent for Rust yet."
+            "status": "ported",
+            "name": "laravel-rust-nightwatch",
+            "url": "https://github.com/reusserdesign/laravel-rust-nightwatch",
+            "notes": "Records requests, queries, cache, commands, scheduled tasks, jobs, exceptions, logs, mail, notifications, outgoing requests and users, and ships them through the Nightwatch agent."
         }
     }
 }

@@ -25,6 +25,10 @@
                 {
                     "name": "stripe-for-laravel-rust",
                     "url": "https://github.com/swissrust/stripe-for-laravel-rust"
+                },
+                {
+                    "name": "laravel-rust-stripe",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-stripe"
                 }
             ]
         }
