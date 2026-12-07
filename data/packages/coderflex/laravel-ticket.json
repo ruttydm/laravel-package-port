@@ -10,7 +10,13 @@
             "name": "laravel-ticket",
             "url": "https://github.com/coderflexx/laravel-ticket-rs",
             "official": true,
-            "notes": "Official Rust port with the same tables, columns and stored values."
+            "notes": "Official Rust port with the same tables, columns and stored values. laravel-rust-help-desk is a similar ticketing package (a port of jeffersongoncalves/laravel-help-desk), not a port of this one.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-help-desk",
+                    "url": "https://github.com/jeffersongoncalves/laravel-rust-help-desk"
+                }
+            ]
         }
     }
 }
