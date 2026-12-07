@@ -9,17 +9,13 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/bugsnag/bugsnag-go/v2` covers the same need but isn't a port of this package. Bugsnag's official Go notifier; it can wrap your app's `http.Handler` to report panics.",
-            "alternatives": [
-                {
-                    "name": "github.com/bugsnag/bugsnag-go/v2",
-                    "url": "https://github.com/bugsnag/bugsnag-go",
-                    "official": true,
-                    "relation": "similar",
-                    "general_purpose": true
-                }
-            ]
+            "status": "ported",
+            "name": "github.com/bugsnag/bugsnag-go/v2",
+            "url": "https://github.com/bugsnag/bugsnag-go",
+            "official": true,
+            "relation": "similar",
+            "general_purpose": true,
+            "notes": "Bugsnag's official Go notifier, the vendor's supported way to use Bugsnag from Go. Report failures by calling `bugsnag.Notify` from the app's `Report` hook; Laravel for Go reports panics and failed jobs there. Not covered: a log channel, automatic breadcrumbs, the signed-in user and the deploy command."
         },
         "rust": {
             "status": "needs-port",

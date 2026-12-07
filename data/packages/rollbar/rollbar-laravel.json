@@ -9,17 +9,13 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. `github.com/rollbar/rollbar-go` covers the same need but isn't a port of this package. Rollbar's official Go SDK.",
-            "alternatives": [
-                {
-                    "name": "github.com/rollbar/rollbar-go",
-                    "url": "https://github.com/rollbar/rollbar-go",
-                    "official": true,
-                    "relation": "similar",
-                    "general_purpose": true
-                }
-            ]
+            "status": "ported",
+            "name": "github.com/rollbar/rollbar-go",
+            "url": "https://github.com/rollbar/rollbar-go",
+            "official": true,
+            "relation": "similar",
+            "general_purpose": true,
+            "notes": "Rollbar's official Go SDK, the vendor's supported way to use Rollbar from Go. Report failures by calling `rollbar.Error` from the app's `Report` hook. Not covered: a log channel, person and session data, and framework event telemetry."
         },
         "rust": {
             "status": "needs-port",
