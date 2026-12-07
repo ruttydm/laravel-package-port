@@ -10,7 +10,13 @@
             "name": "github.com/spatie/laravel-responsecache-go",
             "url": "https://github.com/spatie/laravel-responsecache-go",
             "official": true,
-            "notes": "Spatie's official Go port."
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "laravel-go-page-cache",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-page-cache"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

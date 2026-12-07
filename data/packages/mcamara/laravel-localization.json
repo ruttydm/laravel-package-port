@@ -18,6 +18,10 @@
                 {
                     "name": "laravel-go-i18n",
                     "url": "https://github.com/kitze/laravel-go-i18n"
+                },
+                {
+                    "name": "laravel-go-locale-cookie",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-locale-cookie"
                 }
             ]
         },

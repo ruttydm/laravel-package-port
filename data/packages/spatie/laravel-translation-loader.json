@@ -7,7 +7,13 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "Laravel for Go has no translator built in, and nothing loads translations from the database."
+            "notes": "No direct port yet. laravel-go-translation-manager is a translator that layers database overrides on top of JSON lang files; equivalent package, not a direct port.",
+            "alternatives": [
+                {
+                    "name": "laravel-go-translation-manager",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-translation-manager"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

@@ -16,6 +16,10 @@
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/purifier",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/purifier"
+                },
+                {
+                    "name": "laravel-go-html-sanitizer",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-html-sanitizer"
                 }
             ]
         },

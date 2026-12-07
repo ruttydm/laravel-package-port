@@ -15,6 +15,10 @@
                 {
                     "name": "github.com/yuin/goldmark/v2",
                     "url": "https://github.com/yuin/goldmark"
+                },
+                {
+                    "name": "laravel-go-markdown",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-markdown"
                 }
             ]
         },
