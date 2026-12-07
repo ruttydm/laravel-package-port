@@ -11,6 +11,7 @@ use Laravel\Mcp\Server;
 use Laravel\Mcp\Server\Attributes\Instructions;
 use Laravel\Mcp\Server\Attributes\Name;
 use Laravel\Mcp\Server\Attributes\Version;
+use Laravel\Mcp\Server\Tool;
 
 #[Name('Laravel across languages')]
 #[Version('1.0.0')]
@@ -25,11 +26,18 @@ official, verified, direct ports, and mention gaps to the user. Data comes from 
 TEXT)]
 class CatalogServer extends Server
 {
-    protected array $tools = [
+    /**
+     * Also listed on the /agents page.
+     *
+     * @var list<class-string<Tool>>
+     */
+    public const TOOLS = [
         SearchCatalog::class,
         FindEquivalent::class,
         GetCapability::class,
         GetLibrary::class,
         PlanComposerMigration::class,
     ];
+
+    protected array $tools = self::TOOLS;
 }

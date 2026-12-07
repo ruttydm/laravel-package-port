@@ -46,3 +46,25 @@ test('the real directory renders and finds spatie/laravel-permission ports', fun
     $this->get(route('directory.index'))->assertOk()->assertSee('Roles and permissions');
     $this->get(route('directory.index', ['q' => 'spatie/laravel-permission', 'language' => 'go']))->assertOk()->assertSee('is a PHP package');
 });
+
+test('the directory is the home page, points to port status, and lists the most popular packages per language', function () {
+    $this->get('/')
+        ->assertOk()
+        ->assertSee('Package directory')
+        ->assertSee("We're still tracking ports.", false)
+        ->assertSee(route('ports.index'))
+        ->assertSeeInOrder(['Most popular', 'Browse by what it does']);
+});
+
+test('old port status links with filters redirect to /ports', function () {
+    $this->get('/?status=needs-port&language=go')
+        ->assertRedirect(route('ports.index', ['status' => 'needs-port', 'language' => 'go']));
+    $this->get('/directory?q=pdf')->assertRedirect(route('directory.index', ['q' => 'pdf']));
+});
+
+test('most popular ranks rust by stars plus recent downloads and leaves out general-purpose libraries', function () {
+    $this->get(route('directory.index', ['language' => 'rust']))
+        ->assertOk()
+        ->assertSeeInOrder(['data-popular="rust"', 'popular-community', 'popular-rs'], false)
+        ->assertDontSee('auth-crate');
+});

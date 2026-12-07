@@ -139,3 +139,11 @@ test('search finds libraries by the php package they replace', function () {
         ->assertJsonPath('data.libraries.0.name', 'github.com/someone/popular-go')
         ->assertJsonPath('data.packages.0.name', 'acme/popular');
 });
+
+test('the agents page explains how to connect the mcp server and lists its tools and api endpoints', function () {
+    $this->get(route('agents'))
+        ->assertOk()
+        ->assertSee(url('/mcp'))
+        ->assertSee(['find_equivalent', 'plan_composer_migration'])
+        ->assertSee(route('api.resolve', ['package' => 'spatie/laravel-permission', 'language' => 'go']));
+});

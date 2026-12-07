@@ -27,13 +27,13 @@ data/
 
 The site has two views:
 
-- **Package port status** (`/`): every PHP package and whether it has a Rust or Go port, with coverage across the top 200. Paste a composer.json to see the closest Rust or Go package for each dependency.
-- **Package directory** (`/directory`): for someone building in Rust or Go, a search across every package by name, by the PHP package it replaces, or by what it does (capabilities are listed below the search bar), including native ones with no PHP original, with trust signals (official, verified, latest release, framework version, parity).
+- **Package directory** (`/`, the home page): for someone building in Rust or Go, a search across every package by name, by the PHP package it replaces, or by what it does (capabilities are listed below the search bar), the most popular packages per language, including native ones with no PHP original, with trust signals (official, verified, latest release, framework version, parity).
+- **Package port status** (`/ports`): every PHP package and whether it has a Rust or Go port, with coverage across the top 200. Paste a composer.json to see the closest Rust or Go package for each dependency.
 
 For people and agents:
 
 - **JSON API** at `/api/v1`: packages, capabilities, libraries, `resolve?package=spatie/laravel-permission&language=go`, and `POST composer-plan?language=go` with a composer.json body. Read-only.
-- **MCP server** at `/mcp` (HTTP), with the tools `search_catalog`, `find_equivalent`, `get_capability`, `get_library` and `plan_composer_migration`.
+- **MCP server** at `/mcp` (HTTP; setup on `/agents`), with the tools `search_catalog`, `find_equivalent`, `get_capability`, `get_library` and `plan_composer_migration`.
 - The original flat dump is still at `/packages.json`.
 
 ## Contributing

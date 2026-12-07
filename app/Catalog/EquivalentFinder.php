@@ -150,6 +150,32 @@ class EquivalentFinder
     }
 
     /**
+     * The most popular listed libraries built for the framework, most popular first. The
+     * frameworks themselves and general-purpose libraries are left out. See Library::popularity().
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function popular(?string $language = null, int $limit = 10): array
+    {
+        $frameworks = $this->catalog->languages()
+            ->filter(fn ($each): bool => $each->frameworkUrl !== null)
+            ->map(fn ($each): string => Ref::forUrl($each->key, $each->frameworkUrl))
+            ->all();
+
+        return $this->catalog->listedLibraries()
+            ->filter(fn (Library $library): bool => ! $library->generalPurpose && ! in_array($library->ref, $frameworks, true))
+            ->filter(fn (Library $library): bool => $language === null || $library->language === $language)
+            ->sortByDesc(fn (Library $library): int => $library->popularity())
+            ->take($limit)
+            ->map(fn (Library $library): array => [
+                ...$this->option($library, collect($library->relations)->filter(fn (Relation $relation): bool => str_starts_with($relation->target, 'php:'))->values()->all()),
+                'popularity' => $library->popularity(),
+            ])
+            ->values()
+            ->all();
+    }
+
+    /**
      * Everything that meets a capability in one language: implementations of each PHP package
      * that has it, plus native libraries.
      *

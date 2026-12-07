@@ -6,6 +6,7 @@ use App\Catalog\Capability;
 use App\Catalog\EquivalentFinder;
 use App\Catalog\Library;
 use App\Catalog\PortCatalog;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
@@ -20,8 +21,13 @@ class DirectoryController extends Controller
         protected EquivalentFinder $finder,
     ) {}
 
-    public function index(Request $request): View
+    public function index(Request $request): View|RedirectResponse
     {
+        // The port status page lived at / until it moved to /ports; keep its filtered links working.
+        if ($request->hasAny(['status', 'party', 'scope', 'sort'])) {
+            return redirect()->route('ports.index', $request->query(), 301);
+        }
+
         $validated = $request->validate([
             'q' => ['nullable', 'string', 'max:200'],
             'language' => ['nullable', 'string'],
@@ -48,6 +54,10 @@ class DirectoryController extends Controller
                 ])
                 ->sortBy(fn (array $row): string => $row['capability']->area.' '.$row['capability']->name)
                 ->groupBy(fn (array $row): string => $row['capability']->area),
+            'popular' => ($language ? collect([$language]) : $languages)
+                ->mapWithKeys(fn ($each): array => [$each->key => $this->finder->popular($each->key, 10)])
+                ->all(),
+            'summaries' => $this->catalog->summaries(),
             'libraryCount' => $libraries->count(),
             'nativeCount' => $libraries->filter->isNative()->count(),
         ]);

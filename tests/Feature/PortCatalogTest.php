@@ -1,5 +1,6 @@
 <?php
 
+use App\Catalog\Library;
 use App\Catalog\Port;
 use App\Catalog\PortCatalog;
 use App\Catalog\Ref;
@@ -270,4 +271,12 @@ test('ports:lookup finds listed libraries by tree url and fails for new monorepo
     $this->artisan('ports:lookup', ['query' => ['https://github.com/someone/go-kit/tree/main/billing']])
         ->expectsOutputToContain('not listed')
         ->assertFailed();
+});
+
+test('popularity adds one per 100 recent downloads to stars, and ignores all-time downloads', function () {
+    $library = fn (array $stats): Library => new Library(ref: 'rust:github.com/a/b', language: 'rust', url: 'https://github.com/a/b', name: 'b', stats: $stats);
+
+    expect($library(['stars' => 5, 'downloads' => ['recent' => 1050, 'total' => 900000]])->popularity())->toBe(15)
+        ->and($library(['stars' => 12])->popularity())->toBe(12)
+        ->and($library([])->popularity())->toBe(0);
 });
