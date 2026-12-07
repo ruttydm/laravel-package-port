@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "alifaraun/laravel-moamalat-pay",
+    "description": "Easy - Moamalat Lightbox integration for Laravel.",
+    "repository": "https://github.com/alifaraun/laravel-moamalat-pay",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-moamalat-pay",
+            "url": "https://github.com/MElkmeshi/laravel-moamalat-pay-rust",
+            "notes": "Direct port: Lightbox checkout, transaction lookups, refunds and voids, notification verification, plus a service provider with the PHP package's routes, events and migration."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/MElkmeshi/laravel-moamalat-pay-go",
+            "url": "https://github.com/MElkmeshi/laravel-moamalat-pay-go",
+            "notes": "Direct port: Lightbox checkout, transaction lookups, refunds and voids, notification verification, plus a Laravel for Go package with the PHP package's routes, events and notifications table."
+        }
+    }
+}

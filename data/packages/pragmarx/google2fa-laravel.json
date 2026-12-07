@@ -29,6 +29,10 @@
                 {
                     "name": "laravel-two-factor",
                     "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-two-factor"
+                },
+                {
+                    "name": "laravel-rust-google2fa",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-google2fa"
                 }
             ]
         }
