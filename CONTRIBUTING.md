@@ -6,7 +6,7 @@ Thanks for helping track the Laravel ecosystem beyond PHP! All of the data on th
 
 Matt Stauffer maintains this list with help from [Amp](https://ampcode.com), an AI coding agent, so don't be surprised to see automated replies:
 
-- **Hourly port check.** Every hour, Amp searches GitHub for new Laravel for Rust and Laravel for Go repositories, matches them to the packages on the list (adding the PHP package when it qualifies and isn't listed yet), and commits the ones that qualify straight to `main`. If your port shows up on the site before your pull request is merged, that's why, and your PR may be closed as a duplicate.
+- **Hourly port check.** Every hour, Amp searches GitHub for new Laravel for Rust and Laravel for Go repositories, matches them to the packages on the list (adding the PHP package when it qualifies and isn't listed yet), and commits the ones that qualify straight to `main`. Native libraries with no PHP original get a file in `data/libraries/`. It never marks anything as verified; only reviewers do that. If your port shows up on the site before your pull request is merged, that's why, and your PR may be closed as a duplicate.
 - **Pull request review.** Amp also reviews pull requests against the rules in this file, then merges them, closes them with a reason, applies a corrected version, or flags them for Matt. Its comments are posted from Matt's GitHub account and say they're automated.
 
 Both follow the same rules as everyone else, all described below:
@@ -99,10 +99,62 @@ Be picky about the main entry. It should be the original author's port, or a por
     "status": "needs-port",
     "notes": "No Laravel port yet. `github.com/yeqown/go-qrcode/v2` is a general-purpose library, not a Laravel package.",
     "alternatives": [
-        { "name": "github.com/yeqown/go-qrcode/v2", "url": "https://github.com/yeqown/go-qrcode" }
+        { "name": "github.com/yeqown/go-qrcode/v2", "url": "https://github.com/yeqown/go-qrcode", "relation": "similar", "general_purpose": true }
     ]
 }
 ```
+
+### How an alternative relates to the package
+
+Give every alternative a `relation`, so readers and the API can tell a demoted port from a look-alike:
+
+| `relation` | Use it when…                                                                                   |
+|------------|------------------------------------------------------------------------------------------------|
+| `port`     | Its README says it ports this package, but it isn't the main entry.                            |
+| `similar`  | It covers the same need but isn't a port of this package. This is the default when you leave `relation` out. |
+| `plugin`   | It's an add-on for a port of this package, such as extra Socialite providers.                  |
+
+Two more optional fields work on the main entry and on alternatives:
+
+- `"general_purpose": true` (alternatives only) for a library that isn't built for Laravel for Rust or Go, such as casbin or chromedp.
+- `"wire_compatible": "Same activity_log table and JSON properties"` when it reads and writes the same tables, sessions or serialized formats as the PHP package, so a PHP app and a Rust or Go app can run side by side. Say what is shared.
+
+### Monorepos
+
+When a port lives in a subdirectory of a larger repository, link the subdirectory, for example `https://github.com/redzuandikasasmito/laragox/tree/main/activitylog`. The site treats each subdirectory as its own library (ignoring the branch name, casing, `.git` and trailing slashes), so one monorepo can be listed under many packages. To check whether a URL, crate name or Go module path is already listed, run:
+
+```bash
+php artisan ports:lookup https://github.com/owner/repo/tree/main/subdir
+```
+
+### Port manifests (parity.toml)
+
+Port authors can put a `parity.toml` in the root of the port (or of its monorepo subdirectory) listing each ability of the PHP package as `covered`, `diverged` or `planned`. The format is the one [bowerbird-si's ports](https://github.com/bowerbird-si/oxblade-spaceless/blob/main/parity.toml) use:
+
+```toml
+schema = 1
+
+[upstream]
+package = "spatie/laravel-permission"
+version = "6.20.0"
+
+[parity]
+level = "core"
+verified = 2026-12-06
+
+[[ability]]
+id = "assign-role"
+upstream = "assignRole() gives a user one or more roles"
+status = "covered"
+tests = ["tests/roles.rs::assigns_roles"]
+
+[[ability]]
+id = "wildcard-permissions"
+upstream = "Wildcard permissions such as posts.*"
+status = "planned"
+```
+
+The weekly refresh reads it and shows the counts next to the port, along with its latest release, stars, crates.io downloads and the Laravel for Rust or Go version it builds against. It isn't required, but it's the strongest signal you can give that a port is complete.
 
 ## Adding a package
 
@@ -125,9 +177,66 @@ To add one, create `data/packages/{vendor}/{package}.json`. The file path must m
 - `repository`: the source repository URL
 - `first_party`: `true` for packages maintained by the Laravel team
 - `abandoned`: `true` if Packagist marks it abandoned (optional)
+- `capabilities`: one to three slugs from [`data/capabilities/`](data/capabilities), the needs it meets, such as `["roles-and-permissions"]`
 - `ports`: `{}` if you don't know of any ports
 
 Leave download and star counts alone. They're pulled from Packagist automatically into `data/stats.json`.
+
+## Adding a library
+
+Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library); the 1,000-download floor doesn't, because it's a Packagist rule.
+
+```json
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/redzuandikasasmito/laragox/tree/main/activitylog",
+    "name": "github.com/redzuandikasasmito/laragox/activitylog",
+    "description": "Activity log for Laravel for Go.",
+    "status": "ported",
+    "capabilities": ["activity-log"],
+    "relations": [
+        { "type": "similar-to", "target": "spatie/laravel-activitylog" },
+        { "type": "wire-compatible-with", "target": "spatie/laravel-activitylog", "notes": "Same activity_log table" }
+    ]
+}
+```
+
+- `name` is the crate name or Go module path.
+- `capabilities` and `relations` are how people find it; add at least one.
+- Relation `type` is one of `port-of`, `similar-to`, `plugin-of`, `wire-compatible-with` or `depends-on`. `target` is a Composer package name with a file in `data/packages/`, or another library's ref, such as `rust:github.com/owner/repo`.
+- A library that ports a tracked PHP package belongs in that package's file instead, as described in [Reporting a port](#reporting-a-port). You can still add a library file for it to record extra relations; the site merges the two.
+- The site labels a library **Native** when no package file lists it as a port.
+
+### Verified
+
+A library can carry `verified` entries from reviewers who installed it and checked that it does what it says:
+
+```json
+"verified": [
+    { "by": "mattstauffer", "on": "2026-12-07", "notes": "Ran the README example against laravel-rust 0.2" }
+]
+```
+
+Only people listed in [`data/reviewers.json`](data/reviewers.json) can verify, and validation rejects anyone else. Don't add a `verified` entry for your own library; ask a reviewer. To become a reviewer, open a pull request adding yourself to `data/reviewers.json` and Matt will decide.
+
+## Adding a capability
+
+A capability is a need an app has, such as "roles and permissions" or "PDF generation". The site's options view (`/capabilities`) groups every PHP package and Rust or Go library under the capabilities it meets. Add `data/capabilities/{slug}.json`:
+
+```json
+{
+    "$schema": "../schema/capability.schema.json",
+    "slug": "roles-and-permissions",
+    "name": "Roles and permissions",
+    "area": "Auth",
+    "description": "Decide what each user may do by giving them roles and permissions.",
+    "aliases": ["acl", "rbac", "authorization"],
+    "built_in": { "go": "Only when the framework covers the whole need without a package." }
+}
+```
+
+Reuse an existing `area`, and prefer an existing capability over a near-duplicate.
 
 ## Adding a language
 
@@ -146,7 +255,7 @@ A new column will appear on the site, with every package marked **Needs port**.
 
 ## Checking your change
 
-Your editor should autocomplete and validate package files using the JSON schema at [`data/schema/package.schema.json`](data/schema/package.schema.json). CI runs the full validation on every pull request. To run it locally:
+Your editor should autocomplete and validate files using the JSON schemas in [`data/schema/`](data/schema): `package.schema.json`, `library.schema.json` and `capability.schema.json`. CI runs the full validation on every pull request. To run it locally:
 
 ```bash
 composer install
@@ -162,4 +271,6 @@ composer setup     # install, build assets
 composer dev       # run the dev server
 php artisan test   # run the tests
 php artisan ports:refresh-stats   # re-pull download/star counts from Packagist
+php artisan ports:refresh-library-stats   # re-pull Rust/Go releases, framework versions and parity.toml (set GITHUB_TOKEN)
+php artisan ports:lookup <url-or-name>    # is this Rust/Go library already listed?
 ```
