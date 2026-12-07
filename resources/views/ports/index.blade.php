@@ -30,7 +30,9 @@
                     <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="flex h-12 items-center px-4 text-[15px] font-bold ring-2 ring-black ring-inset hover:bg-zinc-100 dark:ring-white dark:hover:bg-zinc-900">
                         Add a package
                     </a>
-                    <a href="{{ route('ports.json') }}" class="mt-1.5 self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Data as JSON <span aria-hidden="true">↗</span></a>
+                    <a href="{{ route('capabilities.index') }}" class="mt-1.5 self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Browse options by capability →</a>
+                    <a href="{{ route('api.index') }}" class="self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">JSON API</a>
+                    <a href="{{ route('ports.json') }}" class="self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Data as JSON <span aria-hidden="true">↗</span></a>
                 </div>
             </header>
 
@@ -219,7 +221,7 @@
                                     class="group grid cursor-pointer grid-cols-[34px_1fr_1fr_34px] pt-4 pb-[18px] align-top hover:bg-zinc-100 data-open:bg-zinc-100 max-lg:data-open:-mx-5 max-lg:data-open:px-5 lg:table-row lg:p-0 dark:hover:bg-zinc-900 dark:data-open:bg-zinc-900"
                                     data-row
                                     data-name="{{ $package->name }}"
-                                    data-search="{{ Str::lower($package->name.' '.$package->description) }}"
+                                    data-search="{{ Str::lower($package->name.' '.$package->description.' '.implode(' ', $package->capabilities)) }}"
                                     data-first-party="{{ $package->firstParty ? '1' : '0' }}"
                                     data-top="{{ $loop->iteration <= $topPackageCount ? '1' : '0' }}"
                                     data-monthly="{{ $package->monthlyDownloads }}"
@@ -241,6 +243,13 @@
                                             @endif
                                         </div>
                                         <p class="mt-0.5 text-sm/[19px] text-zinc-600 lg:line-clamp-1 lg:text-sm lg:group-data-open:line-clamp-none dark:text-zinc-400">{{ $package->description }}</p>
+                                        @if ($package->capabilities)
+                                            <p class="mt-1.5 hidden flex-wrap gap-1.5 group-data-open:flex">
+                                                @foreach ($package->capabilities as $slug)
+                                                    <a href="{{ route('capabilities.show', $slug) }}" class="px-1.5 py-0.5 text-[11px] font-medium ring-1 ring-zinc-400 ring-inset hover:text-red-600 hover:ring-red-600" title="Everything for this need in each language">{{ $capabilities->get($slug)?->name ?? $slug }}</a>
+                                                @endforeach
+                                            </p>
+                                        @endif
                                     </td>
                                     <td class="col-span-3 col-start-2 row-start-2 mt-1.5 pl-1 tabular-nums lg:mt-0 lg:px-4 lg:py-4 lg:text-right lg:whitespace-nowrap">
                                         <dl class="flex flex-wrap gap-x-1 text-[13px]/[18px] text-zinc-600 lg:flex-col lg:gap-0.5 lg:text-xs dark:text-zinc-400">

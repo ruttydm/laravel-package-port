@@ -343,6 +343,28 @@ class PortCatalog
     }
 
     /**
+     * How many libraries the same owner created within three days of this one, itself included,
+     * from the creation dates in data/library-stats.json. A high number means a burst of new
+     * repositories, often written by agents, which deserve a closer look.
+     */
+    public function ownerBurst(Library $library): int
+    {
+        $created = $library->stats['created_at'] ?? null;
+
+        if ($created === null) {
+            return 1;
+        }
+
+        $created = CarbonImmutable::parse($created);
+
+        return $this->libraries()
+            ->filter(fn (Library $other): bool => $other->owner() === $library->owner()
+                && isset($other->stats['created_at'])
+                && abs(CarbonImmutable::parse($other->stats['created_at'])->diffInDays($created)) <= 3)
+            ->count();
+    }
+
+    /**
      * Find libraries by ref, URL, crate name or Go module path.
      *
      * @return Collection<int, Library>

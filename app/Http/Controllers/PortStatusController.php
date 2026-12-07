@@ -21,6 +21,7 @@ class PortStatusController extends Controller
             'catalog' => $this->catalog,
             'languages' => $this->catalog->languages(),
             'packages' => $this->catalog->packages(),
+            'capabilities' => $this->catalog->capabilities(),
             'summaries' => $this->catalog->summaries(),
             'topPackageCount' => $this->catalog->topPackages()->count(),
             'statuses' => PortStatus::cases(),

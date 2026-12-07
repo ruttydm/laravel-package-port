@@ -77,3 +77,10 @@ test('the real catalog renders', function () {
         ->assertOk()
         ->assertSee('laravel/horizon');
 });
+
+test('expanded rows link to the capabilities of a package', function () {
+    $this->get(route('ports.index'))
+        ->assertOk()
+        ->assertSee(route('capabilities.show', 'authentication'))
+        ->assertSee('Authentication');
+});

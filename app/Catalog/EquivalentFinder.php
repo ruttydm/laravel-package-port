@@ -14,6 +14,11 @@ use Illuminate\Support\Str;
  */
 class EquivalentFinder
 {
+    /**
+     * How many libraries one owner can create within a few days before they are flagged.
+     */
+    public const BURST_THRESHOLD = 10;
+
     public function __construct(protected PortCatalog $catalog) {}
 
     /**
@@ -302,6 +307,8 @@ class EquivalentFinder
             'capabilities' => $library->capabilities,
             'parity' => $library->stats['parity'] ?? null,
             'stats' => Arr::except($library->stats, ['parity']),
+            'owner' => $library->owner(),
+            'owner_burst' => $burst = $this->catalog->ownerBurst($library),
             'reasons' => array_values(array_filter([
                 $main ? 'Main entry on the port list' : null,
                 $official ? 'By the original package\'s author' : null,
@@ -309,6 +316,7 @@ class EquivalentFinder
                 $library->isVerified() ? 'Verified by a reviewer' : null,
                 $wire ? "Wire-compatible: {$wire->notes}" : null,
                 $library->generalPurpose ? 'General-purpose library, not built for Laravel' : null,
+                $burst >= self::BURST_THRESHOLD ? "Its owner created {$burst} libraries within a few days of it" : null,
             ])),
             'score' => $score,
         ];
