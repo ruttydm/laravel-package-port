@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/dzmitry-vasileuski/laravel-cloudflared-rust",
+    "name": "vasileuski-laravel-cloudflared",
+    "description": "Gives a local Laravel for Rust app a public https address through a Cloudflare Quick Tunnel while the dev server runs, with Vite hot reload and email allow-lists.",
+    "status": "ported",
+    "capabilities": [
+        "local-development"
+    ]
+}
