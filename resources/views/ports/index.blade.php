@@ -103,6 +103,46 @@
                 </table>
             </section>
 
+            <section class="mb-7 border-t-12 border-black pt-5 lg:mb-14 lg:pt-6 dark:border-white" aria-labelledby="composer-heading" data-composer-plan data-endpoint="{{ route('api.composer-plan', absolute: false) }}">
+                <div class="lg:flex lg:items-baseline lg:gap-6">
+                    <h2 id="composer-heading" class="text-[28px]/[30px] font-bold tracking-tight lg:shrink-0 lg:text-[32px]/[34px]">Check your composer.json</h2>
+                    <p class="mt-2 max-w-[640px] text-sm/[19px] lg:mt-0 lg:text-[15px]/5">
+                        Paste an app's composer.json to see the closest {{ $languages->pluck('name')->join(' or ') }} package for each dependency, and what's missing. Nothing is stored.
+                    </p>
+                </div>
+
+                <form class="mt-4 flex flex-col gap-3 lg:mt-5" data-composer-form>
+                    <label>
+                        <span class="sr-only">composer.json</span>
+                        <textarea name="composer" rows="6" required spellcheck="false" placeholder='{ "require": { "spatie/laravel-permission": "^6.0" } }' class="w-full bg-white p-3 font-mono text-xs text-black ring-2 ring-black ring-inset placeholder:text-zinc-500 focus:ring-red-500 focus:outline-none dark:bg-zinc-950 dark:text-white dark:ring-white"></textarea>
+                    </label>
+                    <div class="flex flex-wrap items-center gap-3">
+                        <x-select label="Target language" name="language">
+                            @foreach ($languages as $language)
+                                <option value="{{ $language->key }}">{{ $language->name }}</option>
+                            @endforeach
+                        </x-select>
+                        <button type="submit" class="flex h-11 items-center bg-black px-4 text-[15px] font-bold text-white hover:bg-zinc-700 dark:bg-white dark:text-black dark:hover:bg-zinc-200">Plan the migration</button>
+                        <p class="text-sm text-red-600 dark:text-red-400" data-composer-error role="alert"></p>
+                    </div>
+                </form>
+
+                <div class="mt-5 hidden" data-composer-result>
+                    <p class="text-sm/5 font-medium" data-composer-summary></p>
+                    <table class="mt-3 w-full border-t-3 border-black text-left text-sm dark:border-white">
+                        <thead class="text-xs font-bold max-lg:hidden">
+                            <tr class="border-b border-black dark:border-white">
+                                <th scope="col" class="py-2 pr-4">Dependency</th>
+                                <th scope="col" class="py-2 pr-4">Verdict</th>
+                                <th scope="col" class="py-2 pr-4">Closest package</th>
+                                <th scope="col" class="py-2">Gaps and notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-zinc-300 dark:divide-zinc-700" data-composer-rows></tbody>
+                    </table>
+                </div>
+            </section>
+
             <section aria-labelledby="packages-heading">
                 <div class="border-t-12 border-black pt-5 lg:flex lg:items-baseline lg:gap-6 lg:pt-6 dark:border-white">
                     <h2 id="packages-heading" class="text-[28px]/[30px] font-bold tracking-tight lg:shrink-0 lg:text-[32px]/[34px]">All packages</h2>

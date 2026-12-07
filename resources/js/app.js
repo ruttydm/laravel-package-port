@@ -90,3 +90,104 @@ if (filters) {
 
     if (params.size) apply();
 }
+
+// "Check your composer.json": posts the pasted file to the API and lists a verdict per dependency.
+const composerPlan = document.querySelector('[data-composer-plan]');
+
+if (composerPlan) {
+    const form = composerPlan.querySelector('[data-composer-form]');
+    const error = composerPlan.querySelector('[data-composer-error]');
+    const result = composerPlan.querySelector('[data-composer-result]');
+    const rows = composerPlan.querySelector('[data-composer-rows]');
+    const summary = composerPlan.querySelector('[data-composer-summary]');
+
+    // Full class strings so Tailwind keeps them.
+    const verdicts = {
+        ready: ['Ported', 'bg-emerald-600 text-white'],
+        'in-progress': ['In progress', 'bg-amber-400 text-black'],
+        'built-in': ['Built in', 'bg-sky-600 text-white'],
+        'not-needed': ['Not needed', 'bg-zinc-300 text-black'],
+        framework: ['Framework', 'bg-zinc-300 text-black'],
+        'similar-only': ['Similar only', 'bg-amber-200 text-black'],
+        missing: ['Needs port', 'bg-rose-600 text-white'],
+        unknown: ['Not listed', 'bg-zinc-100 text-black ring-1 ring-inset ring-black'],
+    };
+
+    const element = (tag, className, text) => {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text) node.textContent = text;
+        return node;
+    };
+
+    const link = (option) => {
+        const wrapper = element('div', 'flex flex-wrap items-center gap-x-1.5');
+        const anchor = element('a', 'font-medium hover:text-red-600 hover:underline', option.name);
+        anchor.href = option.url;
+        anchor.target = '_blank';
+        anchor.rel = 'noopener';
+        wrapper.append(anchor);
+        const labels = [option.official ? 'Official' : null, option.relation_label, option.general_purpose ? 'General-purpose' : null, option.verified?.length ? 'Verified' : null].filter(Boolean);
+        if (labels.length) wrapper.append(element('span', 'text-[11px] text-zinc-500', `(${labels.join(' · ').toLowerCase()})`));
+        return wrapper;
+    };
+
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        error.textContent = '';
+
+        let composer;
+        try {
+            composer = JSON.parse(form.elements.composer.value);
+        } catch {
+            error.textContent = "That isn't valid JSON.";
+            return;
+        }
+
+        const response = await fetch(`${composerPlan.dataset.endpoint}?language=${encodeURIComponent(form.elements.language.value)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ composer }),
+        });
+        const body = await response.json();
+
+        if (!response.ok) {
+            error.textContent = body.message ?? 'Something went wrong.';
+            return;
+        }
+
+        const plan = body.data;
+        rows.replaceChildren();
+
+        for (const dependency of plan.dependencies) {
+            const row = element('tr', 'grid grid-cols-2 gap-x-3 gap-y-1 py-3 align-top lg:table-row');
+            const name = element('td', 'font-mono text-xs font-bold lg:py-3 lg:pr-4', dependency.package);
+            if (dependency.dev) name.append(element('span', 'ml-1 font-sans font-normal text-zinc-500', 'dev'));
+
+            const [label, classes] = verdicts[dependency.verdict] ?? [dependency.verdict, ''];
+            const verdict = element('td', 'lg:py-3 lg:pr-4');
+            verdict.append(element('span', `inline-flex px-2 py-1 text-xs/3.5 font-bold whitespace-nowrap ${classes}`, label));
+
+            const closest = element('td', 'col-span-2 text-xs lg:py-3 lg:pr-4');
+            const best = dependency.best ?? dependency.options?.[0];
+            if (best) closest.append(link(best));
+            for (const option of (dependency.also_consider ?? []).slice(0, best ? 1 : 3)) {
+                const also = link(option);
+                also.prepend(element('span', 'text-zinc-500', best ? 'Also:' : 'Similar:'));
+                closest.append(also);
+            }
+
+            const notes = element('td', 'col-span-2 text-xs text-zinc-700 lg:py-3 dark:text-zinc-300');
+            for (const text of [...(dependency.gaps ?? []), dependency.gaps?.length ? null : dependency.notes, dependency.built_in].filter(Boolean)) {
+                notes.append(element('p', '', text));
+            }
+
+            row.append(name, verdict, closest, notes);
+            rows.append(row);
+        }
+
+        const counts = Object.entries(plan.summary).map(([key, count]) => `${count} ${(verdicts[key]?.[0] ?? key).toLowerCase()}`);
+        summary.textContent = `${plan.dependencies.length} dependencies: ${counts.join(', ')}.`;
+        result.classList.remove('hidden');
+    });
+}
