@@ -6,11 +6,17 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/bugsnag/bugsnag-go/v2",
-            "url": "https://github.com/bugsnag/bugsnag-go",
-            "official": true,
-            "notes": "Equivalent, not a Laravel package. Bugsnag's official Go notifier; it can wrap your app's `http.Handler` to report panics."
+            "status": "needs-port",
+            "notes": "No direct port yet. `github.com/bugsnag/bugsnag-go/v2` covers the same need but isn't a port of this package. Bugsnag's official Go notifier; it can wrap your app's `http.Handler` to report panics.",
+            "alternatives": [
+                {
+                    "name": "github.com/bugsnag/bugsnag-go/v2",
+                    "url": "https://github.com/bugsnag/bugsnag-go",
+                    "official": true,
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

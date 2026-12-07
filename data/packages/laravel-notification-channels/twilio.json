@@ -6,11 +6,14 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
-            "notes": "Equivalent package, not a direct port. Part of the OzSuite collection.",
+            "status": "needs-port",
+            "notes": "No direct port yet. `github.com/ozkanozcan/ozsuite-go/laravelgo/twilio` covers the same need but isn't a port of this package. Part of the OzSuite collection.",
             "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/twilio",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/twilio",
+                    "relation": "similar"
+                },
                 {
                     "name": "github.com/twilio/twilio-go",
                     "url": "https://github.com/twilio/twilio-go",

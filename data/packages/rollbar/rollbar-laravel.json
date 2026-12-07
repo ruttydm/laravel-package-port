@@ -6,11 +6,17 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/rollbar/rollbar-go",
-            "url": "https://github.com/rollbar/rollbar-go",
-            "official": true,
-            "notes": "Equivalent, not a Laravel package. Rollbar's official Go SDK."
+            "status": "needs-port",
+            "notes": "No direct port yet. `github.com/rollbar/rollbar-go` covers the same need but isn't a port of this package. Rollbar's official Go SDK.",
+            "alternatives": [
+                {
+                    "name": "github.com/rollbar/rollbar-go",
+                    "url": "https://github.com/rollbar/rollbar-go",
+                    "official": true,
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",

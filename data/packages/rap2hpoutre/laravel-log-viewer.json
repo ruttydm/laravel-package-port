@@ -18,11 +18,14 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-log-viewer",
-            "url": "https://github.com/RanaMoizHaider/laravel-log-viewer",
-            "notes": "Equivalent package, not a direct port. Needs the `daily` log channel, since logs go to stderr by default.",
+            "status": "needs-port",
+            "notes": "No direct port yet. `laravel-log-viewer` covers the same need but isn't a port of this package. Needs the `daily` log channel, since logs go to stderr by default.",
             "alternatives": [
+                {
+                    "name": "laravel-log-viewer",
+                    "url": "https://github.com/RanaMoizHaider/laravel-log-viewer",
+                    "relation": "similar"
+                },
                 {
                     "name": "laravel-log-viewer-rs",
                     "url": "https://github.com/rivervo/laravel-log-viewer-rs"

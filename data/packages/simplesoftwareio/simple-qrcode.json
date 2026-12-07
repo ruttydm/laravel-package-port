@@ -28,11 +28,14 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-qrcode",
-            "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
-            "notes": "Equivalent package, not a direct port.",
+            "status": "needs-port",
+            "notes": "No direct port yet. `laravel-qrcode` covers the same need but isn't a port of this package.",
             "alternatives": [
+                {
+                    "name": "laravel-qrcode",
+                    "url": "https://github.com/ozkanozcan/laravel-qrcode-rust",
+                    "relation": "similar"
+                },
                 {
                     "name": "linkxtr-qrcode",
                     "url": "https://github.com/Linkxtr/linkxtr-qrcode"
