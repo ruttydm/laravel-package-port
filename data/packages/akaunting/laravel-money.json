@@ -14,6 +14,16 @@
                     "url": "https://github.com/RanaMoizHaider/laravel-money"
                 }
             ]
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. kitze's laravel-go-money is a separate integer Money type and FX client for Laravel for Go, not a port of this package's API.",
+            "alternatives": [
+                {
+                    "name": "github.com/kitze/laravel-go-money",
+                    "url": "https://github.com/kitze/laravel-go-money"
+                }
+            ]
         }
     }
 }

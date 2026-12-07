@@ -28,6 +28,10 @@
                 {
                     "name": "rustwire",
                     "url": "https://github.com/mateffy/rustwire"
+                },
+                {
+                    "name": "edsuuu/rustwire",
+                    "url": "https://github.com/edsuuu/rustwire"
                 }
             ]
         }

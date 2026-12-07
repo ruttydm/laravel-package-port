@@ -19,11 +19,15 @@
         },
         "go": {
             "status": "needs-port",
-            "notes": "No direct port yet. laravel-go-shortener is a shortlink redirect and visit analytics kit, not a port of this package.",
+            "notes": "No direct port yet. laravel-go-shortener is a shortlink redirect and visit analytics kit, and laravel-go-short-url ports jeffersongoncalves/laravel-short-url; neither is a port of this package.",
             "alternatives": [
                 {
                     "name": "github.com/kitze/laravel-go-shortener",
                     "url": "https://github.com/kitze/laravel-go-shortener"
+                },
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-short-url",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-short-url"
                 }
             ]
         }
