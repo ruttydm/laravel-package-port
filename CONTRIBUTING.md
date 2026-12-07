@@ -223,7 +223,7 @@ Only people listed in [`data/reviewers.json`](data/reviewers.json) can verify, a
 
 ## Adding a capability
 
-A capability is a need an app has, such as "roles and permissions" or "PDF generation". The site's options view (`/capabilities`) groups every PHP package and Rust or Go library under the capabilities it meets. Add `data/capabilities/{slug}.json`:
+A capability is a need an app has, such as "roles and permissions" or "PDF generation". The package directory (`/directory`) lets people browse and filter by capability, and search matches capability names and aliases. Add `data/capabilities/{slug}.json`:
 
 ```json
 {

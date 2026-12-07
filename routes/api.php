@@ -11,6 +11,7 @@ Route::prefix('v1')->name('api.')->middleware('throttle:120,1')->controller(Cata
     Route::get('capabilities/{slug}', 'capability')->name('capabilities.show');
     Route::get('libraries', 'libraries')->name('libraries.index');
     Route::get('libraries/{language}/{path}', 'library')->where('path', '.*')->name('libraries.show');
+    Route::get('search', 'search')->name('search');
     Route::get('resolve', 'resolve')->name('resolve');
     Route::post('composer-plan', 'composerPlan')->name('composer-plan');
 });

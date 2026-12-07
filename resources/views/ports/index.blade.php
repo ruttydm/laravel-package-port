@@ -14,7 +14,9 @@
         @php($coverageStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress, App\Enums\PortStatus::NeedsPort])
 
         <div class="mx-auto flex max-w-7xl flex-col px-5 pb-16 lg:px-12 lg:pb-30">
-            <header class="grid gap-7 border-t-12 border-black pt-6 pb-9 lg:grid-cols-12 lg:items-end lg:gap-x-6 lg:pt-8 lg:pb-10 dark:border-white">
+            <x-site-nav />
+
+            <header class="mt-4 grid gap-7 border-t-12 border-black pt-6 pb-9 lg:grid-cols-12 lg:items-end lg:gap-x-6 lg:pt-8 lg:pb-10 dark:border-white">
                 <div class="flex flex-col gap-5 lg:col-span-9 lg:gap-7">
                     <h1 class="text-[52px] leading-[.9] font-bold tracking-[-.045em] lg:text-[104px] lg:leading-[.88]">Laravel Package Port Status</h1>
                     <p class="max-w-[620px] text-[17px]/[23px] lg:text-xl/[26px]">
@@ -30,9 +32,7 @@
                     <a href="{{ $addPackageUrl }}" target="_blank" rel="noopener" class="flex h-12 items-center px-4 text-[15px] font-bold ring-2 ring-black ring-inset hover:bg-zinc-100 dark:ring-white dark:hover:bg-zinc-900">
                         Add a package
                     </a>
-                    <a href="{{ route('capabilities.index') }}" class="mt-1.5 self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Browse options by capability →</a>
-                    <a href="{{ route('api.index') }}" class="self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">JSON API</a>
-                    <a href="{{ route('ports.json') }}" class="self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Data as JSON <span aria-hidden="true">↗</span></a>
+                    <a href="{{ route('ports.json') }}" class="mt-1.5 self-start text-[13px] font-medium underline underline-offset-3 hover:text-red-600 dark:hover:text-red-400">Data as JSON <span aria-hidden="true">↗</span></a>
                 </div>
             </header>
 
@@ -246,7 +246,7 @@
                                         @if ($package->capabilities)
                                             <p class="mt-1.5 hidden flex-wrap gap-1.5 group-data-open:flex">
                                                 @foreach ($package->capabilities as $slug)
-                                                    <a href="{{ route('capabilities.show', $slug) }}" class="px-1.5 py-0.5 text-[11px] font-medium ring-1 ring-zinc-400 ring-inset hover:text-red-600 hover:ring-red-600" title="Everything for this need in each language">{{ $capabilities->get($slug)?->name ?? $slug }}</a>
+                                                    <a href="{{ route('directory.index', ['capability' => $slug]) }}" class="px-1.5 py-0.5 text-[11px] font-medium ring-1 ring-zinc-400 ring-inset hover:text-red-600 hover:ring-red-600" title="Everything for this need in each language">{{ $capabilities->get($slug)?->name ?? $slug }}</a>
                                                 @endforeach
                                             </p>
                                         @endif

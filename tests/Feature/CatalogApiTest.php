@@ -132,3 +132,10 @@ test('libraries only in data/libraries are hidden until they have a release with
         ->assertOk()
         ->assertJsonPath('data.0.listed', false);
 });
+
+test('search finds libraries by the php package they replace', function () {
+    $this->getJson(route('api.search', ['q' => 'acme/popular', 'language' => 'go']))
+        ->assertOk()
+        ->assertJsonPath('data.libraries.0.name', 'github.com/someone/popular-go')
+        ->assertJsonPath('data.packages.0.name', 'acme/popular');
+});

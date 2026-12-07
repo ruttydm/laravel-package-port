@@ -75,6 +75,81 @@ class EquivalentFinder
     }
 
     /**
+     * Search the package directory: Rust and Go libraries matching every word of the query in
+     * their name, description, capabilities or the PHP packages they relate to. Exact matches
+     * on a name or a related PHP package come first, then names, then everything else; within
+     * each group the usual ranking applies.
+     *
+     * @return array{query: string, capabilities: list<array<string, mixed>>, packages: list<array<string, mixed>>, libraries: list<array<string, mixed>>, total: int}
+     */
+    public function search(string $query, ?string $language = null, ?string $capability = null, int $limit = 60): array
+    {
+        $query = Str::lower(trim($query));
+        $words = collect(preg_split('/\s+/', $query))->filter()->values();
+        $matches = fn (string $haystack): bool => $words->every(fn (string $word): bool => str_contains(Str::lower($haystack), $word));
+        $capabilities = $this->catalog->capabilities();
+        $packages = $this->catalog->packages()->keyBy(fn (Package $package): string => $package->ref());
+
+        $results = $this->catalog->listedLibraries()
+            ->filter(fn (Library $library): bool => $language === null || $library->language === $language)
+            ->filter(fn (Library $library): bool => $capability === null || in_array($capability, $library->capabilities, true))
+            ->map(function (Library $library) use ($query, $words, $matches, $capabilities): ?array {
+                $phpTargets = collect($library->relations)->map(fn (Relation $relation): string => $relation->target)->filter(fn (string $target): bool => str_starts_with($target, 'php:'))->unique();
+                $names = Str::lower(implode(' ', [$library->name, Ref::path($library->ref), ...$library->aliases]));
+
+                if ($words->isNotEmpty()) {
+                    $haystack = implode(' ', [
+                        $names,
+                        $library->description ?? '',
+                        ...$phpTargets->map(fn (string $target): string => Str::after($target, 'php:')),
+                        ...collect($library->capabilities)->flatMap(fn (string $slug): array => [$slug, $capabilities->get($slug)?->name ?? '', ...($capabilities->get($slug)?->aliases ?? [])]),
+                    ]);
+
+                    if (! $matches($haystack)) {
+                        return null;
+                    }
+                }
+
+                $exactPackage = $words->isNotEmpty() && $phpTargets->contains(Ref::php($query));
+                $relevance = match (true) {
+                    $words->isEmpty() => 0,
+                    $exactPackage || Str::lower($library->name) === $query => 3,
+                    $matches($names) => 2,
+                    default => 1,
+                };
+                $relations = $exactPackage
+                    ? $library->relationsTo(Ref::php($query))
+                    : collect($library->relations)->filter(fn (Relation $relation): bool => str_starts_with($relation->target, 'php:'))
+                        ->sortBy(fn (Relation $relation): int => array_search($relation->type, RelationType::cases(), true))->values()->all();
+
+                return ['relevance' => $relevance, ...$this->option($library, $relations)];
+            })
+            ->filter()
+            ->sortBy([['relevance', 'desc'], ['score', 'desc']])
+            ->values();
+
+        return [
+            'query' => $query,
+            'capabilities' => $words->isEmpty() ? [] : $capabilities
+                ->filter(fn (Capability $found): bool => $matches(implode(' ', [$found->slug, $found->name, ...$found->aliases])))
+                ->map(fn (Capability $found): array => ['slug' => $found->slug, 'name' => $found->name, 'area' => $found->area])
+                ->values()
+                ->all(),
+            'packages' => $words->isEmpty() ? [] : $packages
+                ->filter(fn (Package $package): bool => $matches("{$package->name} {$package->description}"))
+                ->take(3)
+                ->map(fn (Package $package): array => [
+                    'name' => $package->name,
+                    'statuses' => $this->catalog->languages()->mapWithKeys(fn ($each): array => [$each->key => ($package->ports[$each->key] ?? Port::needed())->status])->all(),
+                ])
+                ->values()
+                ->all(),
+            'libraries' => $results->take($limit)->all(),
+            'total' => $results->count(),
+        ];
+    }
+
+    /**
      * Everything that meets a capability in one language: implementations of each PHP package
      * that has it, plus native libraries.
      *
@@ -309,6 +384,7 @@ class EquivalentFinder
         return [
             'ref' => $library->ref,
             'name' => $library->name,
+            'description' => $library->description,
             'url' => $library->url,
             'language' => $library->language,
             'status' => $library->status->value,

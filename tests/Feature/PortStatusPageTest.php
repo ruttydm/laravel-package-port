@@ -81,6 +81,6 @@ test('the real catalog renders', function () {
 test('expanded rows link to the capabilities of a package', function () {
     $this->get(route('ports.index'))
         ->assertOk()
-        ->assertSee(route('capabilities.show', 'authentication'))
+        ->assertSee(route('directory.index', ['capability' => 'authentication']), false)
         ->assertSee('Authentication');
 });

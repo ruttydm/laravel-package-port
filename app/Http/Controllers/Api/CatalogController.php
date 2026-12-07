@@ -47,6 +47,7 @@ class CatalogController extends Controller
                 'packages' => route('api.packages.index'),
                 'capabilities' => route('api.capabilities.index'),
                 'libraries' => route('api.libraries.index'),
+                'search' => route('api.search').'?q=pdf&language=rust',
                 'resolve' => route('api.resolve').'?package=spatie/laravel-permission&language=go',
                 'composer_plan' => route('api.composer-plan').'?language=go',
             ],
@@ -138,6 +139,21 @@ class CatalogController extends Controller
         abort_if($library === null, 404, "No {$language} library at [{$path}].");
 
         return response()->json(['data' => [...$library->toArray(), 'framework' => $this->catalog->frameworkSupport($library)]]);
+    }
+
+    /**
+     * Search the package directory, as on /directory.
+     */
+    public function search(Request $request): JsonResponse
+    {
+        $language = $this->validatedLanguage($request, required: false);
+        $validated = $request->validate([
+            'q' => ['nullable', 'string', 'max:200'],
+            'capability' => ['nullable', 'string'],
+            'limit' => ['nullable', 'integer', 'between:1,200'],
+        ]);
+
+        return response()->json(['data' => $this->finder->search($validated['q'] ?? '', $language, $validated['capability'] ?? null, (int) ($validated['limit'] ?? 60))]);
     }
 
     /**

@@ -43,7 +43,7 @@ class Library
     public const MIN_DOWNLOADS = 100;
 
     /**
-     * Whether it is shown in the options view, search and suggestions. Libraries in a package
+     * Whether it is shown in the package directory, search and suggestions. Libraries in a package
      * file are curated there and always shown. A library that only has its own file in
      * data/libraries/ also needs a tagged release and, for Rust, more than 100 crates.io
      * downloads (Go has no download counts). Until the weekly refresh confirms that, it is
