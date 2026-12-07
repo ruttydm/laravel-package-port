@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-swarm",
+    "name": "github.com/runforyou-ai/laravel-go-swarm",
+    "description": "Declarative Docker Swarm and Traefik zero-downtime deployment CLI, with Envoy-style hooks, tasks and stories, plus a runtime package for Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/envoy"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "scaler-tech/laravel-saml2",
+    "description": "SAML2 Service Provider integration for Laravel applications, based on OneLogin toolkit",
+    "repository": "https://github.com/scaler-tech/laravel-saml2",
+    "first_party": false,
+    "capabilities": [
+        "authentication"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-saml2",
+            "url": "https://github.com/bowerbird-si/laravel-rust-saml2",
+            "notes": "Community port of scaler-tech/laravel-saml2 and onelogin/php-saml with Laravel for Rust integration, pure-Rust Exclusive C14N and XML-DSig verification, tested against PHP fixtures. v0.1.0, labeled alpha."
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-go-saml2 ports jeffersongoncalves/laravel-saml2, a similar multi-tenant SAML 2.0 Service Provider built on crewjam/saml.",
+            "alternatives": [
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-saml2",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-saml2",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
+}
