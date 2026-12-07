@@ -14,6 +14,10 @@
                 {
                     "name": "laravel-go-apikeys",
                     "url": "https://github.com/kitze/laravel-go-apikeys"
+                },
+                {
+                    "name": "laravel-go-sanctum",
+                    "url": "https://github.com/runforyou-ai/laravel-go-sanctum"
                 }
             ]
         },
