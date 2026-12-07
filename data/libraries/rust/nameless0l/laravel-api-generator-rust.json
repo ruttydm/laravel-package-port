@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Nameless0l/laravel-api-generator-rust",
+    "name": "cargo-fullapi",
+    "description": "Cargo subcommand that generates a complete REST API (migrations, models, policies, factories, handlers and tests) into a Laravel for Rust app from the same api-schema.yaml as the PHP Laravel API Generator.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis"
+    ]
+}
