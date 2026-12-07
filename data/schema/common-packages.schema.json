@@ -23,10 +23,20 @@
                     "additionalProperties": false,
                     "properties": {
                         "status": {
-                            "description": "built-in when the framework covers it; not-applicable when the language's own tools do, or nothing is needed",
-                            "enum": ["built-in", "not-applicable"]
+                            "description": "built-in when the framework covers it; not-applicable when the language's own tools do, or nothing is needed; library when a well-known library in that language does the job",
+                            "enum": ["built-in", "not-applicable", "library"]
                         },
-                        "notes": { "description": "What to use instead", "type": "string" }
+                        "notes": { "description": "What to use instead", "type": "string" },
+                        "libraries": {
+                            "description": "For library: the usual choices, best first",
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "required": ["name", "url"],
+                                "additionalProperties": false,
+                                "properties": { "name": { "type": "string" }, "url": { "type": "string", "format": "uri" } }
+                            }
+                        }
                     }
                 }
             }

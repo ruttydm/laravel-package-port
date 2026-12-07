@@ -2,13 +2,48 @@
     "packages": {
         "fakerphp/faker": {
             "description": "Fake data",
-            "rust": { "status": "built-in", "notes": "Factories receive a Faker." },
-            "go": { "status": "built-in", "notes": "Factories receive a *factory.Faker." }
+            "rust": {
+                "status": "built-in",
+                "notes": "Factories receive a Faker."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Factories receive a *factory.Faker."
+            }
         },
         "tightenco/duster": {
             "description": "Code style",
-            "rust": { "status": "not-applicable", "notes": "Run cargo fmt and cargo clippy." },
-            "go": { "status": "not-applicable", "notes": "Run gofmt and go vet." }
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Run cargo fmt and cargo clippy."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Run gofmt and go vet."
+            }
+        },
+        "league/commonmark": {
+            "description": "Markdown",
+            "rust": {
+                "status": "library",
+                "notes": "Use comrak.",
+                "libraries": [
+                    {
+                        "name": "comrak",
+                        "url": "https://github.com/kivikakk/comrak"
+                    }
+                ]
+            },
+            "go": {
+                "status": "library",
+                "notes": "Use goldmark.",
+                "libraries": [
+                    {
+                        "name": "github.com/yuin/goldmark",
+                        "url": "https://github.com/yuin/goldmark"
+                    }
+                ]
+            }
         }
     }
 }

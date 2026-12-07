@@ -72,7 +72,7 @@ test('a capability lists php packages and libraries per language', function () {
 test('the composer plan gives a verdict for every dependency', function () {
     $plan = $this->postJson(route('api.composer-plan', ['language' => 'rust']), [
         'require' => ['php' => '^8.3', 'laravel/framework' => '^12.0', 'acme/popular' => '^1.0', 'acme/quiet' => '^2.0', 'vendor/mystery' => '*'],
-        'require-dev' => ['acme/popular' => '*', 'fakerphp/faker' => '*', 'tightenco/duster' => '*'],
+        'require-dev' => ['acme/popular' => '*', 'fakerphp/faker' => '*', 'tightenco/duster' => '*', 'league/commonmark' => '*'],
     ])->assertOk()->json('data');
 
     expect(array_column($plan['dependencies'], 'verdict', 'package'))->toBe([
@@ -83,7 +83,9 @@ test('the composer plan gives a verdict for every dependency', function () {
         'vendor/mystery' => 'unknown',
         'fakerphp/faker' => 'built-in',
         'tightenco/duster' => 'not-needed',
-    ])->and($plan['summary'])->toBe(['framework' => 2, 'ready' => 1, 'built-in' => 2, 'unknown' => 1, 'not-needed' => 1])
+        'league/commonmark' => 'use-library',
+    ])->and($plan['summary'])->toBe(['framework' => 2, 'ready' => 1, 'built-in' => 2, 'unknown' => 1, 'not-needed' => 1, 'use-library' => 1])
+        ->and($plan['dependencies'][7]['best'])->toMatchArray(['name' => 'comrak', 'url' => 'https://github.com/kivikakk/comrak'])
         ->and($plan['dependencies'][6])->toMatchArray(['kind' => 'common', 'notes' => 'Run cargo fmt and cargo clippy.', 'also_consider' => []]);
 });
 

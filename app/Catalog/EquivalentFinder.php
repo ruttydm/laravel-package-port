@@ -249,7 +249,7 @@ class EquivalentFinder
     }
 
     /**
-     * One word for a plan row: ready, partial, built-in, not-needed, missing, framework or unknown.
+     * One word for a plan row: ready, in-progress, built-in, not-needed, use-library, similar-only, missing, framework or unknown.
      *
      * @param  array<string, mixed>  $row
      */
@@ -258,6 +258,7 @@ class EquivalentFinder
         return match (true) {
             $row['kind'] === 'framework' => 'framework',
             $row['kind'] === 'untracked' => $row['also_consider'] === [] ? 'unknown' : 'similar-only',
+            $row['kind'] === 'common' && $row['status'] === 'library' => 'use-library',
             $row['status'] === PortStatus::Ported->value => 'ready',
             $row['status'] === PortStatus::InProgress->value => 'in-progress',
             $row['status'] === PortStatus::BuiltIn->value => 'built-in',
@@ -281,17 +282,26 @@ class EquivalentFinder
             return null;
         }
 
+        $libraries = array_map(fn (array $library): array => [
+            ...$library,
+            'relation' => RelationType::SimilarTo->value,
+            'relation_label' => 'Library',
+            'general_purpose' => false,
+            'official' => false,
+            'verified' => [],
+        ], $port['libraries']);
+
         return [
             'package' => $name,
             'tracked' => false,
             'common' => true,
             'language' => $language,
-            'status' => $port['status']->value,
+            'status' => $port['status'],
             'notes' => $port['notes'],
             'capabilities' => [],
             'built_in' => null,
-            'best' => null,
-            'options' => [],
+            'best' => $libraries[0] ?? null,
+            'options' => $libraries,
             'also_consider' => [],
             'gaps' => [],
         ];

@@ -32,7 +32,7 @@ class PortCatalog
     /** @var Collection<string, Library>|null */
     protected ?Collection $libraries = null;
 
-    /** @var Collection<string, array{description: string, ports: array<string, array{status: PortStatus, notes: string}>}>|null */
+    /** @var Collection<string, array{description: string, ports: array<string, array{status: string, notes: string, libraries: list<array{name: string, url: string}>}>}>|null */
     protected ?Collection $commonPackages = null;
 
     /** @var array<string, mixed>|null */
@@ -40,6 +40,12 @@ class PortCatalog
 
     /** @var array<string, list<string>>|null Lowercase alias => library refs. */
     protected ?array $aliases = null;
+
+    /**
+     * Verdicts for a common package in data/common-packages.json: the framework covers it, the
+     * language needs nothing like it, or a well-known library in that language does the job.
+     */
+    public const COMMON_STATUSES = ['built-in', 'not-applicable', 'library'];
 
     /**
      * The values an alternative's "relation" field takes.
@@ -239,7 +245,7 @@ class PortCatalog
      * from data/common-packages.json, keyed by name, with what each language uses instead. They
      * aren't on the port status page, so they don't change its coverage numbers.
      *
-     * @return Collection<string, array{description: string, ports: array<string, array{status: PortStatus, notes: string}>}>
+     * @return Collection<string, array{description: string, ports: array<string, array{status: string, notes: string, libraries: list<array{name: string, url: string}>}>}>
      */
     public function commonPackages(): Collection
     {
@@ -269,13 +275,22 @@ class PortCatalog
 
                 foreach ($languageKeys as $languageKey) {
                     $port = $entry[$languageKey] ?? null;
-                    $status = PortStatus::tryFrom(is_array($port) ? (string) ($port['status'] ?? '') : '');
 
-                    if (! in_array($status, [PortStatus::BuiltIn, PortStatus::NotApplicable], true) || ! is_string($port['notes'] ?? null)) {
-                        $fail("[{$name}] needs a \"{$languageKey}\" entry with \"status\" built-in or not-applicable, and \"notes\" saying what to use instead.");
+                    if (! is_array($port) || ! in_array($port['status'] ?? null, self::COMMON_STATUSES, true) || ! is_string($port['notes'] ?? null)) {
+                        $fail("[{$name}] needs a \"{$languageKey}\" entry with \"status\" (".implode(', ', self::COMMON_STATUSES).') and "notes" saying what to use instead.');
                     }
 
-                    $ports[$languageKey] = ['status' => $status, 'notes' => $port['notes']];
+                    $libraries = $port['libraries'] ?? [];
+
+                    if (! is_array($libraries) || ! array_is_list($libraries) || collect($libraries)->contains(fn (mixed $library): bool => ! is_string($library['name'] ?? null) || ! is_string($library['url'] ?? null))) {
+                        $fail("[{$name}] {$languageKey} \"libraries\" must be a list of objects with a \"name\" and \"url\".");
+                    }
+
+                    if ($libraries !== [] && $port['status'] !== 'library') {
+                        $fail("[{$name}] {$languageKey} lists \"libraries\", so its status should be library.");
+                    }
+
+                    $ports[$languageKey] = ['status' => $port['status'], 'notes' => $port['notes'], 'libraries' => $libraries];
                 }
 
                 return ['description' => $entry['description'], 'ports' => $ports];
@@ -321,13 +336,13 @@ class PortCatalog
         foreach ($packages as $package) {
             foreach ($package->ports as $language => $port) {
                 if ($port->status->isPort() && $port->url !== null) {
-                    $relations = [new Relation(RelationType::PortOf, $package->ref(), main: true, official: $port->official)];
+                    $relations = [new Relation(RelationType::fromAlternative($port->relation ?? 'port'), $package->ref(), main: true, official: $port->official)];
 
                     if ($port->wireCompatible !== null) {
                         $relations[] = new Relation(RelationType::WireCompatibleWith, $package->ref(), $port->wireCompatible, official: $port->official);
                     }
 
-                    $add($language, $port->url, $port->name, ['status' => $port->status, 'in_package_file' => true], $relations);
+                    $add($language, $port->url, $port->name, ['status' => $port->status, 'general_purpose' => $port->generalPurpose ?: null, 'in_package_file' => true], $relations);
                 }
 
                 foreach ($port->alternatives as $alternative) {
@@ -698,6 +713,14 @@ class PortCatalog
                 $fail("The {$languageKey} port's \"wire_compatible\" must be a string saying what it shares, such as its tables.");
             }
 
+            if (! in_array($port['relation'] ?? 'port', ['port', 'similar'], true)) {
+                $fail("The {$languageKey} port's \"relation\" must be port or similar.");
+            }
+
+            if (! is_bool($port['general_purpose'] ?? false)) {
+                $fail("The {$languageKey} port's \"general_purpose\" must be true or false.");
+            }
+
             foreach ($alternatives as $index => $alternative) {
                 if (! is_array($alternative) || ! is_string($alternative['name'] ?? null) || ! filter_var($alternative['url'] ?? null, FILTER_VALIDATE_URL)) {
                     $fail("The {$languageKey} port's alternative #{$index} needs a \"name\" and a valid \"url\".");
@@ -738,6 +761,8 @@ class PortCatalog
                 ),
                 official: $port['official'] ?? false,
                 wireCompatible: $port['wire_compatible'] ?? null,
+                relation: $port['relation'] ?? null,
+                generalPurpose: $port['general_purpose'] ?? false,
             );
         }
 

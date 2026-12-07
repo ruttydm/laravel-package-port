@@ -17,7 +17,7 @@ class PlanComposerMigration extends Tool
 {
     protected string $name = 'plan_composer_migration';
 
-    protected string $description = 'Plan moving a Laravel PHP app to Rust or Go from its composer.json. Returns one row per require and require-dev dependency with a verdict (ready, in-progress, built-in, not-needed, framework, similar-only, missing, unknown), the closest package, up to five options, similar libraries, and gaps, plus a count per verdict.';
+    protected string $description = 'Plan moving a Laravel PHP app to Rust or Go from its composer.json. Returns one row per require and require-dev dependency with a verdict (ready, in-progress, built-in, not-needed, use-library, framework, similar-only, missing, unknown; use-library names the usual Rust or Go library for a general PHP library), the closest package, up to five options, similar libraries, and gaps, plus a count per verdict.';
 
     public function __construct(protected EquivalentFinder $finder, protected PortCatalog $catalog) {}
 

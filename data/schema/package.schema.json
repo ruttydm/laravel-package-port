@@ -83,6 +83,16 @@
                     "type": "boolean",
                     "default": false
                 },
+                "relation": {
+                    "description": "port (the default) when it ports this package; similar when it replaces it without being a port, such as a service's own Go SDK",
+                    "enum": ["port", "similar"],
+                    "default": "port"
+                },
+                "general_purpose": {
+                    "description": "true for a library not built for Laravel for Rust or Go",
+                    "type": "boolean",
+                    "default": false
+                },
                 "notes": {
                     "type": "string"
                 },

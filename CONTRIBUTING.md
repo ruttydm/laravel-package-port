@@ -117,7 +117,9 @@ Give every alternative a `relation`, so readers and the API can tell a demoted p
 
 Two more optional fields work on the main entry and on alternatives:
 
-- `"general_purpose": true` (alternatives only) for a library that isn't built for Laravel for Rust or Go, such as casbin or chromedp.
+- `"general_purpose": true` for a library that isn't built for Laravel for Rust or Go, such as casbin or chromedp.
+
+The main entry is a port unless it says `"relation": "similar"`. Use that when the best replacement does the same job without porting the package, such as Sentry's own Go SDK for `sentry/sentry-laravel`. It still counts as ported for coverage, since that's what people should use.
 - `"wire_compatible": "Same activity_log table and JSON properties"` when it reads and writes the same tables, sessions or serialized formats as the PHP package, so a PHP app and a Rust or Go app can run side by side. Say what is shared.
 
 ### Monorepos
@@ -225,7 +227,11 @@ Only people listed in [`data/reviewers.json`](data/reviewers.json) can verify, a
 
 The composer.json check also knows common PHP packages that aren't Laravel packages, such as `fakerphp/faker`, `pestphp/pest`, `guzzlehttp/guzzle` and `tightenco/duster`. Rust and Go apps never need a port of these: the framework has the feature built in, or the language's own tools cover it. They live in [`data/common-packages.json`](data/common-packages.json), not in `data/packages/`, so they stay off the port status page and don't change its coverage numbers.
 
-Each entry has a short `description` and, for every language, a `status` of `built-in` or `not-applicable` and `notes` naming what to use instead, ideally the framework feature or tool from its docs. A package with its own file in `data/packages/` can't also be listed here.
+Each entry has a short `description` and, for every language, a `status` and `notes` naming what to use instead:
+
+- `built-in`: the framework covers it. Name the feature from the framework's docs.
+- `not-applicable`: the language's own tools cover it, or nothing is needed.
+- `library`: a well-known library in that language does the job, such as goldmark for `league/commonmark`. List the usual choices, best first, in `libraries` as `{ "name": ..., "url": ... }`. It doesn't have to be a port: replacing the PHP package is what counts. A package with its own file in `data/packages/` can't also be listed here.
 
 ## Adding a capability
 

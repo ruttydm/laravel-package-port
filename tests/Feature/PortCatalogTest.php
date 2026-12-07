@@ -1,5 +1,6 @@
 <?php
 
+use App\Catalog\EquivalentFinder;
 use App\Catalog\Library;
 use App\Catalog\Port;
 use App\Catalog\PortCatalog;
@@ -296,8 +297,28 @@ test('it rejects common packages that are tracked or missing a language', functi
         ['vendor/tool' => ['description' => 'x', 'rust' => ['status' => 'built-in', 'notes' => 'x']]],
         '[vendor/tool] needs a "go" entry',
     ],
+    'libraries without the library status' => [
+        ['vendor/tool' => ['description' => 'x', 'rust' => ['status' => 'built-in', 'notes' => 'x', 'libraries' => [['name' => 'a', 'url' => 'https://a.test']]], 'go' => ['status' => 'built-in', 'notes' => 'x']]],
+        'its status should be library',
+    ],
     'a port status' => [
         ['vendor/tool' => ['description' => 'x', 'rust' => ['status' => 'ported', 'notes' => 'x'], 'go' => ['status' => 'built-in', 'notes' => 'x']]],
         '[vendor/tool] needs a "rust" entry',
     ],
 ]);
+
+test('a main entry can be a similar replacement rather than a port', function () {
+    $catalog = catalogWithPackage('acme/errors.json', [
+        'name' => 'acme/errors',
+        'description' => 'Error tracking.',
+        'repository' => 'https://github.com/acme/errors',
+        'ports' => ['go' => ['status' => 'ported', 'name' => 'errors-go', 'url' => 'https://github.com/acme/errors-go', 'official' => true, 'relation' => 'similar', 'general_purpose' => true]],
+    ]);
+    $library = $catalog->libraries()->get('go:github.com/acme/errors-go');
+
+    expect($library->relations[0]->type)->toBe(RelationType::SimilarTo)
+        ->and($library->relations[0]->main)->toBeTrue()
+        ->and($library->generalPurpose)->toBeTrue()
+        ->and($library->isNative())->toBeFalse()
+        ->and(app(EquivalentFinder::class, ['catalog' => $catalog])->forPackage('acme/errors', 'go')['best']['name'])->toBe('errors-go');
+});

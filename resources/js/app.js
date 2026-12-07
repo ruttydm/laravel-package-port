@@ -108,6 +108,7 @@ if (composerPlan) {
         'built-in': ['Built in', 'bg-sky-600 text-white'],
         'not-needed': ['Not needed', 'bg-zinc-300 text-black'],
         framework: ['Framework', 'bg-zinc-300 text-black'],
+        'use-library': ['Use a library', 'bg-teal-600 text-white'],
         'similar-only': ['Similar only', 'bg-amber-200 text-black'],
         missing: ['Needs port', 'bg-rose-600 text-white'],
         unknown: ['Not listed', 'bg-zinc-100 text-black ring-1 ring-inset ring-black'],
