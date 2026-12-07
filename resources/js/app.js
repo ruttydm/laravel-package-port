@@ -179,7 +179,10 @@ if (composerPlan) {
 
             const notes = element('td', 'col-span-2 text-xs text-zinc-700 lg:py-3 dark:text-zinc-300');
             for (const text of [...(dependency.gaps ?? []), dependency.gaps?.length ? null : dependency.notes, dependency.built_in].filter(Boolean)) {
-                notes.append(element('p', '', text));
+                // Notes mark commands and names with backticks; show those as code.
+                const paragraph = element('p');
+                text.split('`').forEach((part, index) => paragraph.append(index % 2 ? element('code', 'font-mono', part) : part));
+                notes.append(paragraph);
             }
 
             row.append(name, verdict, closest, notes);

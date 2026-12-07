@@ -11,6 +11,7 @@
         "debug page"
     ],
     "built_in": {
+        "rust": "In debug mode, server errors render a page with the error, where it happened, its causes and the request.",
         "go": "In debug mode, server errors render a page with the message, source, wrapped errors and stack."
     }
 }

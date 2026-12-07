@@ -10,5 +10,9 @@
         "phpunit",
         "fakes",
         "assertions"
-    ]
+    ],
+    "built_in": {
+        "rust": "Write tests with `#[laravel::test]` and run them with `cargo test`; the framework's test client, assertions and fakes cover HTTP, the database, mail, queues and storage.",
+        "go": "Run tests with `go test`; the framework's test client, assertions and fakes cover HTTP, the database, mail, queues and storage."
+    }
 }

@@ -1,0 +1,35 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "Common PHP packages that aren't Laravel packages, with what to use instead in each language",
+    "type": "object",
+    "required": ["packages"],
+    "additionalProperties": false,
+    "properties": {
+        "$schema": { "type": "string" },
+        "packages": {
+            "description": "Keyed by Composer package name. A package with its own file in data/packages/ can't also be here.",
+            "type": "object",
+            "propertyNames": { "pattern": "^[a-z0-9]([_.-]?[a-z0-9]+)*/[a-z0-9](([_.]|-{1,2})?[a-z0-9]+)*$" },
+            "additionalProperties": {
+                "type": "object",
+                "required": ["description"],
+                "properties": {
+                    "description": { "description": "What it does, in a few words", "type": "string" }
+                },
+                "additionalProperties": {
+                    "description": "Keyed by language key from data/languages.json",
+                    "type": "object",
+                    "required": ["status", "notes"],
+                    "additionalProperties": false,
+                    "properties": {
+                        "status": {
+                            "description": "built-in when the framework covers it; not-applicable when the language's own tools do, or nothing is needed",
+                            "enum": ["built-in", "not-applicable"]
+                        },
+                        "notes": { "description": "What to use instead", "type": "string" }
+                    }
+                }
+            }
+        }
+    }
+}

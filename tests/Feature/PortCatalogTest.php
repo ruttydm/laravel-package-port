@@ -280,3 +280,24 @@ test('popularity adds one per 100 recent downloads to stars, and ignores all-tim
         ->and($library(['stars' => 12])->popularity())->toBe(12)
         ->and($library([])->popularity())->toBe(0);
 });
+
+test('it rejects common packages that are tracked or missing a language', function (array $entry, string $message) {
+    $directory = storage_path('framework/testing/catalog-'.Str::random(8));
+    File::copyDirectory(base_path('tests/Fixtures/catalog'), $directory);
+    File::put("{$directory}/common-packages.json", json_encode(['packages' => $entry]));
+
+    expect(fn () => (new PortCatalog($directory))->validate())->toThrow(InvalidCatalogData::class, $message);
+})->with([
+    'already tracked' => [
+        ['acme/popular' => ['description' => 'x', 'rust' => ['status' => 'built-in', 'notes' => 'x'], 'go' => ['status' => 'built-in', 'notes' => 'x']]],
+        '[acme/popular] has its own file in data/packages/',
+    ],
+    'missing a language' => [
+        ['vendor/tool' => ['description' => 'x', 'rust' => ['status' => 'built-in', 'notes' => 'x']]],
+        '[vendor/tool] needs a "go" entry',
+    ],
+    'a port status' => [
+        ['vendor/tool' => ['description' => 'x', 'rust' => ['status' => 'ported', 'notes' => 'x'], 'go' => ['status' => 'built-in', 'notes' => 'x']]],
+        '[vendor/tool] needs a "rust" entry',
+    ],
+]);

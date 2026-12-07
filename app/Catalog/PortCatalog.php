@@ -32,6 +32,9 @@ class PortCatalog
     /** @var Collection<string, Library>|null */
     protected ?Collection $libraries = null;
 
+    /** @var Collection<string, array{description: string, ports: array<string, array{status: PortStatus, notes: string}>}>|null */
+    protected ?Collection $commonPackages = null;
+
     /** @var array<string, mixed>|null */
     protected ?array $libraryStats = null;
 
@@ -228,6 +231,54 @@ class PortCatalog
                 }
 
                 return [strtolower($reviewer['github']) => ['github' => $reviewer['github'], 'name' => $reviewer['name'] ?? null]];
+            });
+    }
+
+    /**
+     * Common PHP packages that aren't Laravel packages, such as fakerphp/faker or pestphp/pest,
+     * from data/common-packages.json, keyed by name, with what each language uses instead. They
+     * aren't on the port status page, so they don't change its coverage numbers.
+     *
+     * @return Collection<string, array{description: string, ports: array<string, array{status: PortStatus, notes: string}>}>
+     */
+    public function commonPackages(): Collection
+    {
+        if ($this->commonPackages !== null) {
+            return $this->commonPackages;
+        }
+
+        if (! is_file($this->path('common-packages.json'))) {
+            return $this->commonPackages = collect();
+        }
+
+        $fail = fn (string $problem) => throw InvalidCatalogData::inFile('common-packages.json', $problem);
+        $languageKeys = $this->languages()->pluck('key')->all();
+        $tracked = $this->packages()->pluck('name')->all();
+
+        return $this->commonPackages = collect($this->readJson('common-packages.json')['packages'] ?? [])
+            ->map(function (mixed $entry, string $name) use ($fail, $languageKeys, $tracked): array {
+                if (in_array($name, $tracked, true)) {
+                    $fail("[{$name}] has its own file in data/packages/, so remove it here.");
+                }
+
+                if (! is_array($entry) || ! is_string($entry['description'] ?? null)) {
+                    $fail("[{$name}] needs a string \"description\".");
+                }
+
+                $ports = [];
+
+                foreach ($languageKeys as $languageKey) {
+                    $port = $entry[$languageKey] ?? null;
+                    $status = PortStatus::tryFrom(is_array($port) ? (string) ($port['status'] ?? '') : '');
+
+                    if (! in_array($status, [PortStatus::BuiltIn, PortStatus::NotApplicable], true) || ! is_string($port['notes'] ?? null)) {
+                        $fail("[{$name}] needs a \"{$languageKey}\" entry with \"status\" built-in or not-applicable, and \"notes\" saying what to use instead.");
+                    }
+
+                    $ports[$languageKey] = ['status' => $status, 'notes' => $port['notes']];
+                }
+
+                return ['description' => $entry['description'], 'ports' => $ports];
             });
     }
 
@@ -592,6 +643,7 @@ class PortCatalog
         $this->reviewers();
         $this->packages();
         $this->libraries();
+        $this->commonPackages();
     }
 
     protected function parsePackage(string $relativePath): Package

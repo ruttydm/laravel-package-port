@@ -1,0 +1,247 @@
+{
+    "$schema": "schema/common-packages.schema.json",
+    "packages": {
+        "doctrine/dbal": {
+            "description": "Database abstraction, once needed to change columns in migrations",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The schema builder renames, changes and drops columns itself."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The schema builder renames, changes and drops columns itself."
+            }
+        },
+        "fakerphp/faker": {
+            "description": "Fake data for factories and tests",
+            "rust": {
+                "status": "built-in",
+                "notes": "Factory definitions receive a `Faker` (`fake.name()`, `fake.unique().email()`)."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Factory definitions receive a `*factory.Faker` (`fake.Name()`, `fake.Unique().Email()`)."
+            }
+        },
+        "filp/whoops": {
+            "description": "Error pages while developing",
+            "rust": {
+                "status": "built-in",
+                "notes": "With `APP_DEBUG=true`, errors render a page with the error, where it happened, its causes and the request."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "With `APP_DEBUG=true`, errors render a page with the message, source, wrapped errors and request, plus the stack for a panic."
+            }
+        },
+        "friendsofphp/php-cs-fixer": {
+            "description": "Code style fixer",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "guzzlehttp/guzzle": {
+            "description": "HTTP client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on reqwest) has timeouts, retries and test fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
+            }
+        },
+        "laravel/pint": {
+            "description": "Code style fixer",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "league/flysystem-aws-s3-v3": {
+            "description": "S3 storage for Laravel's filesystem",
+            "rust": {
+                "status": "built-in",
+                "notes": "Turn on the `s3` Cargo feature for an `s3` disk that works with S3, R2, Spaces and MinIO."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Setting `AWS_BUCKET` adds an `s3` disk that works with S3, R2, Spaces and MinIO, with no AWS SDK to install."
+            }
+        },
+        "mockery/mockery": {
+            "description": "Mock objects for tests",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The framework fakes its own services (HTTP client, storage, mail, queues) and `app.swap` replaces your own in a test. For other traits, `mockall` is the common crate."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The framework fakes its own services (HTTP client, storage, mail, queues), and a test may replace your own services. Go code usually fakes an interface with a small type of its own."
+            }
+        },
+        "monolog/monolog": {
+            "description": "Logging",
+            "rust": {
+                "status": "built-in",
+                "notes": "Logging channels on the `tracing` crate, to stderr or daily files, as text or JSON."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Logging channels on `log/slog`, to stderr or daily files, as text or JSON."
+            }
+        },
+        "nesbot/carbon": {
+            "description": "Dates and times",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework re-exports the Jiff date and time library as `laravel::time`."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Dates are the standard library's `time` values, with framework helpers for formatting and arithmetic."
+            }
+        },
+        "nunomaduro/collision": {
+            "description": "Readable errors in the terminal and test output",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "`cargo test` prints each failure, and panics show the file and line."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "`go test` shows each request a failing test sent and each error the app reported."
+            }
+        },
+        "pestphp/pest": {
+            "description": "Testing framework",
+            "rust": {
+                "status": "built-in",
+                "notes": "Write tests with `#[laravel::test]` and run them with `cargo test`. The framework's test client sends requests through your app and has assertions and fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Run tests with `go test`. The framework's test client sends requests through your app and has assertions and fakes."
+            }
+        },
+        "phpstan/phpstan": {
+            "description": "Static analysis",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The Rust compiler checks types on every build, and `cargo clippy` adds lints."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The Go compiler checks types on every build, and `go vet` adds checks. golangci-lint bundles more."
+            }
+        },
+        "phpunit/phpunit": {
+            "description": "Testing framework",
+            "rust": {
+                "status": "built-in",
+                "notes": "Write tests with `#[laravel::test]` and run them with `cargo test`. The framework's test client sends requests through your app and has assertions and fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Run tests with `go test`. The framework's test client sends requests through your app and has assertions and fakes."
+            }
+        },
+        "predis/predis": {
+            "description": "Redis client",
+            "rust": {
+                "status": "built-in",
+                "notes": "Named Redis connections on the `redis` crate, also used by cache, sessions and queues."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Named Redis connections with a go-redis client, also used by cache, sessions and queues."
+            }
+        },
+        "ramsey/uuid": {
+            "description": "UUIDs",
+            "rust": {
+                "status": "built-in",
+                "notes": "`laravel::str::Uuid`, and model `Uuid` columns get a version 7 UUID on create."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "Model `uuid.UUID` fields (and strings tagged `uuid` or `ulid`) get an ID on create."
+            }
+        },
+        "squizlabs/php_codesniffer": {
+            "description": "Code style checker",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "symfony/http-client": {
+            "description": "HTTP client",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on reqwest) has timeouts, retries and test fakes."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
+            }
+        },
+        "symfony/var-dumper": {
+            "description": "dump() and dd() for debugging",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Use Rust's `dbg!` macro, or `tracing` to log a value."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Print a value with `fmt.Printf(\"%+v\\n\", value)`, or log it with `slog`."
+            }
+        },
+        "tightenco/duster": {
+            "description": "Runs Pint, PHP-CS-Fixer, PHPCS and TLint together",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust formats and lints code with its own tools: run `cargo fmt` and `cargo clippy --all-targets`, which the framework's docs list as the checks before a pull request."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go formats and checks code with its own tools: run `gofmt -w .` and `go vet ./...`, which the framework's docs list as the checks before a pull request. golangci-lint is the common extra linter."
+            }
+        },
+        "vimeo/psalm": {
+            "description": "Static analysis",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "The Rust compiler checks types on every build, and `cargo clippy` adds lints."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "The Go compiler checks types on every build, and `go vet` adds checks. golangci-lint bundles more."
+            }
+        },
+        "vlucas/phpdotenv": {
+            "description": ".env files",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework reads `.env` at startup."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework reads `.env` at startup and copies it into the process environment."
+            }
+        }
+    }
+}

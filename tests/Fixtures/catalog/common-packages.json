@@ -1,0 +1,14 @@
+{
+    "packages": {
+        "fakerphp/faker": {
+            "description": "Fake data",
+            "rust": { "status": "built-in", "notes": "Factories receive a Faker." },
+            "go": { "status": "built-in", "notes": "Factories receive a *factory.Faker." }
+        },
+        "tightenco/duster": {
+            "description": "Code style",
+            "rust": { "status": "not-applicable", "notes": "Run cargo fmt and cargo clippy." },
+            "go": { "status": "not-applicable", "notes": "Run gofmt and go vet." }
+        }
+    }
+}

@@ -37,7 +37,7 @@ class EquivalentFinder
         $package = $this->catalog->packages()->first(fn (Package $package): bool => $package->name === $name);
 
         if ($package === null) {
-            return $this->untracked($name, $language);
+            return $this->common($name, $language) ?? $this->untracked($name, $language);
         }
 
         $port = $package->ports[$language] ?? Port::needed();
@@ -53,7 +53,9 @@ class EquivalentFinder
             'built_in' => $this->builtInNotes($package->capabilities, $language),
             'best' => $port->status === PortStatus::Ported || $port->status === PortStatus::InProgress ? ($options[0] ?? null) : null,
             'options' => $options,
-            'also_consider' => $this->capabilityOptions($package->capabilities, $language, exclude: [$package->ref(), ...array_column($options, 'ref')]),
+            'also_consider' => $port->status === PortStatus::NotApplicable
+                ? []
+                : $this->capabilityOptions($package->capabilities, $language, exclude: [$package->ref(), ...array_column($options, 'ref')]),
             'gaps' => $this->gaps($port, $options),
         ];
     }
@@ -232,7 +234,7 @@ class EquivalentFinder
             return [
                 'package' => $name,
                 'dev' => $dev,
-                'kind' => $result['tracked'] ? 'tracked' : 'untracked',
+                'kind' => $result['tracked'] ? 'tracked' : ($result['common'] ?? false ? 'common' : 'untracked'),
                 ...Arr::only($result, ['status', 'notes', 'capabilities', 'built_in', 'best', 'gaps']),
                 'options' => array_slice($result['options'], 0, 5),
                 'also_consider' => array_slice($result['also_consider'], 0, 3),
@@ -263,6 +265,36 @@ class EquivalentFinder
             $row['options'] !== [] || $row['also_consider'] !== [] => 'similar-only',
             default => 'missing',
         };
+    }
+
+    /**
+     * A common PHP package that isn't a Laravel package, from data/common-packages.json.
+     *
+     * @return array<string, mixed>|null
+     */
+    protected function common(string $name, string $language): ?array
+    {
+        $common = $this->catalog->commonPackages()->get($name);
+        $port = $common['ports'][$language] ?? null;
+
+        if ($port === null) {
+            return null;
+        }
+
+        return [
+            'package' => $name,
+            'tracked' => false,
+            'common' => true,
+            'language' => $language,
+            'status' => $port['status']->value,
+            'notes' => $port['notes'],
+            'capabilities' => [],
+            'built_in' => null,
+            'best' => null,
+            'options' => [],
+            'also_consider' => [],
+            'gaps' => [],
+        ];
     }
 
     /**

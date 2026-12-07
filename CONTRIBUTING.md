@@ -221,6 +221,12 @@ A library can carry `verified` entries from reviewers who installed it and check
 
 Only people listed in [`data/reviewers.json`](data/reviewers.json) can verify, and validation rejects anyone else. Don't add a `verified` entry for your own library; ask a reviewer. To become a reviewer, open a pull request adding yourself to `data/reviewers.json` and Matt will decide.
 
+## Common PHP packages
+
+The composer.json check also knows common PHP packages that aren't Laravel packages, such as `fakerphp/faker`, `pestphp/pest`, `guzzlehttp/guzzle` and `tightenco/duster`. Rust and Go apps never need a port of these: the framework has the feature built in, or the language's own tools cover it. They live in [`data/common-packages.json`](data/common-packages.json), not in `data/packages/`, so they stay off the port status page and don't change its coverage numbers.
+
+Each entry has a short `description` and, for every language, a `status` of `built-in` or `not-applicable` and `notes` naming what to use instead, ideally the framework feature or tool from its docs. A package with its own file in `data/packages/` can't also be listed here.
+
 ## Adding a capability
 
 A capability is a need an app has, such as "roles and permissions" or "PDF generation". The package directory (the home page) lets people browse and filter by capability, and search matches capability names and aliases. Add `data/capabilities/{slug}.json`:

@@ -14,5 +14,9 @@
         "zip",
         "zipstream",
         "temp directory"
-    ]
+    ],
+    "built_in": {
+        "rust": "Local, Laravel Cloud and S3-compatible disks (with the `s3` Cargo feature) through `laravel::storage`.",
+        "go": "Local, Laravel Cloud and S3-compatible disks through the `storage` package, with no AWS SDK to install."
+    }
 }
