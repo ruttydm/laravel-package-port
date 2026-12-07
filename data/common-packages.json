@@ -56,6 +56,17 @@
                 "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
             }
         },
+        "http-interop/http-factory-guzzle": {
+            "description": "PSR-17 factories for Guzzle",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
         "laravel/pint": {
             "description": "Code style fixer",
             "rust": {
@@ -133,6 +144,39 @@
                 "notes": "Run tests with `go test`. The framework's test client sends requests through your app and has assertions and fakes."
             }
         },
+        "pestphp/pest-plugin-drift": {
+            "description": "Converts PHPUnit tests to Pest",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Rust has one test runner, `cargo test`, so there's nothing to convert."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Go has one test runner, `go test`, so there's nothing to convert."
+            }
+        },
+        "php-http/discovery": {
+            "description": "Finds an installed PSR-18 HTTP client",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
+        "php-http/guzzle7-adapter": {
+            "description": "PSR-18 adapter for Guzzle 7",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Rust SDKs bring their own client, usually reqwest, and the framework's HTTP client is built in."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "Glue that lets PHP SDKs find an HTTP client. Go SDKs take a `net/http` client, and the framework's HTTP client is built in."
+            }
+        },
         "phpstan/phpstan": {
             "description": "Static analysis",
             "rust": {
@@ -177,6 +221,17 @@
                 "notes": "Model `uuid.UUID` fields (and strings tagged `uuid` or `ulid`) get an ID on create."
             }
         },
+        "rector/rector": {
+            "description": "Automated refactoring and upgrades",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "`cargo fix` and `cargo clippy --fix` apply automated fixes, and new apps ship an `upgrading-laravel-rust` agent skill for framework upgrades."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "`go fix` and gopls's modernize checks apply automated rewrites, and new apps ship an `upgrading-laravel-go` agent skill for framework upgrades."
+            }
+        },
         "squizlabs/php_codesniffer": {
             "description": "Code style checker",
             "rust": {
@@ -197,6 +252,28 @@
             "go": {
                 "status": "built-in",
                 "notes": "The framework's HTTP client (built on `net/http`) has timeouts, retries and test fakes."
+            }
+        },
+        "symfony/mime": {
+            "description": "Builds email messages",
+            "rust": {
+                "status": "built-in",
+                "notes": "The framework's mail module builds messages, views and attachments."
+            },
+            "go": {
+                "status": "built-in",
+                "notes": "The framework's `mail` package builds messages, views and attachments."
+            }
+        },
+        "symfony/thanks": {
+            "description": "Composer plugin that stars your dependencies on GitHub",
+            "rust": {
+                "status": "not-applicable",
+                "notes": "A Composer convenience with nothing to port."
+            },
+            "go": {
+                "status": "not-applicable",
+                "notes": "A Composer convenience with nothing to port."
             }
         },
         "symfony/var-dumper": {
