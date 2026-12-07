@@ -19,7 +19,14 @@
             "status": "ported",
             "name": "github.com/bowerbird-si/laravel-go-credit-card",
             "url": "https://github.com/bowerbird-si/laravel-go-credit-card",
-            "notes": "Direct port: card number, expiration date and CVC validation."
+            "notes": "Direct port: card number, expiration date and CVC validation.",
+            "alternatives": [
+                {
+                    "name": "github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "relation": "similar"
+                }
+            ]
         }
     }
 }

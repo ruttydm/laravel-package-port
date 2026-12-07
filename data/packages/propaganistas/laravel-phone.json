@@ -30,6 +30,11 @@
                     "name": "github.com/bowerbird-si/laravel-go-phone",
                     "url": "https://github.com/bowerbird-si/laravel-go-phone",
                     "relation": "port"
+                },
+                {
+                    "name": "github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-validation-rules",
+                    "relation": "similar"
                 }
             ]
         },
