@@ -38,16 +38,10 @@ class Library
     ) {}
 
     /**
-     * Crates.io downloads a Rust library needs before a library file alone gets it listed.
-     */
-    public const MIN_DOWNLOADS = 100;
-
-    /**
      * Whether it is shown in the package directory, search and suggestions. Libraries in a package
      * file are curated there and always shown. A library that only has its own file in
-     * data/libraries/ also needs a tagged release and, for Rust, more than 100 crates.io
-     * downloads (Go has no download counts). Until the weekly refresh confirms that, it is
-     * tracked, so it isn't added twice, but hidden.
+     * data/libraries/ also needs a tagged release. Until the weekly refresh confirms that, it
+     * is tracked, so it isn't added twice, but hidden.
      */
     public function isListed(): bool
     {
@@ -55,10 +49,7 @@ class Library
             return true;
         }
 
-        return match ($this->language) {
-            'rust' => ($this->stats['downloads']['total'] ?? 0) > self::MIN_DOWNLOADS,
-            default => isset($this->stats['latest_tag']) || isset($this->stats['latest_release']),
-        };
+        return isset($this->stats['latest_tag']) || isset($this->stats['latest_release']);
     }
 
     /**

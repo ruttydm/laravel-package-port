@@ -121,7 +121,7 @@ test('a library two or more framework releases behind ranks below current ones',
     File::deleteDirectory(storage_path('framework/testing'));
 });
 
-test('libraries only in data/libraries are hidden until they have a release with enough downloads', function () {
+test('libraries only in data/libraries are hidden until they have a tagged release', function () {
     $refs = array_column($this->getJson(route('api.libraries.index', ['language' => 'rust']))->assertOk()->json('data'), 'ref');
     $all = array_column($this->getJson(route('api.libraries.index', ['language' => 'rust', 'include_unlisted' => 1]))->json('data'), 'ref');
 

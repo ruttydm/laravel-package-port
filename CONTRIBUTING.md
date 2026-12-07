@@ -185,7 +185,7 @@ Leave download and star counts alone. They're pulled from Packagist automaticall
 
 ## Adding a library
 
-Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library). Instead of the Packagist download floor, a library file is only shown once it has a tagged release and, for Rust, more than 100 downloads on crates.io (Go has no download counts, so a tagged version on the Go module proxy is enough). Until the weekly refresh confirms that, the file is kept, so the library isn't added twice, but the site, the API and MCP hide it.
+Some Laravel for Rust and Laravel for Go libraries aren't ports of any PHP package: they were built natively for the framework, or they're add-ons for another Rust or Go library. List those in `data/libraries/{language}/{owner}/{slug}.json`. The same quality bar applies as for ports (a real, usable library built for the framework, not an app, demo or general-purpose library). Instead of the Packagist download floor, a library file is only shown once it has a tagged release (a version on crates.io, a tag on the Go module proxy, or a GitHub release). Until the weekly refresh confirms that, the file is kept, so the library isn't added twice, but the site, the API and MCP hide it.
 
 ```json
 {
