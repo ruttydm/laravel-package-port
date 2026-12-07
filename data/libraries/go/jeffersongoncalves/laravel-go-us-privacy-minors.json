@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-minors",
+    "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-minors",
+    "description": "Minors under US state privacy laws for Laravel for Go: age assurance, guardian links and opt-in consent.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-google-search-console",
+    "name": "github.com/jeffersongoncalves/laravel-go-google-search-console",
+    "description": "Google Search Console API client for Laravel for Go: search analytics, URL inspection and sitemaps.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "sitemaps-and-feeds"
+    ]
+}

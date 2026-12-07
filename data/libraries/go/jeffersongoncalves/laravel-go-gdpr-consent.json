@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-consent",
+    "name": "github.com/jeffersongoncalves/laravel-go-gdpr-consent",
+    "description": "GDPR consent (Art. 6(1)(a), Art. 7) for Laravel for Go: cookie banner endpoint, append-only ledger, visitor claims.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

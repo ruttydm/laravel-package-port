@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-records",
+    "name": "github.com/jeffersongoncalves/laravel-go-lgpd-records",
+    "description": "LGPD records of processing activities for Laravel for Go: controller, DPO and activities joined with declared personal data, lgpd:ropa and a privacy policy page.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

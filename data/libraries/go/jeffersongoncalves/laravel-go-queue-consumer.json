@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-queue-consumer",
+    "name": "github.com/jeffersongoncalves/laravel-go-queue-consumer",
+    "description": "A hub queue connection for Laravel for Go: jobs are sent to a queue hub, which runs the app when each one is due.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

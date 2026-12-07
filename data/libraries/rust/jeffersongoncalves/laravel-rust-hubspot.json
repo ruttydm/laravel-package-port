@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-hubspot",
+    "name": "laravel-rust-hubspot",
+    "description": "HubSpot API client for Laravel for Rust: CRM objects, search, associations, form submissions and marketing emails, retrying on 429.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

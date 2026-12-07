@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-ccpa-opt-out",
+    "name": "github.com/jeffersongoncalves/laravel-go-ccpa-opt-out",
+    "description": "CCPA opt-outs for Laravel for Go: Do Not Sell or Share and Limit Sensitive ledger, Global Privacy Control, 12-month re-ask.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

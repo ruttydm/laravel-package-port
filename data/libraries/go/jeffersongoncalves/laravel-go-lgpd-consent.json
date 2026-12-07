@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-consent",
+    "name": "github.com/jeffersongoncalves/laravel-go-lgpd-consent",
+    "description": "LGPD consent for Laravel for Go: a cookie banner endpoint recording users' and visitors' choices in the privacy engine's append-only ledger, claimed on login.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-children",
+    "name": "github.com/jeffersongoncalves/laravel-go-gdpr-children",
+    "description": "GDPR children's consent (Art. 8) for Laravel for Go: age checks, member state consent ages, verified guardians.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ]
+}

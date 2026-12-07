@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors",
+    "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-vendors",
+    "description": "Processor and third-party contracts under US state privacy laws for Laravel for Go: checklists, risk, reviews.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

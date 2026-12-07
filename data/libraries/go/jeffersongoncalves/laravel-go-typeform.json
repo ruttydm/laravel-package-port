@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-typeform",
+    "name": "github.com/jeffersongoncalves/laravel-go-typeform",
+    "description": "Typeform API client for Laravel for Go: forms, responses, webhooks, themes, images and workspaces.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

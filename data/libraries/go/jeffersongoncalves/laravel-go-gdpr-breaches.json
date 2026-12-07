@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-breaches",
+    "name": "github.com/jeffersongoncalves/laravel-go-gdpr-breaches",
+    "description": "GDPR personal data breaches (Arts. 33/34) for Laravel for Go: 72-hour authority notice, phased notices, data subjects.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

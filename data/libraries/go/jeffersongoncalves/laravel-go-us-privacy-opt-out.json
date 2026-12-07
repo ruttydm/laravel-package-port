@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out",
+    "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-opt-out",
+    "description": "Opt-out of sale, sharing, targeted ads and profiling for Laravel for Go, honoring Global Privacy Control.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/orls0xF/laravel-nuxt/tree/main/go",
+    "name": "github.com/orls0xF/laravel-nuxt/go",
+    "description": "Serves a statically generated Nuxt frontend from a Laravel for Go app's own origin, sharing its session cookie, like Inertia but with Nuxt pages.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps",
+        "javascript-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "inertiajs/inertia-laravel"
+        }
+    ]
+}

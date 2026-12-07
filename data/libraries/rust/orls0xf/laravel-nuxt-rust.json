@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/orls0xF/laravel-nuxt/tree/main/rust",
+    "name": "laravel-nuxt",
+    "description": "Serves a statically generated Nuxt frontend from a Laravel for Rust app's own origin, sharing its session cookie, like Inertia but with Nuxt pages.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps",
+        "javascript-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "inertiajs/inertia-laravel"
+        }
+    ]
+}

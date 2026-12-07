@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-wistia",
+    "name": "github.com/jeffersongoncalves/laravel-go-wistia",
+    "description": "Wistia Data API client for Laravel for Go: projects, medias, stats, visitors, events and captions.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "audio-and-video"
+    ]
+}

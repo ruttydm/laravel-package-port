@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/lavluda/unixsession",
+    "name": "github.com/lavluda/unixsession",
+    "description": "Laravel for Go session store for a PHP-created sessions table whose last_activity column is an integer of Unix seconds.",
+    "status": "ported",
+    "capabilities": [
+        "database-drivers"
+    ]
+}

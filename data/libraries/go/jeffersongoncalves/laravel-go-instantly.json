@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-instantly",
+    "name": "github.com/jeffersongoncalves/laravel-go-instantly",
+    "description": "Instantly.ai API v1 client for Laravel for Go: campaigns, leads, sending accounts, warmup, analytics and blocklist.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "email"
+    ]
+}

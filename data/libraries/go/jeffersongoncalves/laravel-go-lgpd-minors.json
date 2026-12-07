@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-minors",
+    "name": "github.com/jeffersongoncalves/laravel-go-lgpd-minors",
+    "description": "Children and adolescents online (ECA Digital) for Laravel for Go: age bands from expiring assurances, guardian links, profiling only for verified adults, suspensions with appeal.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ]
+}

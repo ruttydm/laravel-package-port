@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-mail-editor",
+    "name": "github.com/jeffersongoncalves/laravel-go-mail-editor",
+    "description": "Block-based email templates for Laravel for Go: bulletproof HTML blocks, variables, review workflow and A/B tests.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "templating"
+    ]
+}

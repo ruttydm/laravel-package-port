@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent",
+    "name": "laravel-rust-gdpr-consent",
+    "description": "GDPR consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa",
+    "name": "laravel-rust-ccpa",
+    "description": "CCPA/CPRA core for Laravel for Rust: personal and sensitive PI, statutory PI categories, sold/shared flags on the privacy engine.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

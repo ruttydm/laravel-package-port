@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/nick-friedrich/laravel-templ",
+    "name": "github.com/nick-friedrich/laravel-templ",
+    "description": "Render Templ components from Laravel for Go, with CSRF, old input, validation errors, routes and Vite helpers.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

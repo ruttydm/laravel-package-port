@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-wordpress",
+    "name": "laravel-rust-wordpress",
+    "description": "WordPress REST API v2 client for Laravel for Rust: posts, pages, media uploads, categories, tags, comments and users with application passwords.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

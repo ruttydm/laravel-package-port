@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-knowledge-base",
+    "name": "github.com/jeffersongoncalves/laravel-go-knowledge-base",
+    "description": "Multilingual knowledge base for Laravel for Go: categories, articles, versions, audiences, help center and assets.",
+    "status": "ported",
+    "capabilities": [
+        "support-tickets"
+    ]
+}

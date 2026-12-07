@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/neotales/rs-vaelx-laravel-config",
+    "name": "vaelx-laravel-config",
+    "description": "Layered neotales-config integration, startup Env hydration and hot reload for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "app-settings"
+    ]
+}

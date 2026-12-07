@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-hubspot",
+    "name": "github.com/jeffersongoncalves/laravel-go-hubspot",
+    "description": "HubSpot API client for Laravel for Go: CRM objects, search, associations, forms and marketing emails.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

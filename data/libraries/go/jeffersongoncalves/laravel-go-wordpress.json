@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-wordpress",
+    "name": "github.com/jeffersongoncalves/laravel-go-wordpress",
+    "description": "WordPress REST API client for Laravel for Go: posts, pages, media, terms, comments and users.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

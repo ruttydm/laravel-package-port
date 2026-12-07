@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar",
+    "name": "laravel-rust-gdpr-dsar",
+    "description": "GDPR data subject requests (Arts. 15-22) for Laravel for Rust: verify, export, erase, one-month deadline with extension, overdue checks.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export"
+    ]
+}

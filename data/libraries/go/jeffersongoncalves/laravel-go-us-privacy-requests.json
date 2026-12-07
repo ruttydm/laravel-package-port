@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-us-privacy-requests",
+    "name": "github.com/jeffersongoncalves/laravel-go-us-privacy-requests",
+    "description": "US state privacy consumer requests for Laravel for Go: verify, extend, fulfil, appeal, with deadlines per state.",
+    "status": "ported",
+    "capabilities": [
+        "excel-import-export"
+    ]
+}

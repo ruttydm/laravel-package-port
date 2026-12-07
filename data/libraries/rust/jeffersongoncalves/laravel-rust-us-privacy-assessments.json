@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments",
+    "name": "laravel-rust-us-privacy-assessments",
+    "description": "Data protection assessments under the US state privacy laws for Laravel for Rust: scored risks, residual risk, approval, periodic review and candidates.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

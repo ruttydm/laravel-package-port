@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-minors",
+    "name": "github.com/jeffersongoncalves/laravel-go-quebec-minors",
+    "description": "Quebec Law 25 minors for Laravel for Go: expiring age checks, parental consent under 14, profiling off.",
+    "status": "ported",
+    "capabilities": [
+        "user-administration"
+    ]
+}

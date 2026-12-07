@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-onesignal",
+    "name": "github.com/jeffersongoncalves/laravel-go-onesignal",
+    "description": "OneSignal API client for Laravel for Go: push, email and SMS notifications, segments, users, templates.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "push-notifications"
+    ]
+}

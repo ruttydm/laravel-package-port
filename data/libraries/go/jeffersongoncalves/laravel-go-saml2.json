@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-saml2",
+    "name": "github.com/jeffersongoncalves/laravel-go-saml2",
+    "description": "Multi-tenant SAML 2.0 Service Provider for Laravel for Go: metadata, login, ACS and Single Logout on crewjam/saml.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}

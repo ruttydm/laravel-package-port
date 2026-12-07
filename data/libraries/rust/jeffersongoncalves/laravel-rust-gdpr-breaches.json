@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches",
+    "name": "laravel-rust-gdpr-breaches",
+    "description": "GDPR personal data breaches (Arts. 33-34) for Laravel for Rust: risk assessment, 72-hour authority notice, phased notices, data subject communication, overdue checks.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

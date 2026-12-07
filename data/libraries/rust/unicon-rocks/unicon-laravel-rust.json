@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/unicon-rocks/unicon-laravel/tree/main/rust",
+    "name": "unicon-laravel",
+    "description": "On-demand Iconify icons (over 200,000) with caching for Laravel for Rust; the Rust port of the unicon-rocks/unicon-laravel PHP package.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components"
+    ]
+}

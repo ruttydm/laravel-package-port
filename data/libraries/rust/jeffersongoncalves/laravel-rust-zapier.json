@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-zapier",
+    "name": "laravel-rust-zapier",
+    "description": "Zapier client for Laravel for Rust: send data to named Catch Hooks and manage zaps, tasks and the profile through the API.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "webhooks"
+    ]
+}

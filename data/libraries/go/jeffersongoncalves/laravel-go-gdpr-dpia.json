@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-gdpr-dpia",
+    "name": "github.com/jeffersongoncalves/laravel-go-gdpr-dpia",
+    "description": "GDPR data protection impact assessments (Art. 35) for Laravel for Go: risk scoring, prior consultation, reviews.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

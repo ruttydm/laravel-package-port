@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-webflow",
+    "name": "github.com/jeffersongoncalves/laravel-go-webflow",
+    "description": "Webflow Data API v2 client for Laravel for Go: sites, publishing, CMS collections and items, forms.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-quebec-vendors",
+    "name": "github.com/jeffersongoncalves/laravel-go-quebec-vendors",
+    "description": "Quebec Law 25 vendor register for Laravel for Go: s. 18.3 contracts, assessments outside Quebec, reviews.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

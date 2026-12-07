@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-lgpd-audit-log",
+    "name": "github.com/jeffersongoncalves/laravel-go-lgpd-audit-log",
+    "description": "LGPD audit trail for Laravel for Go: who viewed, changed, deleted or anonymized personal data, append-only and hash-chained.",
+    "status": "ported",
+    "capabilities": [
+        "activity-log"
+    ]
+}

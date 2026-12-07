@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-htmldiff",
+    "name": "laravel-rust-htmldiff",
+    "description": "Rust port of ssddanbrown/htmldiff: visual HTML diff generator for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/neotales/rs-vaelx-laravel-resilience",
+    "name": "vaelx-laravel-resilience",
+    "description": "Retry, backoff, circuit breakers, bulkheads, resilient HTTP and GCRA throttling for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "circuit-breakers",
+        "rate-limiting"
+    ]
+}

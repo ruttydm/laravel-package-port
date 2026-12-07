@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/owlfold/laravel-rust-carbon",
+    "name": "owlfold-laravel-carbon",
+    "description": "Carbon's diffForHumans() in 798 of Carbon's locales for Laravel for Rust, matching PHP's output word for word.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "translations"
+    ]
+}

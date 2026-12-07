@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices",
+    "name": "laravel-rust-ccpa-notices",
+    "description": "CCPA/CPRA notices for Laravel for Rust: privacy policy, notice at collection and opt-out links from declared personal information, English and Spanish.",
+    "status": "ported",
+    "capabilities": [
+        "security-audits"
+    ]
+}

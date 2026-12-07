@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-session-management",
+    "name": "github.com/jeffersongoncalves/laravel-go-session-management",
+    "description": "Manage Laravel for Go database sessions: a user's active sessions with device and IP, revoke one or every other device, and a daily prune of expired sessions.",
+    "status": "ported",
+    "capabilities": [
+        "authentication"
+    ]
+}
