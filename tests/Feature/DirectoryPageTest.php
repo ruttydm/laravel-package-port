@@ -62,7 +62,7 @@ test('old port status links with filters redirect to /ports', function () {
     $this->get('/directory?q=pdf')->assertRedirect(route('directory.index', ['q' => 'pdf']));
 });
 
-test('most popular ranks rust by stars plus recent downloads and leaves out general-purpose libraries', function () {
+test('most popular ranks by stars and leaves out general-purpose libraries', function () {
     $this->get(route('directory.index', ['language' => 'rust']))
         ->assertOk()
         ->assertSeeInOrder(['data-popular="rust"', 'popular-community', 'popular-rs'], false)

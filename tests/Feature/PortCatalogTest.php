@@ -273,10 +273,8 @@ test('ports:lookup finds listed libraries by tree url and fails for new monorepo
         ->assertFailed();
 });
 
-test('popularity adds one per 100 recent downloads to stars, and ignores all-time downloads', function () {
-    $library = fn (array $stats): Library => new Library(ref: 'rust:github.com/a/b', language: 'rust', url: 'https://github.com/a/b', name: 'b', stats: $stats);
+test('popularity is github stars, not crates.io downloads, which count every crate that depends on it', function () {
+    $library = new Library(ref: 'rust:github.com/a/b', language: 'rust', url: 'https://github.com/a/b', name: 'b', stats: ['stars' => 5, 'downloads' => ['recent' => 900000, 'total' => 900000]]);
 
-    expect($library(['stars' => 5, 'downloads' => ['recent' => 1050, 'total' => 900000]])->popularity())->toBe(15)
-        ->and($library(['stars' => 12])->popularity())->toBe(12)
-        ->and($library([])->popularity())->toBe(0);
+    expect($library->popularity())->toBe(5);
 });
