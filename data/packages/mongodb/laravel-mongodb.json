@@ -17,7 +17,9 @@
                 {
                     "name": "go.mongodb.org/mongo-driver",
                     "url": "https://github.com/mongodb/mongo-go-driver",
-                    "official": true
+                    "official": true,
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/abdulsalamalkhatib96/laravel-go-mongodb",

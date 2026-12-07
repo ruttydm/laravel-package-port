@@ -16,7 +16,9 @@
             "alternatives": [
                 {
                     "name": "github.com/ory/fosite",
-                    "url": "https://github.com/ory/fosite"
+                    "url": "https://github.com/ory/fosite",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-sso-server",
@@ -35,7 +37,8 @@
                 },
                 {
                     "name": "laravel-passport",
-                    "url": "https://github.com/aproxtimedev/laravel-passport-rust"
+                    "url": "https://github.com/aproxtimedev/laravel-passport-rust",
+                    "relation": "port"
                 },
                 {
                     "name": "laravel-rust-sso-server",

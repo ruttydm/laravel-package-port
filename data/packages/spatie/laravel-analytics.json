@@ -17,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "google.golang.org/api/analyticsdata/v1beta",
-                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta"
+                    "url": "https://github.com/googleapis/google-api-go-client/tree/main/analyticsdata/v1beta",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-ga4",

@@ -4,6 +4,9 @@
     "description": "What a Laravel application needs to run on Brewless: the release, schedule and queue routes its own containers answer on, and trust in the edge in front of it.",
     "repository": "https://github.com/brewless/laravel",
     "first_party": false,
+    "capabilities": [
+        "deployment"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

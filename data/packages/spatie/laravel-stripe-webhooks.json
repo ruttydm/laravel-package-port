@@ -18,7 +18,9 @@
             "alternatives": [
                 {
                     "name": "github.com/stripe/stripe-go",
-                    "url": "https://github.com/stripe/stripe-go"
+                    "url": "https://github.com/stripe/stripe-go",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/kitze/laravel-go-stripe",

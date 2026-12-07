@@ -15,7 +15,9 @@
             "alternatives": [
                 {
                     "name": "github.com/PaddleHQ/paddle-go-sdk",
-                    "url": "https://github.com/PaddleHQ/paddle-go-sdk"
+                    "url": "https://github.com/PaddleHQ/paddle-go-sdk",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "github.com/kitze/laravel-go-paddle",

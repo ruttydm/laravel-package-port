@@ -14,7 +14,9 @@
             "alternatives": [
                 {
                     "name": "github.com/k-capehart/go-salesforce/v3",
-                    "url": "https://github.com/k-capehart/go-salesforce"
+                    "url": "https://github.com/k-capehart/go-salesforce",
+                    "relation": "similar",
+                    "general_purpose": true
                 }
             ]
         },
@@ -24,11 +26,15 @@
             "alternatives": [
                 {
                     "name": "salesforce_core",
-                    "url": "https://github.com/connve/salesforce-rs"
+                    "url": "https://github.com/connve/salesforce-rs",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "salesforce-client",
-                    "url": "https://github.com/Alkaness/salesforce-client"
+                    "url": "https://github.com/Alkaness/salesforce-client",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-rust-salesforce",

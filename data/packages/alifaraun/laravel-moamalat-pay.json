@@ -4,6 +4,9 @@
     "description": "Easy - Moamalat Lightbox integration for Laravel.",
     "repository": "https://github.com/alifaraun/laravel-moamalat-pay",
     "first_party": false,
+    "capabilities": [
+        "payments"
+    ],
     "ports": {
         "rust": {
             "status": "ported",

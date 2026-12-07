@@ -17,7 +17,9 @@
             "alternatives": [
                 {
                     "name": "github.com/yuin/goldmark/v2",
-                    "url": "https://github.com/yuin/goldmark"
+                    "url": "https://github.com/yuin/goldmark",
+                    "relation": "similar",
+                    "general_purpose": true
                 },
                 {
                     "name": "laravel-go-markdown",
