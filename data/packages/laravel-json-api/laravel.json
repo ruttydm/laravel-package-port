@@ -12,6 +12,10 @@
                 {
                     "name": "laravel-json-api-rs",
                     "url": "https://github.com/jfatr/laravel-json-api-rs"
+                },
+                {
+                    "name": "laravel-jsonapi",
+                    "url": "https://github.com/ryangjchandler/laravel-jsonapi-rust"
                 }
             ]
         }

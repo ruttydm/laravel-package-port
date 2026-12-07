@@ -28,7 +28,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-openapi",
-            "url": "https://github.com/rivervo/laravel-openapi"
+            "url": "https://github.com/rivervo/laravel-openapi",
+            "alternatives": [
+                {
+                    "name": "laravel-jsonapi",
+                    "url": "https://github.com/ryangjchandler/laravel-jsonapi-rust"
+                }
+            ]
         }
     }
 }
