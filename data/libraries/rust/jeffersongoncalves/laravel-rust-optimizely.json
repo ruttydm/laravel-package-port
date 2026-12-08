@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-optimizely",
+    "name": "laravel-rust-optimizely",
+    "description": "Optimizely REST API v2 client for Laravel for Rust: projects, experiments and results, campaigns, audiences, events and pages.",
+    "status": "ported",
+    "capabilities": [
+        "feature-flags",
+        "api-clients"
+    ]
+}

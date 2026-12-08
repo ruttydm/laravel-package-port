@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-intercom",
+    "name": "laravel-rust-intercom",
+    "description": "Intercom REST API client for Laravel for Rust: contacts, conversations, messages, companies, tags, articles, admins and events.",
+    "status": "ported",
+    "capabilities": [
+        "support-tickets",
+        "api-clients"
+    ]
+}

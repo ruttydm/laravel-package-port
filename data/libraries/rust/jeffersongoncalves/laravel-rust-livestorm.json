@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-livestorm",
+    "name": "laravel-rust-livestorm",
+    "description": "Livestorm API v1 client for Laravel for Rust: events, sessions, registrations, people, chat, questions, recordings and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "audio-and-video",
+        "api-clients"
+    ]
+}

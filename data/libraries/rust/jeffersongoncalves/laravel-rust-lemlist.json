@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-lemlist",
+    "name": "laravel-rust-lemlist",
+    "description": "lemlist API client for Laravel for Rust: team, campaigns and stats, leads, unsubscribes, activities and webhooks.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "api-clients"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-klaviyo",
+    "name": "laravel-rust-klaviyo",
+    "description": "Klaviyo API client for Laravel for Rust: profiles, lists and list membership, events, campaigns, flows, metrics, segments and templates.",
+    "status": "ported",
+    "capabilities": [
+        "newsletters",
+        "api-clients"
+    ]
+}

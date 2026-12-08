@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/larapack/laravel-go-smtp",
+    "name": "github.com/larapack/laravel-go-smtp",
+    "description": "SMTP mail transport for Laravel for Go with STARTTLS, implicit TLS and plaintext modes.",
+    "status": "ported",
+    "capabilities": [
+        "email"
+    ]
+}
