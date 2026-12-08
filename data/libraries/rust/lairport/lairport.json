@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/lairport/lairport",
+    "name": "lairport",
+    "description": "Ships Laravel for Rust and Inertia apps as native iOS, Android and desktop apps through a Tauri shell and one CLI.",
+    "status": "ported",
+    "capabilities": [
+        "deployment",
+        "javascript-integration"
+    ]
+}
