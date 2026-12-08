@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-leptos",
+    "name": "laravel-rust-leptos",
+    "description": "Leptos SSR, islands, server functions and routing for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "reactive-components",
+        "single-page-apps"
+    ]
+}

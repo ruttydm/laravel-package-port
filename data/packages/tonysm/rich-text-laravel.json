@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "tonysm/rich-text-laravel",
+    "description": "Integrates Trix content with Laravel",
+    "repository": "https://github.com/tonysm/rich-text-laravel",
+    "first_party": false,
+    "capabilities": [
+        "ui-components",
+        "xss-protection"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "rich-text-laravel",
+            "url": "https://github.com/tonysm/rich-text-laravel-rust",
+            "official": true,
+            "notes": "Official Rust port with Lexxy and Trix editors: rich text fields on models, attachments, sanitized HTML, plain text and Markdown rendering, and encryption.",
+            "wire_compatible": "Reads documents stored by the PHP package in the rich_texts table"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/depot-laravel-rust",
+    "name": "depot-laravel",
+    "description": "Encrypted flat-file record store for Laravel for Rust, with one encrypted file per record and no database driver.",
+    "status": "ported",
+    "capabilities": [
+        "file-storage"
+    ]
+}
