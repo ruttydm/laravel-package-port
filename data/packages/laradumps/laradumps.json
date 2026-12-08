@@ -1,0 +1,21 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laradumps/laradumps",
+    "description": "LaraDumps is a friendly app designed to boost your Laravel PHP coding and debugging experience.",
+    "repository": "https://github.com/laradumps/laradumps",
+    "first_party": false,
+    "capabilities": [
+        "debugging"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/laradumps/laradumps-go",
+            "url": "https://github.com/laradumps/laradumps-go",
+            "official": true,
+            "relation": "similar",
+            "general_purpose": true,
+            "notes": "LaraDumps' official Go client: sends values, JSON, structs, tables and labels to the desktop app, and is safe to call from Laravel for Go handlers. Not covered: automatic query, mail, job, cache and log watchers, and other framework integration."
+        }
+    }
+}

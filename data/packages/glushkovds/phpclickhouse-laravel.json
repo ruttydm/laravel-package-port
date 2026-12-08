@@ -1,0 +1,18 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "glushkovds/phpclickhouse-laravel",
+    "description": "Adapter of the most popular library https://github.com/smi2/phpClickHouse to Laravel",
+    "repository": "https://github.com/glushkovds/phpclickhouse-laravel",
+    "first_party": false,
+    "capabilities": [
+        "database-drivers"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-clickhouse",
+            "url": "https://github.com/riseno/laravel-clickhouse",
+            "notes": "Named ClickHouse connections, typed queries and a query builder, models, inserts, and migrations with a schema builder that can run `ON CLUSTER`. Built on the official `clickhouse` crate rather than a Laravel Rust database driver."
+        }
+    }
+}

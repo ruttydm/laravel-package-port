@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "beyondcode/laravel-mailbox",
+    "description": "Handle incoming emails in your Laravel application.",
+    "repository": "https://github.com/beyondcode/laravel-mailbox",
+    "first_party": false,
+    "capabilities": [
+        "email",
+        "webhooks"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-mailbox",
+            "url": "https://github.com/riseno/laravel-mailbox",
+            "notes": "Verified Mailgun, Postmark, SES, SendGrid and Resend webhooks routed by from, to, cc and subject, with queued handlers, an optional `mailbox_inbound_emails` table and `mailbox:clean`."
+        }
+    }
+}
