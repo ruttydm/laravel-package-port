@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sadorect/laravel-paystack",
+    "name": "laravel-paystack",
+    "description": "Paystack payments, subscriptions, transfers and signed webhooks for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/cashier",
+            "notes": "Cashier-style subscriptions on the billable model, for Paystack instead of Stripe."
+        }
+    ]
+}
