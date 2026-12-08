@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/kitze/laravel-go-glink",
+    "name": "github.com/kitze/laravel-go-glink",
+    "description": "Glink changelog, roadmap and feedback integration for Laravel for Go: API client, notification bell state, Sign in with Glink account linking and upload quotas.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "support-tickets"
+    ]
+}

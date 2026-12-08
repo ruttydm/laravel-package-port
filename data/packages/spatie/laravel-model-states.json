@@ -11,7 +11,14 @@
         "go": {
             "status": "ported",
             "name": "laravel-model-states-go",
-            "url": "https://github.com/orhan17/laravel-model-states-go"
+            "url": "https://github.com/orhan17/laravel-model-states-go",
+            "alternatives": [
+                {
+                    "name": "github.com/abdulsalamalkhatib96/laravel-go-model-states",
+                    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-model-states",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

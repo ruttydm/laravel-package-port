@@ -13,6 +13,12 @@
             "name": "laravel-rust-gravatar",
             "url": "https://github.com/bowerbird-si/laravel-rust-gravatar",
             "notes": "Gravatar URLs, configuration groups, existence checks and a MiniJinja template helper, tested against fixtures from the PHP package. Released as 0.1.0 on crates.io."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-gravatar",
+            "url": "https://github.com/bowerbird-si/laravel-go-gravatar",
+            "notes": "Gravatar URLs, existence checks, configuration groups and a gravatar view function for Laravel for Go, tested against fixtures from the PHP package. Alpha release 0.1.0."
         }
     }
 }
