@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/assurrussa/laravel-go-uploads",
+    "name": "github.com/assurrussa/laravel-go-uploads",
+    "description": "Resumable TUS file uploads for Laravel for Go, powered by GoUploads.",
+    "status": "ported",
+    "capabilities": [
+        "file-uploads"
+    ]
+}
