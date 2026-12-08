@@ -20,7 +20,14 @@
             "name": "github.com/spatie/laravel-missing-page-redirector-go",
             "url": "https://github.com/spatie/laravel-missing-page-redirector-go",
             "official": true,
-            "notes": "Official Spatie Go port."
+            "notes": "Official Spatie Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/redirects",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/redirects",
+                    "relation": "port"
+                }
+            ]
         }
     }
 }

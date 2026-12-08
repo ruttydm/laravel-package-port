@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-azure",
+    "name": "laravel-azure",
+    "description": "Azure SDK for Rust clients in Laravel for Rust, configured from the application's environment.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "file-storage"
+    ]
+}

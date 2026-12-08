@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/turkiye",
+    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/turkiye",
+    "description": "Turkish provinces and districts as a Laravel for Go service, with validation rules.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation",
+        "phone-numbers-and-addresses"
+    ]
+}

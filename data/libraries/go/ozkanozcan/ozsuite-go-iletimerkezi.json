@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/iletimerkezi",
+    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/iletimerkezi",
+    "description": "İleti Merkezi SMS notification channel for Laravel for Go, over a framework-independent client.",
+    "status": "ported",
+    "capabilities": [
+        "sms"
+    ]
+}

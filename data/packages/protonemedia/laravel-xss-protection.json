@@ -14,6 +14,12 @@
             "url": "https://github.com/protonemedia/laravel-rust-xss-protection",
             "official": true,
             "notes": "Official Rust crate (beta): XSS-cleaning input middleware."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/xssprotection",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/xssprotection",
+            "notes": "Community port in OzSuite for Go: input-cleaning middleware with the PHP package's null, terminate and event modes. Cleans with bluemonday instead of voku/anti-xss."
         }
     }
 }

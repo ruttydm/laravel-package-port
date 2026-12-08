@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/whatsapp",
+    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/whatsapp",
+    "description": "WhatsApp Business Cloud API notification channel and webhooks for Laravel for Go, over a framework-independent client.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "webhooks"
+    ]
+}
