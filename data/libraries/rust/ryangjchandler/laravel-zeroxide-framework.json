@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ryangjchandler/laravel-zeroxide-framework",
+    "name": "zeroxide",
+    "description": "Console application defaults for Laravel for Rust, the framework behind the Zeroxide template, like Laravel Zero.",
+    "status": "ported",
+    "capabilities": [
+        "console-commands"
+    ]
+}

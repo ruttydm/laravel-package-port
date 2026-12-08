@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-gcp",
+    "name": "laravel-gcp",
+    "description": "Google Cloud client libraries for Rust in Laravel for Rust, configured from the application's environment.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}
