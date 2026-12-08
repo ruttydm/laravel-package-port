@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-knowledge-base",
+    "name": "laravel-rust-knowledge-base",
+    "description": "Multilingual knowledge base for Laravel for Rust: category tree, versioned articles, collections, audiences, help center and assets.",
+    "status": "ported",
+    "capabilities": [
+        "support-tickets"
+    ]
+}

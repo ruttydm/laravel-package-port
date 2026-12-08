@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-github-stats",
+    "name": "laravel-rust-github-stats",
+    "description": "Self-hosted GitHub stat cards for Laravel for Rust: stats, top languages, streak, trophies and metrics as themed, cached SVG.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-mail-editor",
+    "name": "laravel-rust-mail-editor",
+    "description": "Block-based email templates for Laravel for Rust: bulletproof HTML blocks, variables, review workflow, versions and A/B variants.",
+    "status": "ported",
+    "capabilities": [
+        "email",
+        "templating"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-whatsapp-widget",
+    "name": "laravel-rust-whatsapp-widget",
+    "description": "Floating WhatsApp contact widget for Laravel for Rust: agents table, views and assets, 18 locales, open-hours hook and agents API.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components"
+    ]
+}
