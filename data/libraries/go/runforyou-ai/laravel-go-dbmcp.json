@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-dbmcp",
+    "name": "github.com/runforyou-ai/laravel-go-dbmcp",
+    "description": "Read-only MCP server for Laravel for Go that gives AI agents schema introspection and read-only SQL queries over PostgreSQL, MySQL, MariaDB and SQLite.",
+    "status": "ported",
+    "capabilities": [
+        "mcp-servers",
+        "ai-coding-assistants"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/boost"
+        }
+    ]
+}
