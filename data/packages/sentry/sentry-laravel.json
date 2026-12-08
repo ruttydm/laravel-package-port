@@ -25,7 +25,15 @@
             "official": true,
             "relation": "similar",
             "general_purpose": true,
-            "notes": "Sentry's official Rust SDK. Laravel for Rust's logging docs show how to add its `tracing` layer so every server failure reaches Sentry."
+            "notes": "Sentry's official Rust SDK. Laravel for Rust's logging docs show how to add its `tracing` layer so every server failure reaches Sentry.",
+            "alternatives": [
+                {
+                    "name": "laravel-sentry",
+                    "url": "https://github.com/riseno/laravel-sentry",
+                    "relation": "port",
+                    "notes": "Community counterpart of sentry/sentry-laravel: one service provider that wires the sentry crate in and adds the request, signed-in user, failed jobs, breadcrumbs, Crons check-ins and a `sentry:test` command."
+                }
+            ]
         }
     }
 }

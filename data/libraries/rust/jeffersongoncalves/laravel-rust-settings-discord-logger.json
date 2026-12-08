@@ -1,0 +1,27 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger",
+    "name": "jeffersongoncalves-laravel-rust-settings-discord-logger",
+    "description": "Manage laravel-rust-discord-logger's webhooks, level, mentions, deduplication and rate limits from the database instead of the environment.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "app-settings"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-discord-logger"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-settings"
+        },
+        {
+            "type": "wire-compatible-with",
+            "target": "jeffersongoncalves/laravel-discord-logger",
+            "notes": "Same settings rows as the PHP package jeffersongoncalves/laravel-settings-discord-logger (group discord-logger, encrypted webhooks)"
+        }
+    ]
+}
