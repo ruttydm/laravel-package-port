@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/enigmabyte-hq/email-code-for-laravel",
+    "name": "email-code-for-laravel",
+    "description": "Passwordless sign-in by emailed one-time code or magic link for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "one-time-passwords",
+        "authentication"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-one-time-passwords"
+        }
+    ]
+}
