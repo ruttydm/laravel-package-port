@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/josias-mk/laravel-archipelago",
+    "name": "laravel-archipelago",
+    "description": "Microservices for Laravel for Rust: signed calls between services, outbox events over Redis Streams, and read-only copies of another service's rows.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "application-architecture"
+    ]
+}
