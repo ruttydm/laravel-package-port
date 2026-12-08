@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-pdf-merger",
+    "name": "laravel-pdf-merger",
+    "description": "Merges PDF files from storage disks, uploads and bytes in Laravel for Rust, like webklex/laravel-pdfmerger for PHP.",
+    "status": "ported",
+    "capabilities": [
+        "pdf-generation"
+    ]
+}

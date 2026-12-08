@@ -13,8 +13,10 @@
             "notes": "Go apps use AWS's official SDK (`aws-sdk-go-v2`) directly, and Laravel for Go has built-in SES mail, SQS queues and S3 disks."
         },
         "rust": {
-            "status": "not-applicable",
-            "notes": "Rust apps use AWS's official SDK (`aws-sdk-rust`) directly, and Laravel for Rust has built-in SES mail and S3 disks."
+            "status": "ported",
+            "name": "laravel-aws",
+            "url": "https://github.com/riseno/laravel-aws",
+            "notes": "Service provider that builds any AWS SDK for Rust client from the app's environment, with an `aws:whoami` command."
         }
     }
 }
