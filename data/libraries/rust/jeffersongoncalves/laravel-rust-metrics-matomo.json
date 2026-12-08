@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo",
+    "name": "jeffersongoncalves-laravel-rust-metrics-matomo",
+    "description": "Matomo Reporting API client for Laravel for Rust, credentials stored in the database.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-settings"
+        }
+    ]
+}

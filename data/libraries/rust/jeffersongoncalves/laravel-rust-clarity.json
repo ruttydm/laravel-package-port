@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-clarity",
+    "name": "jeffersongoncalves-laravel-rust-clarity",
+    "description": "Microsoft Clarity tracking script for Laravel for Rust, configured from the database.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-settings"
+        }
+    ]
+}

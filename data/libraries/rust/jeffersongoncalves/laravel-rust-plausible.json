@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-plausible",
+    "name": "jeffersongoncalves-laravel-rust-plausible",
+    "description": "Plausible Analytics script for Laravel for Rust, configured from the database.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/jeffersongoncalves/laravel-rust-settings"
+        }
+    ]
+}

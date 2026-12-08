@@ -21,8 +21,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. The css-inline crate inlines CSS into HTML; call it on outgoing mail yourself.",
+            "status": "ported",
+            "name": "laravel-mail-css-inliner",
+            "url": "https://github.com/riseno/laravel-mail-css-inliner",
+            "notes": "Inlines the CSS of every HTML email through a service provider, with extra stylesheets from MAIL_CSS_INLINER_FILES.",
             "alternatives": [
                 {
                     "name": "css-inline",
