@@ -1,0 +1,22 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-notification-channels/aws-sns",
+    "description": "Amazon Simple Notification Service (AWS SNS) notification channel for Laravel.",
+    "repository": "https://github.com/laravel-notification-channels/aws-sns",
+    "first_party": false,
+    "capabilities": [
+        "sms",
+        "push-notifications"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sns-channel",
+            "url": "https://github.com/riseno/laravel-sns-channel",
+            "notes": "An `sns` notification channel for text messages, topics and mobile push, with the SNS client from riseno's laravel-aws."
+        },
+        "go": {
+            "status": "needs-port"
+        }
+    }
+}

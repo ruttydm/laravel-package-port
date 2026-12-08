@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/ace-of-aces/laravel-inertia-native-ssr",
+    "name": "laravel-inertia-native-ssr",
+    "description": "Inertia server-side rendering inside a Laravel for Rust app through embedded V8, without a separate Node process.",
+    "status": "ported",
+    "capabilities": [
+        "single-page-apps",
+        "javascript-integration"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "inertiajs/inertia-laravel",
+            "notes": "Covers only Inertia's server-side rendering: it runs the SSR bundle in V8 in-process instead of the Node SSR server inertia-laravel uses."
+        }
+    ]
+}
