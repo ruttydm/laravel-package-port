@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/enigmabyte-hq/revenuecat-for-laravel",
+    "name": "revenuecat-for-laravel",
+    "description": "RevenueCat webhooks and per-user entitlement checks for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "subscription-billing",
+        "webhooks"
+    ]
+}
