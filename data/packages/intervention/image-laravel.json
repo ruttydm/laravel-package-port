@@ -24,6 +24,11 @@
                     "url": "https://github.com/h2non/bimg",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/solutionforest/laravel-image-go",
+                    "url": "https://github.com/solutionforest/laravel-image-go",
+                    "relation": "similar"
                 }
             ]
         },
@@ -40,6 +45,11 @@
                     "name": "laravel-rust-image",
                     "url": "https://github.com/bowerbird-si/laravel-rust-image",
                     "relation": "port"
+                },
+                {
+                    "name": "solutionforest-laravel-image",
+                    "url": "https://github.com/solutionforest/laravel-image-rust",
+                    "relation": "similar"
                 }
             ]
         }

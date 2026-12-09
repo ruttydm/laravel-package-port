@@ -1,0 +1,20 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "larabug/larabug",
+    "description": "Laravel 11.x/12.x/13.x bug notifier",
+    "repository": "https://github.com/LaraBug/LaraBug",
+    "first_party": false,
+    "capabilities": [
+        "error-tracking",
+        "application-monitoring"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "larabug",
+            "url": "https://github.com/LaraBug/larabug-rust",
+            "official": true,
+            "notes": "LaraBug's official Rust SDK. Its Laravel Rust service provider reports errors and panics, request, job and command telemetry, and Cargo.lock dependencies, and adds a larabug:test command."
+        }
+    }
+}
