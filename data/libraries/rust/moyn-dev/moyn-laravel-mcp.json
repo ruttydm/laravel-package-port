@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/moyn-dev/moyn-laravel/tree/main/crates/moyn-laravel-mcp",
+    "name": "moyn-laravel-mcp",
+    "description": "A stateless MCP endpoint for Laravel for Rust whose tools are the application's own routes.",
+    "status": "in-progress",
+    "capabilities": [
+        "mcp-servers"
+    ]
+}

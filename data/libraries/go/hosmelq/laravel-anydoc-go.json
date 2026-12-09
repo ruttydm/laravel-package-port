@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/hosmelq/laravel-anydoc-go",
+    "name": "github.com/hosmelq/laravel-anydoc-go",
+    "description": "Convert PDFs, Office files, and more to Markdown from Laravel for Go.",
+    "status": "ported",
+    "capabilities": [
+        "pdf-generation",
+        "templating"
+    ]
+}

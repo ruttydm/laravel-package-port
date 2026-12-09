@@ -1,0 +1,27 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "jeffersongoncalves/laravel-mail",
+    "description": "Complete email management for Laravel: logging, database templates with translation, delivery tracking via webhooks (SES, SendGrid, Postmark, Mailgun, Resend), preview, resend, and analytics.",
+    "repository": "https://github.com/jeffersongoncalves/laravel-mail",
+    "first_party": false,
+    "capabilities": [
+        "email",
+        "webhooks"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "jeffersongoncalves-laravel-rust-mail",
+            "url": "https://github.com/jeffersongoncalves/laravel-rust-mail",
+            "official": true,
+            "notes": "Official Rust port."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/jeffersongoncalves/laravel-go-mail",
+            "url": "https://github.com/jeffersongoncalves/laravel-go-mail",
+            "official": true,
+            "notes": "Official Go port."
+        }
+    }
+}

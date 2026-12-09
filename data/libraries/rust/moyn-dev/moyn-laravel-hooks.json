@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/moyn-dev/moyn-laravel/tree/main/crates/moyn-laravel-hooks",
+    "name": "moyn-laravel-hooks",
+    "description": "Signed incoming webhooks for Laravel for Rust: one POST endpoint per source with HMAC-SHA256 signature checks.",
+    "status": "in-progress",
+    "capabilities": [
+        "webhooks"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/axvilab/laravel-idempotency-rs",
+    "name": "laravel-idempotency",
+    "description": "Idempotency-Key middleware for Laravel for Rust that replays the first response to a repeated POST instead of running it twice.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis"
+    ]
+}

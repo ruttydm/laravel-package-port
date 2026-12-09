@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/moyn-dev/moyn-laravel/tree/main/crates/moyn-laravel-mail-scaleway",
+    "name": "moyn-laravel-mail-scaleway",
+    "description": "A Laravel for Rust mail transport for Scaleway Transactional Email.",
+    "status": "in-progress",
+    "capabilities": [
+        "email"
+    ]
+}
