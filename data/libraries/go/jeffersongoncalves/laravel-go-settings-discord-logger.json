@@ -1,0 +1,27 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-settings-discord-logger",
+    "name": "github.com/jeffersongoncalves/laravel-go-settings-discord-logger",
+    "description": "Manage laravel-go-discord-logger from the database: webhooks, level, mentions, dedup and rate limits shared with the PHP app.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "app-settings"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-discord-logger"
+        },
+        {
+            "type": "depends-on",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-settings"
+        },
+        {
+            "type": "wire-compatible-with",
+            "target": "jeffersongoncalves/laravel-discord-logger",
+            "notes": "Same settings rows as the PHP package jeffersongoncalves/laravel-settings-discord-logger (group discord-logger, encrypted webhooks)"
+        }
+    ]
+}

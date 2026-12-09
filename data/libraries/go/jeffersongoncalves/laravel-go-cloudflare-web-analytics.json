@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics",
+    "name": "github.com/jeffersongoncalves/laravel-go-cloudflare-web-analytics",
+    "description": "Cloudflare Web Analytics beacon for Laravel for Go, configured from the database.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-settings"
+        }
+    ]
+}

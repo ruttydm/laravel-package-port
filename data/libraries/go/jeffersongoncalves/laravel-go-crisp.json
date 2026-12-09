@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-crisp",
+    "name": "github.com/jeffersongoncalves/laravel-go-crisp",
+    "description": "Crisp live chat for Laravel for Go, configured from the database.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-settings"
+        }
+    ]
+}

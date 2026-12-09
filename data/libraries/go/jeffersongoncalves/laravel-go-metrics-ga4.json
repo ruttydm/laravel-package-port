@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-metrics-ga4",
+    "name": "github.com/jeffersongoncalves/laravel-go-metrics-ga4",
+    "description": "Google Analytics 4 Data API client for Laravel for Go, service account stored in the database.",
+    "status": "ported",
+    "capabilities": [
+        "web-analytics",
+        "api-clients"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "go:github.com/jeffersongoncalves/laravel-go-settings"
+        }
+    ]
+}
