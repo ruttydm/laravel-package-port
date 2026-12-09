@@ -8,6 +8,12 @@
         "bot-protection"
     ],
     "ports": {
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-turnstile",
+            "url": "https://github.com/bowerbird-si/laravel-go-turnstile",
+            "notes": "v0.1.1, alpha: Turnstile verification, the validation rule, testing fakes and view helpers for Laravel for Go. Follows laravel-cloudflare-turnstile v3.0.4; 19 abilities are covered and 21 differ on purpose, each listed in the repository's parity.toml, tested against the Rust port's PHP-generated fixtures. Docs: https://oss.bowerbird.si/go-turnstile/"
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-rust-turnstile",

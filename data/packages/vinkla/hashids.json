@@ -12,7 +12,7 @@
             "status": "in-progress",
             "name": "github.com/bowerbird-si/laravel-go-hashids",
             "url": "https://github.com/bowerbird-si/laravel-go-hashids",
-            "notes": "Direct port with named connections, tested against PHP-generated fixtures; not released yet. The OzSuite hashids module is an equivalent package, not a direct port.",
+            "notes": "Direct port with named connections, released as v0.1.0 (alpha) and tested against PHP-generated fixtures: 42 abilities are covered and 41 differ on purpose, each listed in the repository's parity.toml. The OzSuite hashids module is an equivalent package, not a direct port. Docs: https://oss.bowerbird.si/go-hashids/",
             "alternatives": [
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/hashids",
