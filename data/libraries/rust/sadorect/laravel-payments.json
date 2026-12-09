@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sadorect/laravel-payments",
+    "name": "laravel-payments",
+    "description": "One payments API for Laravel for Rust over Paystack and Flutterwave: checkout, verification, refunds and gateway-neutral webhook events.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sadorect/laravel-paystack"
+        },
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/sadorect/laravel-flutterwave"
+        }
+    ]
+}

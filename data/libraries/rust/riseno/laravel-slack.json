@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-slack",
+    "name": "laravel-slack",
+    "description": "Interactive Slack apps for Laravel for Rust: slash commands, events, modals, shortcuts, App Home, OAuth installs and Socket Mode.",
+    "status": "ported",
+    "capabilities": [
+        "chat-notifications",
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-slack-slash-command",
+            "notes": "Handles Slack slash commands, plus events, modals, shortcuts and App Home in the style of Bolt."
+        }
+    ]
+}
