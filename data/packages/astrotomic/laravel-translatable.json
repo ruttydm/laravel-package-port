@@ -13,8 +13,10 @@
             "notes": "Laravel for Go has no translator built in, and nothing stores model translations in separate tables yet."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. spatie-laravel-translatable translates model attributes stored in JSON columns, but not with Astrotomic's separate translation tables and models.",
+            "status": "ported",
+            "name": "laravel-translatable-tables",
+            "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/translatable-tables",
+            "notes": "Translations in a table per model, one row per locale, with fallback, saving several locales at once, and filtering and ordering by a translated column. Translated attributes are read from the translation, not the model, and there is no locale-country or per-attribute fallback yet.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-translatable",

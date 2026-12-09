@@ -32,6 +32,12 @@
                     "url": "https://github.com/riseno/laravel-sentry",
                     "relation": "port",
                     "notes": "Community counterpart of sentry/sentry-laravel: one service provider that wires the sentry crate in and adds the request, signed-in user, failed jobs, breadcrumbs, Crons check-ins and a `sentry:test` command."
+                },
+                {
+                    "name": "laravel-sentry",
+                    "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/sentry",
+                    "relation": "port",
+                    "notes": "Service provider over the sentry crate that adds the request, user, context values and failed job to events, optional performance tracing, and a `sentry:test` command."
                 }
             ]
         }

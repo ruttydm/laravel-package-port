@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/alfasixbh/alfakit-go",
+    "name": "github.com/alfasixbh/alfakit-go",
+    "description": "AlfaKit admin panels for Laravel for Go, sending the same schema JSON as the PHP package to AlfaKit's React, Vue and Svelte renderers.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

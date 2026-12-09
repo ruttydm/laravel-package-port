@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/alfasixbh/alfakit-rust",
+    "name": "alfakit",
+    "description": "AlfaKit admin panels for Laravel for Rust, sending the same schema JSON as the PHP package to AlfaKit's React, Vue and Svelte renderers.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

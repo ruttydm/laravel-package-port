@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "renatomarinho/laravel-page-speed",
+    "description": "Laravel Page Speed",
+    "repository": "https://github.com/vinkius-labs/laravel-page-speed",
+    "first_party": false,
+    "capabilities": [
+        "deployment",
+        "templating"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-page-speed",
+            "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/page-speed",
+            "notes": "Middleware that collapses whitespace, removes comments, elides attributes and quotes, trims URLs, prefetches DNS and defers JavaScript. No InlineCss middleware yet, and inline CSS and JavaScript are not minified."
+        }
+    }
+}
