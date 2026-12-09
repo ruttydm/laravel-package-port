@@ -16,7 +16,15 @@
             "official": true,
             "relation": "similar",
             "general_purpose": true,
-            "notes": "Sentry's official Go SDK. Laravel for Go's logging docs show how to add its `slog` handler so errors reach Sentry, and traces can go to Sentry over OTLP."
+            "notes": "Sentry's official Go SDK. Laravel for Go's logging docs show how to add its `slog` handler so errors reach Sentry, and traces can go to Sentry over OTLP.",
+            "alternatives": [
+                {
+                    "name": "github.com/DiVotek/laravel-go-sentry",
+                    "url": "https://github.com/DiVotek/laravel-go-sentry",
+                    "relation": "similar",
+                    "notes": "One `Install` call that wraps Laravel for Go's error reporter and log handler over sentry-go: server errors become issues tagged with the request ID and route, and error logs go to Sentry Logs. No tracing; it points to OTLP for that."
+                }
+            ]
         },
         "rust": {
             "status": "ported",
