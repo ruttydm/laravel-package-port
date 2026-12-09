@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/GeekyAnts/laravel-rust-edge-cache",
+    "name": "laravel-rust-edge-cache",
+    "description": "CDN edge caching for Laravel for Rust: cacheable public pages, cache tags, and tag purging for Cloudflare, Laravel Cloud, Fastly, bunny.net, CloudFront and Varnish.",
+    "status": "ported",
+    "capabilities": [
+        "response-caching"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-responsecache"
+        }
+    ]
+}
