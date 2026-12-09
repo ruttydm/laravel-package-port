@@ -12,7 +12,16 @@
             "status": "ported",
             "name": "github.com/reusserdesign/laravel-go-settings",
             "url": "https://github.com/reusserdesign/laravel-go-settings",
-            "notes": "Typed settings structs in the database or Redis, settings migrations, encrypted and locked properties, casts, caching, events and fakes, compatible with the PHP package's table."
+            "notes": "Typed settings structs in the database or Redis, settings migrations, encrypted and locked properties, casts, caching, events and fakes, compatible with the PHP package's table.",
+            "alternatives": [
+                {
+                    "name": "github.com/jeffersongoncalves/laravel-go-settings",
+                    "url": "https://github.com/jeffersongoncalves/laravel-go-settings",
+                    "relation": "similar",
+                    "wire_compatible": "Same settings table, one row per property with a JSON-encoded payload, and encrypted properties readable with the same APP_KEY",
+                    "notes": "Inspired by spatie/laravel-settings: typed settings structs with defaults in a Defaults() method, locked and encrypted properties, without settings migrations, repositories or casts."
+                }
+            ]
         },
         "rust": {
             "status": "ported",

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Majkie/laravel-i18n-rust",
+    "name": "laravel-i18n",
+    "description": "Localization for Laravel for Rust and its Inertia frontend from one lang/ directory, with Laravel's message syntax, compile-time key checks and locale detection.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ]
+}

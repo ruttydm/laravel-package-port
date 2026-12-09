@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-uptime",
+    "name": "laravel-uptime",
+    "description": "Uptime tracking and a status page for Laravel for Rust: scheduled probes, incidents, maintenance windows, mail and Slack alerts, badges and feeds.",
+    "status": "ported",
+    "capabilities": [
+        "health-checks",
+        "application-monitoring"
+    ]
+}
