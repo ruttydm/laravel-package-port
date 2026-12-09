@@ -1,0 +1,22 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "davidhsianturi/blade-bootstrap-icons",
+    "description": "A package to easily make use of Bootstrap Icons in your Laravel Blade views.",
+    "repository": "https://github.com/davidhsianturi/blade-bootstrap-icons",
+    "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Inertia + React apps use `react-bootstrap-icons`, and `html/template` views can inline Bootstrap Icons' SVGs."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-bootstrap-icons",
+            "url": "https://github.com/bowerbird-si/oxblade-icon-sets",
+            "notes": "Bootstrap Icons for oxblade (a Blade engine for Laravel for Rust) and oxblade-icons, maintained by Bowerbird SI, released as 0.1.0 (alpha). All 2,078 SVGs from blade-bootstrap-icons v2.2.0, byte for byte, with the same `bi-` names. Release: https://crates.io/crates/oxblade-bootstrap-icons/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icon-sets/"
+        }
+    }
+}

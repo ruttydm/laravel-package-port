@@ -1,0 +1,22 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "secondnetwork/blade-tabler-icons",
+    "description": "A package to easily make use of tabler-icons in your Laravel Blade views.",
+    "repository": "https://github.com/secondnetwork/blade-tabler-icons",
+    "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Inertia + React apps use `@tabler/icons-react`, and `html/template` views can inline Tabler Icons' SVGs."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-tabler",
+            "url": "https://github.com/bowerbird-si/oxblade-icon-sets",
+            "notes": "Tabler Icons for oxblade (a Blade engine for Laravel for Rust) and oxblade-icons, maintained by Bowerbird SI, released as 0.1.0 (alpha). All 7,659 icon names from blade-tabler-icons v3.54.0, byte for byte, with the same `tabler-` names. Release: https://crates.io/crates/oxblade-tabler/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icon-sets/"
+        }
+    }
+}

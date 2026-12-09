@@ -1,0 +1,22 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "codeat3/blade-phosphor-icons",
+    "description": "A package to easily make use of \"Phosphor Icons\" in your Laravel Blade views.",
+    "repository": "https://github.com/codeat3/blade-phosphor-icons",
+    "first_party": false,
+    "capabilities": [
+        "ui-components"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Inertia + React apps use `@phosphor-icons/react`, and `html/template` views can inline Phosphor's SVGs."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-phosphor",
+            "url": "https://github.com/bowerbird-si/oxblade-icon-sets",
+            "notes": "Phosphor for oxblade (a Blade engine for Laravel for Rust) and oxblade-icons, maintained by Bowerbird SI, released as 0.1.0 (alpha). All 9,072 SVGs (six weights) from blade-phosphor-icons 2.4.0, byte for byte, with the same `phosphor-` names. Release: https://crates.io/crates/oxblade-phosphor/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-icon-sets/"
+        }
+    }
+}
