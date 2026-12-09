@@ -13,10 +13,10 @@
             "notes": "Laravel for Go has no translator built in, and nothing stores model translations in separate tables yet."
         },
         "rust": {
-            "status": "ported",
+            "status": "in-progress",
             "name": "laravel-translatable-tables",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/translatable-tables",
-            "notes": "Translations in a table per model, one row per locale, with fallback, saving several locales at once, and filtering and ordering by a translated column. Translated attributes are read from the translation, not the model, and there is no locale-country or per-attribute fallback yet.",
+            "notes": "Not published on crates.io yet, so it can't be installed as its README shows. Translations in a table per model, one row per locale, with fallback, saving several locales at once, and filtering and ordering by a translated column. Translated attributes are read from the translation, not the model, and there is no locale-country or per-attribute fallback yet.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-translatable",
