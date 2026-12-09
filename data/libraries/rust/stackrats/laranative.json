@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/stackrats/laranative",
+    "name": "laranative",
+    "description": "Native Android and iOS apps from a Laravel for Rust app that runs on the phone, with routes that answer with native screens.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components"
+    ]
+}
