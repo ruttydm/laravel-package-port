@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-benefit",
+    "name": "github.com/jeffersongoncalves/laravel-go-benefit",
+    "description": "Translatable benefits for Laravel for Go: name and description stored as locale JSON maps, a unique slug and locale fallback.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models"
+    ]
+}

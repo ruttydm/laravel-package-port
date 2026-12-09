@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/jeffersongoncalves/laravel-rust-how-it-works",
+    "name": "jeffersongoncalves-laravel-rust-how-it-works",
+    "description": "\"How it works\" steps for Laravel for Rust: an icon plus a translatable title and description stored as locale JSON maps, active and ordered scopes and locale fallback.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models"
+    ]
+}

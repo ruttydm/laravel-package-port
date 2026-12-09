@@ -1,0 +1,27 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "lacodix/laravel-model-filter",
+    "description": "A Laravel package to filter, search and sort models with ease while fetching from database.",
+    "repository": "https://github.com/lacodix/laravel-model-filter",
+    "first_party": false,
+    "capabilities": [
+        "filtering-and-sorting",
+        "full-text-search"
+    ],
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/lacodix/laravel-model-filter-go",
+            "url": "https://github.com/lacodix/laravel-model-filter-go",
+            "official": true,
+            "notes": "Lacodix's official Go port: allowlisted filters, search, sorting, relation and timeframe filters on native Laravel for Go queries. No Artisan generator, Blade views or automatic service provider."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "lacodix-laravel-model-filter",
+            "url": "https://github.com/lacodix/laravel-model-filter-rust",
+            "official": true,
+            "notes": "Lacodix's official Rust port. Experimental 0.1.0, not yet published to crates.io."
+        }
+    }
+}
