@@ -15,6 +15,11 @@
             "notes": "Port of the package: same push_subscriptions table, VAPID and aes128gcm with the standard library. Early v0.x release.",
             "alternatives": [
                 {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/webpush",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/webpush",
+                    "relation": "port"
+                },
+                {
                     "name": "github.com/SherClockHolmes/webpush-go",
                     "url": "https://github.com/SherClockHolmes/webpush-go",
                     "relation": "similar",
@@ -30,6 +35,11 @@
                 {
                     "name": "laravel-webpush-channel",
                     "url": "https://github.com/sanlilab/laravel-rust-channels/tree/main/crates/laravel-webpush-channel"
+                },
+                {
+                    "name": "laravel-webpush",
+                    "url": "https://github.com/ozkanozcan/laravel-webpush-rust",
+                    "relation": "port"
                 }
             ]
         }
