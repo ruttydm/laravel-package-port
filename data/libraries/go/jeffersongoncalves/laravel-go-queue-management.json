@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-queue-management",
+    "name": "github.com/jeffersongoncalves/laravel-go-queue-management",
+    "description": "Inspect and manage Laravel for Go queues from code: pending jobs on database connections, failed jobs with retry-all, and job batches with their progress.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}

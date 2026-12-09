@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-ahrefs",
+    "name": "github.com/jeffersongoncalves/laravel-go-ahrefs",
+    "description": "Ahrefs API v3 client for Laravel for Go: Site Explorer (domain rating, backlinks, referring domains, organic keywords, top pages) and Keywords Explorer.",
+    "status": "ported",
+    "capabilities": [
+        "seo-meta-tags",
+        "api-clients"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-calendly",
+    "name": "github.com/jeffersongoncalves/laravel-go-calendly",
+    "description": "Calendly API v2 client for Laravel for Go: event types, scheduled events and invitees, cancellations, availability, webhooks and organization members.",
+    "status": "ported",
+    "capabilities": [
+        "dates-and-calendars",
+        "api-clients"
+    ]
+}

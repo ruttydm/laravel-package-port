@@ -23,6 +23,11 @@
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-sso-server",
                     "url": "https://github.com/jeffersongoncalves/laravel-go-sso-server"
+                },
+                {
+                    "name": "github.com/adrum/laravel-go-passport-oidc",
+                    "url": "https://github.com/adrum/laravel-go-passport-oidc",
+                    "relation": "plugin"
                 }
             ]
         },
