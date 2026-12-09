@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "beyondcode/laravel-server-timing",
+    "description": "Add Server-Timing header information from within your Laravel apps.",
+    "repository": "https://github.com/beyondcode/laravel-server-timing",
+    "first_party": false,
+    "capabilities": [
+        "debugging",
+        "application-monitoring"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-server-timing",
+            "url": "https://github.com/riseno/laravel-server-timing",
+            "notes": "Server-Timing middleware with total, database, cache, Redis and HTTP metrics from Laravel's traces, plus start, stop, measure and custom metrics, and an on/off switch with a production allow-list. No bootstrap-time metric yet."
+        }
+    }
+}
