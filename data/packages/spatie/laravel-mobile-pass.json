@@ -9,10 +9,10 @@
     ],
     "ports": {
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-mobile-pass",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/mobile-pass",
-            "notes": "Not published on crates.io yet. Apple Wallet and Google Wallet event tickets: build, deliver, store and push updates. No boarding passes, coupons, store cards or generic passes yet, and its README lists checks with real Apple and Google credentials still to do before release."
+            "notes": "Apple Wallet and Google Wallet event tickets: build, deliver, store and push updates. No boarding passes, coupons, store cards or generic passes yet."
         }
     }
 }

@@ -13,10 +13,10 @@
             "notes": "No request inspector yet. Tracing exports requests, queries and jobs over OpenTelemetry, which you can browse in Jaeger."
         },
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-clockwork",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/clockwork",
-            "notes": "Not published on crates.io yet, so it can't be installed as its README shows. Speaks Clockwork's protocol, so the same browser extension shows each request's timing, database queries and log entries. HTTP requests only: no web UI at /clockwork, console commands, queued jobs, cache, events, views, mail or toolbar yet.",
+            "notes": "Speaks Clockwork's protocol, so the same browser extension shows each request's timing, database queries and log entries. HTTP requests only: no web UI at /clockwork, console commands, queued jobs, cache, events, views, mail or toolbar yet.",
             "alternatives": [
                 {
                     "name": "laravel-rust-studio",

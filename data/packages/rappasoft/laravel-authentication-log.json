@@ -31,10 +31,10 @@
             ]
         },
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-authentication-log",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/authentication-log",
-            "notes": "Not published on crates.io yet, so it can't be installed as its README shows. Logs sign-ins, failed sign-ins and sign-outs with IP and browser, emails users about new devices, shows their history and purges old entries. You call it from your login and logout handlers, since Laravel Rust 0.2 has no auth events. No IP location, custom notification channels or user-cleared history yet.",
+            "notes": "Logs sign-ins, failed sign-ins and sign-outs with IP and browser, emails users about new devices, shows their history and purges old entries. You call it from your login and logout handlers, since Laravel Rust 0.2 has no auth events. No IP location, custom notification channels or user-cleared history yet.",
             "alternatives": [
                 {
                     "name": "spatie-laravel-suspicious-login",

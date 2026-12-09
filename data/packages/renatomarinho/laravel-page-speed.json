@@ -10,10 +10,10 @@
     ],
     "ports": {
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-page-speed",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/page-speed",
-            "notes": "Not published on crates.io yet, so it can't be installed as its README shows. Middleware that collapses whitespace, removes comments, elides attributes and quotes, trims URLs, prefetches DNS and defers JavaScript. No InlineCss middleware yet, and inline CSS and JavaScript are not minified."
+            "notes": "Middleware that collapses whitespace, removes comments, elides attributes and quotes, trims URLs, prefetches DNS and defers JavaScript. No InlineCss middleware yet, and inline CSS and JavaScript are not minified."
         }
     }
 }
