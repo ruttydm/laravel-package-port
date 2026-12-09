@@ -1,0 +1,20 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/kitelab-dev/byl-laravel-rust",
+    "name": "byl-laravel",
+    "description": "Byl (byl.mn) invoices, checkouts, subscriptions, billing portal and signed webhooks for Laravel for Rust, with a Billable trait that keeps a local copy of each payer's subscriptions.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "subscription-billing",
+        "webhooks"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/cashier",
+            "notes": "Cashier-style Billable trait and webhook handling for the Byl payment provider instead of Stripe. Rust counterpart of the kitelab-dev/byl-laravel PHP package."
+        }
+    ]
+}
