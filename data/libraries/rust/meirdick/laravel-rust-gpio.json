@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/meirdick/laravel-rust-gpio",
+    "name": "laravel-rust-gpio",
+    "description": "Raspberry Pi GPIO for Laravel for Rust: named pins and parts, pin events, queued jobs and durable relay timers, gpio commands and a mock driver for tests.",
+    "status": "ported",
+    "capabilities": [
+        "console-commands"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/jeffersongoncalves/laravel-go-testimonial",
+    "name": "github.com/jeffersongoncalves/laravel-go-testimonial",
+    "description": "Customer testimonials for Laravel for Go: name, role, company, avatar and rating with translatable content stored as a locale JSON map, active and ordered scopes and locale fallback.",
+    "status": "ported",
+    "capabilities": [
+        "translatable-models"
+    ]
+}
