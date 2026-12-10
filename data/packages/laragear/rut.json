@@ -12,12 +12,14 @@
             "status": "ported",
             "name": "laracrust-rut",
             "url": "https://github.com/Laracrust/Rut",
+            "official": true,
             "notes": "Direct port: parse, format, validate and generate Chilean RUTs."
         },
         "go": {
             "status": "ported",
             "name": "github.com/laragopher/rut",
             "url": "https://github.com/Laragopher/rut",
+            "official": true,
             "notes": "Direct port: parse, format, validate and generate Chilean RUTs, with model and query helpers."
         }
     }
