@@ -27,6 +27,12 @@
                 {
                     "name": "laravel-search-elasticsearch-rs",
                     "url": "https://github.com/thangnm93/laravel-search-elasticsearch-rs"
+                },
+                {
+                    "name": "laravel-lexicon",
+                    "url": "https://github.com/ryangjchandler/laravel-lexicon",
+                    "relation": "similar",
+                    "notes": "Embedded search engine for the framework's search, with the index stored on a storage disk."
                 }
             ]
         }
