@@ -21,6 +21,11 @@
                 {
                     "name": "laravel-go-sanctum",
                     "url": "https://github.com/runforyou-ai/laravel-go-sanctum"
+                },
+                {
+                    "name": "github.com/sanlilab/laravel-go-auth/apitokens",
+                    "url": "https://github.com/sanlilab/laravel-go-auth/tree/main/apitokens",
+                    "relation": "similar"
                 }
             ]
         },

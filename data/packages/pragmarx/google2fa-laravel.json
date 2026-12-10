@@ -18,6 +18,11 @@
                     "url": "https://github.com/pquerna/otp",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/sanlilab/laravel-go-auth/twofactor",
+                    "url": "https://github.com/sanlilab/laravel-go-auth/tree/main/twofactor",
+                    "relation": "similar"
                 }
             ]
         },

@@ -19,6 +19,11 @@
                     "url": "https://github.com/go-webauthn/webauthn",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/sanlilab/laravel-go-auth/passkeys",
+                    "url": "https://github.com/sanlilab/laravel-go-auth/tree/main/passkeys",
+                    "relation": "similar"
                 }
             ]
         },
