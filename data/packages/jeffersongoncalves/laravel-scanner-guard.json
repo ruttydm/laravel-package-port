@@ -13,7 +13,15 @@
             "name": "laravel-rust-scanner-guard",
             "url": "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard",
             "official": true,
-            "notes": "Official Rust port of the core; HTTP/cache drivers and central-app endpoints not ported yet."
+            "notes": "Official Rust port of the core; HTTP/cache drivers and central-app endpoints not ported yet.",
+            "alternatives": [
+                {
+                    "name": "towershield",
+                    "url": "https://github.com/bnomei/towershield",
+                    "relation": "similar",
+                    "general_purpose": true
+                }
+            ]
         },
         "go": {
             "status": "ported",

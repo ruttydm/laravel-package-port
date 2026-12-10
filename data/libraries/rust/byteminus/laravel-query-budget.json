@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/byteminus/laravel-query-budget",
+    "name": "byteminus-laravel-query-budget",
+    "description": "Counts the SQL queries an operation runs in Laravel for Rust tests and fails when it exceeds a query budget, to catch N+1 regressions.",
+    "status": "in-progress",
+    "capabilities": [
+        "testing",
+        "debugging"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "beyondcode/laravel-query-detector"
+        }
+    ]
+}
