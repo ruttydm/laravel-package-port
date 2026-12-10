@@ -13,11 +13,17 @@
             "notes": "Go is compiled, so there is no runtime REPL for application code. Use console commands or tests instead."
         },
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-tinker",
-            "url": "https://github.com/tpharaoh/laravel-rust-tinker",
-            "notes": "An Evcxr-powered REPL that boots a Laravel for Rust application and evaluates Rust against its models and services.",
+            "url": "https://github.com/rivervo/laravel-tinker",
+            "notes": "Registers a `tinker` console command through a service provider, with `--execute` and include files. Its default shell runs Rhai lines against the database, models, cache and Artisan without a compiler; `--rust` starts an Evcxr session with the application loaded.",
             "alternatives": [
+                {
+                    "name": "laravel-tinker",
+                    "url": "https://github.com/tpharaoh/laravel-rust-tinker",
+                    "relation": "port",
+                    "notes": "Not published on crates.io yet. A `cargo tinker` REPL powered by Evcxr that boots a Laravel for Rust application and evaluates Rust against its models and services."
+                },
                 {
                     "name": "prybox",
                     "url": "https://github.com/tevkert/prybox",

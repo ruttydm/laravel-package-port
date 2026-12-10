@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bastianhenneberg/laravel-rust-support",
+    "name": "laravel-rust-support",
+    "description": "Shared building blocks for Laravel for Rust packages: publishing package pages, secret names, client rate-limit keys and token hashes.",
+    "status": "ported",
+    "capabilities": [
+        "package-development"
+    ]
+}

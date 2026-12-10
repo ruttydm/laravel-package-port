@@ -7,5 +7,12 @@
     "capabilities": [
         "graphql"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-graphiql",
+            "url": "https://github.com/COCOUVI/laravel-rust-graphiql",
+            "notes": "Serves GraphiQL on one route with a configurable endpoint and a replaceable view. Several routes and a configurable route group and middleware are not supported yet."
+        }
+    }
 }

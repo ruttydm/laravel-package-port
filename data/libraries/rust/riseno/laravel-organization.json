@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-organization",
+    "name": "laravel-organization",
+    "description": "Organizations, projects, member roles, invitations and models scoped to the current tenant for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy",
+        "roles-and-permissions"
+    ]
+}
