@@ -19,8 +19,11 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No complete port yet. laravel-datatables handles DataTables server-side search, sort and paging for queries, models and collections, but not relationship columns, Blade column templates or Scout search.",
+            "status": "in-progress",
+            "name": "laravel-datatables",
+            "url": "https://github.com/yajra/laravel-datatables-rust",
+            "official": true,
+            "notes": "Not published on crates.io yet. Official port with model, query builder and collection sources, an HTML builder with buttons, and Editor support.",
             "alternatives": [
                 {
                     "name": "laravel-datatables",

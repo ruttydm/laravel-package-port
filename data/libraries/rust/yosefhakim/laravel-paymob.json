@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/yosefhakim/laravel-paymob",
+    "name": "laravel-paymob",
+    "description": "Paymob payment gateway integration (Intention API, Unified Checkout and HMAC verification) for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}
