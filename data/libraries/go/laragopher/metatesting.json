@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Laragopher/metatesting",
+    "name": "github.com/laragopher/metatesting",
+    "description": "Testing helpers for Laravel for Go package authors, ported from laragear/meta-testing.",
+    "status": "ported",
+    "capabilities": [
+        "package-development",
+        "testing"
+    ]
+}

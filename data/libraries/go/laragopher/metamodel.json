@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Laragopher/metamodel",
+    "name": "github.com/laragopher/metamodel",
+    "description": "Lets Laravel for Go package authors make morph columns and table names configurable, ported from laragear/meta-model.",
+    "status": "ported",
+    "capabilities": [
+        "package-development"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Laragopher/alerts",
+    "name": "github.com/laragopher/alerts",
+    "description": "Set multiple alerts from your backend and render them in views, JSON or Inertia in Laravel for Go, ported from laragear/alerts.",
+    "status": "ported",
+    "capabilities": [
+        "flash-messages"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laracasts/flash"
+        }
+    ]
+}

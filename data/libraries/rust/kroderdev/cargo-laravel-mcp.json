@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/KroderDev/laravel-mcp-kit",
+    "name": "cargo-laravel-mcp",
+    "description": "A Cargo command that generates an MCP server for a Laravel for Rust app on the official rmcp SDK, run as its own process.",
+    "status": "ported",
+    "capabilities": [
+        "mcp-servers"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/mcp"
+        }
+    ]
+}

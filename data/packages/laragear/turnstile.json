@@ -14,6 +14,13 @@
             "url": "https://github.com/Laracrust/Turnstile",
             "official": true,
             "notes": "Token verification, middleware, validation rule, interstitial challenge, script and widget rendering, and testing fakes. No Livewire trait or Filament field, and the validation rule cannot check the client IP or skip guests."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/laragopher/turnstile",
+            "url": "https://github.com/Laragopher/turnstile",
+            "official": true,
+            "notes": "Token verification, middleware, validation rule, interstitial challenge, script and widget templates, and a testing fake. No Livewire trait, Filament field, named guards or translations."
         }
     }
 }

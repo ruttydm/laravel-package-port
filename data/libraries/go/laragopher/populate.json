@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/Laragopher/populate",
+    "name": "github.com/laragopher/populate",
+    "description": "Continuable database seeders made of steps for Laravel for Go, ported from laragear/populate.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ]
+}

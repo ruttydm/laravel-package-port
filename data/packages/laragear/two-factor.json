@@ -14,6 +14,13 @@
             "url": "https://github.com/Laracrust/TwoFactor",
             "official": true,
             "notes": "TOTP with recovery codes, safe devices, events, require and confirm middleware, throttling, views and translations. Laravel Boost files are included but not consumed by laravel-rust 0.2 yet."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/laragopher/twofactor",
+            "url": "https://github.com/Laragopher/twofactor",
+            "official": true,
+            "notes": "TOTP with recovery codes, safe devices, events, middleware, validation rule, rate limiting and views. No facade, install command or translations; English only."
         }
     }
 }
