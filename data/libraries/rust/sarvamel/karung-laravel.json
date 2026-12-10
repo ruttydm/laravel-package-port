@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/karung-laravel-rust",
+    "name": "karung-laravel",
+    "description": "Stock levels, an append-only movement ledger and time-limited reservations per item and location for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "invoicing"
+    ]
+}
