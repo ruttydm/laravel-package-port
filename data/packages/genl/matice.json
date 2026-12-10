@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "genl/matice",
+    "description": "Use your Laravel translations in JavaScript. Generates a Blade directive exporting all of your translations.",
+    "repository": "https://github.com/GENL/matice",
+    "first_party": false,
+    "capabilities": [
+        "translations",
+        "javascript-integration"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Go apps can export translations to JavaScript as JSON from their own handler."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-matice",
+            "url": "https://github.com/bowerbird-si/oxblade-matice",
+            "notes": "The `@translations` directive and generator for oxblade (a Blade engine for Laravel for Rust), maintained by Bowerbird SI, released as 0.1.0 (alpha). Follows matice 1.3.0: 18 of its abilities are covered and 18 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures. Release: https://crates.io/crates/oxblade-matice/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-matice/"
+        }
+    }
+}

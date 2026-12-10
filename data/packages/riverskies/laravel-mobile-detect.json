@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "riverskies/laravel-mobile-detect",
+    "description": "Instant mobile detection access directly from within Blade templates.",
+    "repository": "https://github.com/riverskies/laravel-mobile-detect",
+    "first_party": false,
+    "capabilities": [
+        "user-agent-detection",
+        "templating"
+    ],
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Laravel for Go has no Blade. Go apps can detect devices from the User-Agent header with a user-agent parser."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "oxblade-mobile-detect",
+            "url": "https://github.com/bowerbird-si/oxblade-mobile-detect",
+            "notes": "The `@mobile`, `@tablet`, `@desktop`, `@handheld`, `@ios` and `@android` directives for oxblade (a Blade engine for Laravel for Rust), maintained by Bowerbird SI, released as 0.1.0 (alpha). Follows laravel-mobile-detect 1.3 with Mobile Detect 2.8.47: 40 of its abilities are covered and 27 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures. Release: https://crates.io/crates/oxblade-mobile-detect/0.1.0 · Docs: https://oss.bowerbird.si/oxblade-mobile-detect/"
+        }
+    }
+}
