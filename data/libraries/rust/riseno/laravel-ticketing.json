@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-ticketing",
+    "name": "laravel-ticketing",
+    "description": "Event ticketing for Laravel for Rust: race-free holds, Stripe checkout, signed QR tickets, check-in, refunds and a waitlist.",
+    "status": "ported",
+    "capabilities": [
+        "payments",
+        "qr-codes-and-barcodes"
+    ]
+}
