@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bkhim/laravel-geolocation-rust",
+    "name": "bkhim-laravel-geolocation",
+    "description": "IP geolocation for Laravel for Rust with fallback providers, caching, suspicious-login detection, device fingerprints, risk scoring and Axum middleware.",
+    "status": "ported",
+    "capabilities": [
+        "geolocation",
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "stevebauman/location",
+            "notes": "Rust port of the author's own bkhim/laravel-geolocation PHP package, which is below the download floor."
+        }
+    ]
+}
