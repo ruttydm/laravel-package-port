@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/nanasmuda-laravel-rust",
+    "name": "nanasmuda-laravel",
+    "description": "Coupons and discounts for Laravel for Rust, with percentage and fixed discounts, validity windows, usage limits and a revocable redemption ledger.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

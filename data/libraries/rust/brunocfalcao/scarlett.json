@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/brunocfalcao/scarlett-rust",
+    "name": "scarlett",
+    "description": "Durable workflow engine for Laravel for Rust, a port of the PHP package brunocfalcao/scarlett, with leased steps, retries and recovery on the framework's queue and database.",
+    "status": "in-progress",
+    "capabilities": [
+        "message-queues"
+    ]
+}
