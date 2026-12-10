@@ -24,8 +24,8 @@
         },
         "go": {
             "status": "ported",
-            "name": "github.com/mateusjunges/laravel-kafka-go",
-            "url": "https://github.com/mateusjunges/laravel-kafka-go",
+            "name": "go.laravelkafka.com",
+            "url": "https://github.com/laravel-kafka/go",
             "official": true,
             "notes": "Official Go port with the fluent producer and consumer API and the kafka:consume commands."
         }
