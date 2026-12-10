@@ -7,5 +7,12 @@
     "capabilities": [
         "file-storage"
     ],
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/momotombodevs/laravel-go/zipstream",
+            "url": "https://github.com/momotombodevs/laravel-go/tree/main/zipstream",
+            "notes": "Streams zips built from local files, storage disks and raw content, or saves them to a disk. No http:// or s3:// sources, caching, events or ASCII filename option."
+        }
+    }
 }

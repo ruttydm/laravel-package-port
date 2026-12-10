@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. go-premailer inlines CSS into HTML; call it on outgoing mail yourself.",
+            "status": "ported",
+            "name": "github.com/momotombodevs/laravel-go/cssinliner",
+            "url": "https://github.com/momotombodevs/laravel-go/tree/main/cssinliner",
+            "notes": "Inlines the CSS of outgoing email through a mailer you select with MAIL_MAILER in front of the real one. Linked stylesheets are read only from public/.",
             "alternatives": [
                 {
                     "name": "github.com/vanng822/go-premailer",

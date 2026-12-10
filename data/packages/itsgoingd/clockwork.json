@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No request inspector yet. Tracing exports requests, queries and jobs over OpenTelemetry, which you can browse in Jaeger."
+            "status": "ported",
+            "name": "github.com/momotombodevs/laravel-go/clockwork",
+            "url": "https://github.com/momotombodevs/laravel-go/tree/main/clockwork",
+            "notes": "Speaks Clockwork's protocol, so the browser extension shows each request's status, timing, headers, database queries and log entries. Keeps requests in memory; HTTP requests only, with no web UI at /clockwork, console commands, queued jobs, cache, events, views or mail."
         },
         "rust": {
             "status": "ported",

@@ -7,5 +7,12 @@
     "capabilities": [
         "file-uploads"
     ],
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/momotombodevs/laravel-go/chunkupload",
+            "url": "https://github.com/momotombodevs/laravel-go/tree/main/chunkupload",
+            "notes": "Receives Resumable.js, Flow.js, simple-uploader.js, Dropzone and Content-Range chunked uploads on any storage disk, with a scheduled clear command. No Plupload, ng-file-upload or custom handlers."
+        }
+    }
 }

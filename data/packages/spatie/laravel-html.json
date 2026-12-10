@@ -7,5 +7,12 @@
     "capabilities": [
         "templating"
     ],
-    "ports": {}
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/momotombodevs/laravel-go/html",
+            "url": "https://github.com/momotombodevs/laravel-go/tree/main/html",
+            "notes": "Fluent HTML element and form builder for html/template views, with CSRF and method fields and values from old input or a bound model. No macros, magic ...If methods, route() on links and forms, or a few element helpers such as fieldset and legend."
+        }
+    }
 }
