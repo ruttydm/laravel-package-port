@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-go-otellog",
+    "name": "github.com/runforyou-ai/laravel-go-otellog",
+    "description": "OpenTelemetry OTLP structured log exporter for Laravel for Go, configured from the standard OTEL_* environment variables.",
+    "status": "ported",
+    "capabilities": [
+        "tracing",
+        "application-monitoring"
+    ]
+}

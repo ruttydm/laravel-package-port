@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/g-battaglia/laravel-rust-openapi",
+    "name": "laravel-rust-openapi",
+    "description": "Code-first OpenAPI 3.1 documents and Swagger UI for Laravel for Rust, generated from typed handlers without endpoint annotations.",
+    "status": "ported",
+    "capabilities": [
+        "api-documentation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "dedoc/scramble"
+        }
+    ]
+}
