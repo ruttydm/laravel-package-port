@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laragear/turnstile",
+    "description": "Use Cloudflare's no-CAPTCHA with HTTP/3 in your Laravel application.",
+    "repository": "https://github.com/Laragear/Turnstile",
+    "first_party": false,
+    "capabilities": [
+        "bot-protection"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laracrust-turnstile",
+            "url": "https://github.com/Laracrust/Turnstile",
+            "official": true,
+            "notes": "Token verification, middleware, validation rule, interstitial challenge, script and widget rendering, and testing fakes. No Livewire trait or Filament field, and the validation rule cannot check the client IP or skip guests."
+        }
+    }
+}

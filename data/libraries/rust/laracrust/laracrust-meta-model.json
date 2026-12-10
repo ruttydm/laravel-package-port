@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/MetaModel",
+    "name": "laracrust-meta-model",
+    "description": "Lets developers customize the models and migrations of your Laravel for Rust package, ported from laragear/meta-model.",
+    "status": "ported",
+    "capabilities": [
+        "package-development"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/Alerts",
+    "name": "laracrust-alerts",
+    "description": "Set multiple alerts from your backend and render them in the frontend in Laravel for Rust, ported from laragear/alerts.",
+    "status": "ported",
+    "capabilities": [
+        "flash-messages"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laracasts/flash"
+        }
+    ]
+}

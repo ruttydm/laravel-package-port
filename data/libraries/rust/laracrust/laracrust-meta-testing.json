@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/MetaTesting",
+    "name": "laracrust-meta-testing",
+    "description": "Testing helpers for Laravel for Rust package authors, ported from laragear/meta-testing.",
+    "status": "ported",
+    "capabilities": [
+        "package-development",
+        "testing"
+    ]
+}

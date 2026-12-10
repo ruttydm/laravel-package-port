@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Laracrust/Populate",
+    "name": "laracrust-populate",
+    "description": "Continuable database seeders made of steps for Laravel for Rust, ported from laragear/populate.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ]
+}
