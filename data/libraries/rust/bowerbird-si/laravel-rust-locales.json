@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-locales",
+    "name": "laravel-rust-locales",
+    "description": "Available, installed and protected locales, locale aliases, and native and localized locale names for Laravel for Rust (port of laravel-lang/locales, locale-list and native-locale-names).",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel-lang/lang",
+            "notes": "Ports laravel-lang/locales, the locale list the Laravel-Lang packages share."
+        }
+    ]
+}
