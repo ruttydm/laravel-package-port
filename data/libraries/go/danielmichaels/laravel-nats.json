@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/danielmichaels/laravel-nats",
+    "name": "github.com/danielmichaels/laravel-nats",
+    "description": "NATS JetStream queue driver for Laravel for Go, with an embedded server for development and delayed jobs through message schedules.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues"
+    ]
+}
