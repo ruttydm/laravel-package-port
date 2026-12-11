@@ -1,0 +1,28 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "keyring/keyring",
+    "description": "Factor-driven authentication for Laravel: many authenticators per user, devices, sessions, step-up and risk.",
+    "repository": "https://github.com/keyringauth/keyring",
+    "first_party": false,
+    "capabilities": [
+        "authentication",
+        "passkeys",
+        "two-factor-authentication"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-keyring",
+            "url": "https://github.com/keyringauth/keyring/tree/main/rust/laravel-keyring",
+            "official": true,
+            "notes": "Early crate from the same repository; shares the PHP package's tables and HTTP contract."
+        },
+        "go": {
+            "status": "ported",
+            "name": "keyringauth.com/go",
+            "url": "https://github.com/keyringauth/keyring/tree/main/go/keyring",
+            "official": true,
+            "notes": "Early module from the same repository; shares the PHP package's tables and HTTP contract."
+        }
+    }
+}
