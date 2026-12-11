@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-currency",
+    "name": "laravel-currency",
+    "description": "Currencies, money and exchange rates for Laravel for Rust: an exact Money type, model columns, validation, locale formatting, stored exchange rates and price lists.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "akaunting/laravel-money"
+        }
+    ]
+}

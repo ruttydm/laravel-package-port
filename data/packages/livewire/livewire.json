@@ -12,7 +12,14 @@
             "status": "ported",
             "name": "github.com/reusserdesign/laravel-go-livewire",
             "url": "https://github.com/reusserdesign/laravel-go-livewire",
-            "notes": "Livewire's wire protocol, driven by the official livewire.js client: wire:model, wire:click, wire:navigate, events, lazy loading, uploads and a test helper. No islands, slots, reactive props, #[Modelable] or pagination."
+            "notes": "Livewire's wire protocol, driven by the official livewire.js client: wire:model, wire:click, wire:navigate, events, lazy loading, uploads and a test helper. No islands, slots, reactive props, #[Modelable] or pagination.",
+            "alternatives": [
+                {
+                    "name": "github.com/paulmanoni/laravel-go-liveview/laravel",
+                    "url": "https://github.com/paulmanoni/laravel-go-liveview",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

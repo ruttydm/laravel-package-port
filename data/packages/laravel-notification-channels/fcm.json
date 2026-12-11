@@ -12,7 +12,14 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fcm",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fcm",
-            "notes": "Port of the channel on the FCM HTTP v1 API: token, topic and condition messages, notification, data and the android, apns and webpush sections, multicast with per-token results, a failure event for pruning tokens and named Firebase projects. Talks to the API directly instead of wrapping a Firebase SDK."
+            "notes": "Port of the channel on the FCM HTTP v1 API: token, topic and condition messages, notification, data and the android, apns and webpush sections, multicast with per-token results, a failure event for pruning tokens and named Firebase projects. Talks to the API directly instead of wrapping a Firebase SDK.",
+            "alternatives": [
+                {
+                    "name": "github.com/sanlilab/laravel-go-channels/fcm",
+                    "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/fcm",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

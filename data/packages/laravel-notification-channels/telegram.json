@@ -23,6 +23,11 @@
                     "url": "https://github.com/go-telegram/bot",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/sanlilab/laravel-go-channels/telegram",
+                    "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/telegram",
+                    "relation": "similar"
                 }
             ]
         },
