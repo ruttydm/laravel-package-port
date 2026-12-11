@@ -69,6 +69,12 @@
                 {
                     "name": "laravel-tenantry",
                     "url": "https://github.com/redhaven-rs/laravel-tenantry"
+                },
+                {
+                    "name": "laravel-tenantkit",
+                    "url": "https://github.com/Pukar777/laravel-tenantkit",
+                    "relation": "similar",
+                    "notes": "Database-per-tenant only (PostgreSQL and SQLite); no cache, queue, storage or session isolation yet."
                 }
             ]
         }
